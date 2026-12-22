@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import pieces from './pieces.json'
 import { found, finished, skip, start, type Mode, type Progress } from './progress'
+import { focusRing, primary, secondary } from './styles'
 
 type Piece = (typeof pieces)[number]
 
@@ -25,10 +26,6 @@ function save(p: Progress | null) {
     // Private browsing: the tour still works, it just won't survive a reload.
   }
 }
-
-const focusRing = 'focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-amber-300'
-const primary = `w-full rounded-xl bg-amber-300 px-5 py-4 text-lg font-semibold text-emerald-950 active:bg-amber-400 ${focusRing}`
-const secondary = `w-full rounded-xl border border-emerald-600 px-5 py-3 text-emerald-50 active:bg-emerald-900 ${focusRing}`
 
 const MODES: { mode: Mode; title: string; blurb: string }[] = [
   { mode: 'tour', title: 'Take the tour', blurb: 'Eight favorite stops, with a story at each one.' },
@@ -145,7 +142,10 @@ function Finish({ progress, onRestart }: { progress: Progress; onRestart: () => 
           )
         })}
       </ul>
-      <button type="button" className={primary} onClick={onRestart}>
+      <a href="/tour/vote" className={`${primary} block text-center`}>
+        Vote for your favorite house
+      </a>
+      <button type="button" className={secondary} onClick={onRestart}>
         Play again
       </button>
       <a href="/" className={`${secondary} block text-center`}>
@@ -186,6 +186,10 @@ export default function Tour() {
                 <span className="mt-1 block">{blurb}</span>
               </button>
             ))}
+            <a href="/tour/vote" className={`block rounded-2xl bg-emerald-900 p-5 active:bg-emerald-800 ${focusRing}`}>
+              <span className="block text-xl font-semibold text-amber-200">Vote for your favorite</span>
+              <span className="mt-1 block">Pick the house you love most. One vote per phone.</span>
+            </a>
           </div>
         ) : finished(progress) ? (
           <Finish progress={progress} onRestart={() => update(null)} />

@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { finished, found, skip, start } from '../src/tour/progress.ts'
+import { tally } from '../src/tour/tally.ts'
 
 const pieces = JSON.parse(readFileSync(new URL('../src/tour/pieces.json', import.meta.url), 'utf8'))
 
@@ -26,6 +27,9 @@ let tour = start('tour', pieces)
 const stops = tour.goal
 for (let i = 0; i < stops; i++) tour = i % 2 ? skip(tour) : found(tour)
 assert.equal(finished(tour), true)
+
+assert.deepEqual(tally(['a', 'b', 'b']), [['b', 2], ['a', 1]])
+assert.deepEqual(tally([]), [])
 
 // Photos are copied into pieces.json, so catch any that were replaced or removed in the gallery.
 for (const p of pieces) {
