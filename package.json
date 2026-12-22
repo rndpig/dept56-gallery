@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "check:tour": "node scripts/check-tour.mjs"
   },
   "dependencies": {
     "dotenv": "^17.2.3",

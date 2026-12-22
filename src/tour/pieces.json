@@ -1,0 +1,386 @@
+[
+  {
+    "id": "6998d144-8183-40d3-814a-7b483077d8d4",
+    "name": "Santa's Hot Cocoa Café",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/6998d144-8183-40d3-814a-7b483077d8d4-1760898760362-8i70krjnenm.jpg",
+    "where": "",
+    "tour": true,
+    "story": "The whole café is one giant Santa mug. After a long shift in the toy shops, this is where hard-working elves come to warm up.",
+    "riddle": "I have a mustache and a handle, and I'm filled to the brim.",
+    "question": "What is standing beside the big red handle?",
+    "answer": "A snowman",
+    "options": [
+      "A penguin",
+      "A reindeer",
+      "A snowman"
+    ]
+  },
+  {
+    "id": "98b2dffa-c271-4a39-9737-7ab3218b1877",
+    "name": "Peppermint Pete's",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/98b2dffa-c271-4a39-9737-7ab3218b1877-Peppermint_Petes_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "Pete's candy factory puts peppermint everywhere it will fit: on the roof, the windows and even the chimney.",
+    "riddle": "My roof is round, and a giant red and white swirl fills the front of it.",
+    "question": "Whose face is on the sign over the door?",
+    "answer": "Santa's",
+    "options": [
+      "A reindeer's",
+      "A snowman's",
+      "Santa's"
+    ]
+  },
+  {
+    "id": "9e5a726a-08af-485e-80f2-f2536142f1e1",
+    "name": "Northern Lights Power",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/9e5a726a-08af-485e-80f2-f2536142f1e1-Northern_Lights_Power_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "Running a toy workshop around the clock takes a lot of electricity. The elves worked out how to bottle the northern lights to power it.",
+    "riddle": "I keep a storm in a glass ball and light up the whole North Pole.",
+    "question": "What does the big red lever on the front wall control?",
+    "answer": "The master switch",
+    "options": [
+      "The front door",
+      "The master switch",
+      "The snow machine"
+    ]
+  },
+  {
+    "id": "cb3289ee-94e2-46bb-8a74-131e9492fc2f",
+    "name": "North Pole Bike Shop",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/cb3289ee-94e2-46bb-8a74-131e9492fc2f-North_Pole_Bike_Shop_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "Look for bicycle parts hiding in the building: a wheel on the wall, a bell on the roof and tires along the front steps.",
+    "riddle": "You could honk my rooftop, but you can't ride me.",
+    "question": "What sits at the very top of the tower?",
+    "answer": "A bicycle horn",
+    "options": [
+      "A bicycle horn",
+      "A star",
+      "A weather vane"
+    ]
+  },
+  {
+    "id": "b5476fe6-8260-4593-974e-26a35727f15b",
+    "name": "Peppermint Tea Shop",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/b5476fe6-8260-4593-974e-26a35727f15b-Peppermint_Tea_Shop_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "This is a favorite gathering place for North Pole elves, and nobody ever has trouble spotting it.",
+    "riddle": "I'm short and stout, with stripes on my handle and stripes on my spout.",
+    "question": "What is on top of the lid?",
+    "answer": "A peppermint candy",
+    "options": [
+      "A cherry",
+      "A gold star",
+      "A peppermint candy"
+    ]
+  },
+  {
+    "id": "ded83a48-25fe-4e92-b392-f9ef83e4e50f",
+    "name": "Norny's Ornament House",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/ded83a48-25fe-4e92-b392-f9ef83e4e50f-Nornys_Ornament_House_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "Norny turned a shiny Christmas ornament into a cozy home and kept its brass hanger on top.",
+    "riddle": "I should be hanging on a tree, but somebody moved in.",
+    "question": "What color are the front steps?",
+    "answer": "Green",
+    "options": [
+      "Blue",
+      "Gold",
+      "Green"
+    ]
+  },
+  {
+    "id": "d3d4ba12-7c11-44d8-a635-1540639e5981",
+    "name": "Home for the Holidays",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/d3d4ba12-7c11-44d8-a635-1540639e5981-Home_For_Holidays_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "It's Christmas morning and Santa is back from his trip around the world. Look closely through the corner window: there is a tiny village on the mantel.",
+    "riddle": "The big night is over, and the most famous traveler in the world is finally home.",
+    "question": "What is the house number on Claus Lane?",
+    "answer": "56",
+    "options": [
+      "12",
+      "25",
+      "56"
+    ]
+  },
+  {
+    "id": "fad51577-bc56-4f56-8a29-6b5d6a72803b",
+    "name": "Nana Split's Ice Cream Parlor",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/fad51577-bc56-4f56-8a29-6b5d6a72803b-Nana_Splits_Ice_Cream_Parlor_house.jpg",
+    "where": "",
+    "tour": true,
+    "story": "Who eats ice cream at the North Pole? Elves do, right after a long day of making toys.",
+    "riddle": "I'm the coldest dessert in town, with a cherry for a hat.",
+    "question": "What is dripping down the sides of the ice cream?",
+    "answer": "Chocolate sauce",
+    "options": [
+      "Caramel",
+      "Chocolate sauce",
+      "Green icing"
+    ]
+  },
+  {
+    "id": "065509fb-9284-4dd3-b40a-9ceeffc94412",
+    "name": "Happy Gnome Pub",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/065509fb-9284-4dd3-b40a-9ceeffc94412-Happy_Gnome_PubThe_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "After a day of building toys, elves stop in for a frosty mug. It's root beer, of course.",
+    "riddle": "My red roof has white polka dots and comes to a very sharp point.",
+    "question": "How many gnomes stand guard at the little green door?",
+    "answer": "Two",
+    "options": [
+      "Four",
+      "One",
+      "Two"
+    ]
+  },
+  {
+    "id": "11192e4e-f87b-47d0-b80f-4b704d5e54a9",
+    "name": "Yummy Gummy Gumdrop Factory",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/11192e4e-f87b-47d0-b80f-4b704d5e54a9-Yummy_Gummy_Gumdrop_Factory_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Giant gumdrops glow on top of the towers while the next batch of flavors waits in the middle.",
+    "riddle": "Grape, lemon and berry are stacked up in my tower.",
+    "question": "Which flavor is at the top of the tower?",
+    "answer": "Grape",
+    "options": [
+      "Berry",
+      "Grape",
+      "Lemon"
+    ]
+  },
+  {
+    "id": "51c59192-4bbd-4709-9cfd-1590c5a7c52d",
+    "name": "Candle-Light Inn",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/51c59192-4bbd-4709-9cfd-1590c5a7c52d-Candle-light_Inn_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "There is a candle in each window to welcome guests, and one enormous candle out front so nobody drives past.",
+    "riddle": "Weary travelers follow my giant flame to find a bed for the night.",
+    "question": "Does the sign say the inn has a room free?",
+    "answer": "Yes, it says Vacancy",
+    "options": [
+      "It says Closed for Christmas",
+      "No, it says Full",
+      "Yes, it says Vacancy"
+    ]
+  },
+  {
+    "id": "40516f90-c6ef-42bb-9321-7ebe4e583ba4",
+    "name": "Gingerbread Cookie Mill",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/40516f90-c6ef-42bb-9321-7ebe4e583ba4-Gingerbread_Cookie_Mill_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Gingerbread is one of Santa's favorite cookie flavors, so he and Mrs. Claus love to visit this windmill.",
+    "riddle": "The wind turns my blades, but you'd rather take a bite of them.",
+    "question": "Who is waiting by the front door?",
+    "answer": "A gingerbread girl in pink",
+    "options": [
+      "A gingerbread girl in pink",
+      "A reindeer in a scarf",
+      "A snowman in a top hat"
+    ]
+  },
+  {
+    "id": "4142373c-6e20-4867-a888-e73aedb118ad",
+    "name": "North Pole Candy Striper",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/4142373c-6e20-4867-a888-e73aedb118ad-North_Pole_Candy_Striper_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The little stool out front is for the elf whose turn it is to paint stripes on a fresh candy cane.",
+    "riddle": "I'm where candy canes get their stripes.",
+    "question": "Which two paint colors are named on the buckets out front?",
+    "answer": "Red and green",
+    "options": [
+      "Blue and gold",
+      "Pink and white",
+      "Red and green"
+    ]
+  },
+  {
+    "id": "56a74603-a611-4e70-8bda-b4921e29a0ce",
+    "name": "Crayola Art Center",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/56a74603-a611-4e70-8bda-b4921e29a0ce-Crayola_Art_Center_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The elf artist here is always ready to show visitors the newest colors.",
+    "riddle": "I'm shaped like something you'd color with, and I'm already sharpened.",
+    "question": "What is the artist in the window wearing on his head?",
+    "answer": "A red beret",
+    "options": [
+      "A gold crown",
+      "A green top hat",
+      "A red beret"
+    ]
+  },
+  {
+    "id": "7a5d5c81-a5b3-4e18-a29d-f085ddab7761",
+    "name": "North Pole Nutcracker Factory",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/7a5d5c81-a5b3-4e18-a29d-f085ddab7761-North_Pole_Nutcracker_Factory_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Nutcrackers go back hundreds of years in Germany. Many were carved to look like soldiers or kings.",
+    "riddle": "A tall soldier stands in my doorway, and he has very strong teeth.",
+    "question": "What color is the soldier's coat?",
+    "answer": "Red",
+    "options": [
+      "Green",
+      "Red",
+      "White"
+    ]
+  },
+  {
+    "id": "98899bfc-ec36-46d5-bbf9-dc157b8ccd32",
+    "name": "Mickey's Stuffed Animals",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/98899bfc-ec36-46d5-bbf9-dc157b8ccd32-Mickeys_Stuffed_Animals_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Santa needs a special shop for his plush toys. Minnie and Donald are helping out at the stuffing station.",
+    "riddle": "A very famous mouse sits on my roof.",
+    "question": "What is the big white container by the wall filled with?",
+    "answer": "Stuffing",
+    "options": [
+      "Snow",
+      "Stuffing",
+      "Sugar"
+    ]
+  },
+  {
+    "id": "9db3207f-7c5b-47fc-9742-8ff29044a023",
+    "name": "FAO Schwarz Toy Emporium",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/9db3207f-7c5b-47fc-9742-8ff29044a023-FAO_SCHWARZ_TOY_EMPORIUM_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The smiling clock on the front is borrowed from the famous New York toy store.",
+    "riddle": "My clock is looking right at you.",
+    "question": "Which toy animal is sitting out front?",
+    "answer": "A teddy bear",
+    "options": [
+      "A rocking horse",
+      "A teddy bear",
+      "A toy penguin"
+    ]
+  },
+  {
+    "id": "bb2227ef-5e9c-4591-a4f6-fd93cfc98c5a",
+    "name": "Gingerbread Supply Company",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/bb2227ef-5e9c-4591-a4f6-fd93cfc98c5a-Gingerbread_Supply_Company_accessory.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Elves shop here for molasses, nutmeg, ginger and cinnamon, all from inside a gingerbread train engine.",
+    "riddle": "All aboard! My wheels are peppermints, but I never leave the station.",
+    "question": "What is the gingerbread man out front wearing?",
+    "answer": "Blue overalls and a cap",
+    "options": [
+      "A green sweater",
+      "A red Santa suit",
+      "Blue overalls and a cap"
+    ]
+  },
+  {
+    "id": "df433479-8540-475a-8da9-10778e99240a",
+    "name": "Snowman Water Tower",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/df433479-8540-475a-8da9-10778e99240a-Snowman_Water_Tower_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The sign on the tower invites everyone to the Snowman Festival, where there is a contest to build the best one.",
+    "riddle": "I'm the tallest snowman in town, and my head is full of water.",
+    "question": "What is tucked into the band of his tall hat?",
+    "answer": "A red flower",
+    "options": [
+      "A candy cane",
+      "A feather",
+      "A red flower"
+    ]
+  },
+  {
+    "id": "e1612121-eb23-45af-8019-313a6d15e0a9",
+    "name": "North Pole Snow Inspector Station",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/e1612121-eb23-45af-8019-313a6d15e0a9-North_Pole_Snow_Inspector_Station_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "Taking off on Christmas Eve takes a team of planners and weather trackers. They work in here.",
+    "riddle": "I have headlights and wipers, but I'm really a weather station.",
+    "question": "Whose little house is next to the front wheel?",
+    "answer": "Scout the dog's",
+    "options": [
+      "A family of penguins'",
+      "Santa's",
+      "Scout the dog's"
+    ]
+  },
+  {
+    "id": "edb1f4d6-840d-4aa5-a3af-b01be5c4a2b5",
+    "name": "North Pole Polar Pizza",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/edb1f4d6-840d-4aa5-a3af-b01be5c4a2b5-North_Pole_Polar_Pizza_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The elves' favorite takeout has a fire burning in the oven and a slice of pizza for a sign.",
+    "riddle": "Follow your nose to my green and red tile oven.",
+    "question": "Which country's flag is on the roof?",
+    "answer": "Italy",
+    "options": [
+      "Canada",
+      "France",
+      "Italy"
+    ]
+  },
+  {
+    "id": "db835885-8099-482b-ba34-c3077f8e5736",
+    "name": "Sugar Mountain Lodge",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/db835885-8099-482b-ba34-c3077f8e5736-Sugar_Mountain_Lodge_house.png",
+    "where": "",
+    "tour": false,
+    "story": "Elves practice their ski jumps right off the roof while everyone else watches from the balconies.",
+    "riddle": "Someone is about to jump off my roof, on purpose.",
+    "question": "What is the elf on the roof doing?",
+    "answer": "Skiing",
+    "options": [
+      "Shoveling snow",
+      "Skiing",
+      "Sledding"
+    ]
+  },
+  {
+    "id": "71410c2c-1282-4343-b0d9-aab30733fc04",
+    "name": "Coca-Cola Bottle Caps",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/71410c2c-1282-4343-b0d9-aab30733fc04-Coca_Cola_Bottle_Caps_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "This factory makes only one thing. Watch the conveyor belt in the middle: it moves when the building is switched on.",
+    "riddle": "My wheel spins all day, making round red lids for a famous drink.",
+    "question": "What is sitting out front, loaded with bottle caps?",
+    "answer": "A little wheeled cart",
+    "options": [
+      "A little wheeled cart",
+      "A pickup truck",
+      "A sleigh"
+    ]
+  },
+  {
+    "id": "a112f2af-8c87-4c8b-9459-5b07a1961ee4",
+    "name": "Twinkle Brite Tree Factory",
+    "photo": "https://storage.googleapis.com/dept56-gallery.firebasestorage.app/images/houses/a112f2af-8c87-4c8b-9459-5b07a1961ee4-Twinkle_Brite_Tree_Factory_house.jpg",
+    "where": "",
+    "tour": false,
+    "story": "The special ingredient is no secret. A container of Liquid Sparkle sits right on top of the factory.",
+    "riddle": "No village tree would sparkle without me.",
+    "question": "What is wound around the big spools by the door?",
+    "answer": "Wire",
+    "options": [
+      "Popcorn",
+      "Red ribbon",
+      "Wire"
+    ]
+  }
+]

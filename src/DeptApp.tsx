@@ -411,7 +411,7 @@ function HouseDetailModal({
                       <span className="ml-1">{house.sku}</span>
                     </div>
                   )}
-                  {house.price && (
+                  {isAdmin && house.price && (
                     <div>
                       <span className="font-medium text-gray-600">Price:</span>
                       <span className="ml-1 text-green-700 font-semibold">${house.price.toFixed(2)}</span>
@@ -674,7 +674,7 @@ function AccessoryDetailModal({
                       <span className="ml-1">{accessory.sku}</span>
                     </div>
                   )}
-                  {accessory.price && (
+                  {isAdmin && accessory.price && (
                     <div>
                       <span className="font-medium text-gray-600">Price:</span>
                       <span className="ml-1 text-green-700 font-semibold">${accessory.price.toFixed(2)}</span>
