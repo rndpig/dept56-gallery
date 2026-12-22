@@ -2,9 +2,17 @@ import { lazy, Suspense } from 'react'
 
 // Loaded separately so guests on the tour don't download the whole gallery.
 const DeptApp = lazy(() => import('./DeptApp'))
-const Tour = lazy(() => import('./tour/Tour'))
+const guestPages: Record<string, ReturnType<typeof lazy>> = {
+  '/tour': lazy(() => import('./tour/Tour')),
+  '/tour/vote': lazy(() => import('./tour/Vote')),
+  '/tour/results': lazy(() => import('./tour/Results')),
+}
 
 export default function App() {
-  const isTour = /^\/tour\/?$/.test(window.location.pathname)
-  return <Suspense fallback={null}>{isTour ? <Tour /> : <DeptApp />}</Suspense>
+  const Page = guestPages[window.location.pathname.replace(/\/$/, '')] ?? DeptApp
+  return (
+    <Suspense fallback={null}>
+      <Page />
+    </Suspense>
+  )
 }

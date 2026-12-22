@@ -56,8 +56,11 @@ export async function signOut() {
 // Subscribe to auth state changes
 export function onAuthStateChange(callback: (user: FirebaseUser | null) => void) {
   return onAuthStateChanged(auth, (user) => {
+    // Open house voters have an anonymous ID. Signing them out would let them vote again.
+    if (user?.isAnonymous) {
+      callback(null);
     // Only call callback with user if they're in whitelist
-    if (user && !isAllowedUser(user)) {
+    } else if (user && !isAllowedUser(user)) {
       firebaseSignOut(auth);
       callback(null);
     } else {

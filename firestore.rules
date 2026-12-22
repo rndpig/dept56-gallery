@@ -65,5 +65,18 @@ service cloud.firestore {
       allow read: if true;
       allow write: if isWhitelisted();
     }
+
+    // Open house votes: one per signed-in ID (guests get an anonymous one), and only for a real house
+    match /votes/{voterId} {
+      function isOwnVote() {
+        return request.auth != null && request.auth.uid == voterId;
+      }
+      allow read: if true;
+      allow create, update: if isOwnVote()
+        && request.resource.data.keys().hasOnly(['houseId'])
+        && request.resource.data.houseId is string
+        && exists(/databases/$(database)/documents/houses/$(request.resource.data.houseId));
+      allow delete: if isOwnVote() || isWhitelisted();
+    }
   }
 }
