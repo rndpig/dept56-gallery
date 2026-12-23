@@ -164,7 +164,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
   return (
     <div className="space-y-6">
       {/* Header and Controls */}
-      <div className="bg-white rounded-lg shadow p-6">
+      <div className="bg-surface rounded-lg shadow p-6">
         <div className="flex items-center justify-between mb-4">
           <div>
             <h2 className="text-xl font-semibold text-gray-900">Database Enrichment Scanner</h2>
@@ -228,7 +228,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
 
       {/* Filters and Actions */}
       {scanResult && scanResult.opportunities_found > 0 && (
-        <div className="bg-white rounded-lg shadow p-6">
+        <div className="bg-surface rounded-lg shadow p-6">
           <div className="flex items-center justify-between mb-4">
             <div className="flex gap-4">
               <select
@@ -312,7 +312,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
                     {/* Available Enrichments */}
                     <div className="space-y-2">
                       {opportunity.enrichments.map((enrichment, idx) => (
-                        <div key={idx} className="flex items-center justify-between text-sm bg-white p-2 rounded border">
+                        <div key={idx} className="flex items-center justify-between text-sm bg-surface p-2 rounded border">
                           <div className="flex-1">
                             <span className="font-medium capitalize">{enrichment.field.replace('_', ' ')}:</span>
                             <span className="text-gray-500 ml-2">
@@ -366,7 +366,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
 
       {/* No Results */}
       {scanResult && scanResult.opportunities_found === 0 && (
-        <div className="bg-white rounded-lg shadow p-8 text-center">
+        <div className="bg-surface rounded-lg shadow p-8 text-center">
           <div className="text-green-600 text-4xl mb-4">✅</div>
           <h3 className="text-lg font-medium text-gray-900 mb-2">No Enrichment Opportunities Found</h3>
           <p className="text-gray-600">
