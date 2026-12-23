@@ -1,12 +1,12 @@
 // Firebase Firestore database layer
-import { db, storage } from './firebase';
+import { auth, db, storage } from './firebase';
+import { isAllowedUser } from './firebase-auth';
 import {
   collection,
   doc,
   getDoc,
   getDocs,
   addDoc,
-  updateDoc,
   deleteDoc,
   writeBatch,
   serverTimestamp
@@ -26,7 +26,7 @@ import type {
 } from '../types/database';
 
 // Helper to convert Firestore doc to database format
-function firestoreToHouse(id: string, data: any): House {
+function firestoreToHouse(id: string, data: any, price?: number): House {
   return {
     id,
     name: data.name,
@@ -37,7 +37,7 @@ function firestoreToHouse(id: string, data: any): House {
     notes: data.notes || null,
     photo_url: data.photoUrl || null,
     purchased_year: data.purchasedYear || null,
-    price: data.price || null,
+    price,
     collection: data.collection || null,
     series: data.series || null,
     created_at: data.createdAt?.toDate().toISOString() || null,
@@ -46,7 +46,7 @@ function firestoreToHouse(id: string, data: any): House {
   };
 }
 
-function firestoreToAccessory(id: string, data: any): Accessory {
+function firestoreToAccessory(id: string, data: any, price?: number): Accessory {
   return {
     id,
     name: data.name,
@@ -57,7 +57,7 @@ function firestoreToAccessory(id: string, data: any): Accessory {
     notes: data.notes || null,
     photo_url: data.photoUrl || null,
     purchased_year: data.purchasedYear || null,
-    price: data.price || null,
+    price,
     collection: data.collection || null,
     series: data.series || null,
     created_at: data.createdAt?.toDate().toISOString() || null,
@@ -102,6 +102,10 @@ function firestoreToLink(id: string, data: any): any {
 // ============================================
 
 export async function fetchAllData(): Promise<Database> {
+  // Prices are admin-only (firestore.rules), so guests load the catalog without them.
+  await auth.authStateReady();
+  const showPrices = isAllowedUser(auth.currentUser);
+
   const [
     housesSnap,
     accessoriesSnap,
@@ -112,6 +116,7 @@ export async function fetchAllData(): Promise<Database> {
     accessoryCollectionsSnap,
     houseTagsSnap,
     accessoryTagsSnap,
+    pricesSnap,
   ] = await Promise.all([
     getDocs(collection(db, 'houses')),
     getDocs(collection(db, 'accessories')),
@@ -122,11 +127,13 @@ export async function fetchAllData(): Promise<Database> {
     getDocs(collection(db, 'accessoryCollections')),
     getDocs(collection(db, 'houseTags')),
     getDocs(collection(db, 'accessoryTags')),
+    showPrices ? getDocs(collection(db, 'prices')) : null,
   ]);
+  const prices = new Map(pricesSnap?.docs.map((d) => [d.id, d.data().price as number]));
 
   return {
-    houses: housesSnap.docs.map((d) => firestoreToHouse(d.id, d.data())),
-    accessories: accessoriesSnap.docs.map((d) => firestoreToAccessory(d.id, d.data())),
+    houses: housesSnap.docs.map((d) => firestoreToHouse(d.id, d.data(), prices.get(d.id))),
+    accessories: accessoriesSnap.docs.map((d) => firestoreToAccessory(d.id, d.data(), prices.get(d.id))),
     collections: collectionsSnap.docs.map((d) => firestoreToCollection(d.id, d.data())),
     tags: tagsSnap.docs.map((d) => firestoreToTag(d.id, d.data())),
     houseAccessoryLinks: linksSnap.docs.map((d) => firestoreToLink(d.id, d.data())),
@@ -158,7 +165,6 @@ export async function createHouse(
     notes: house.notes || null,
     photoUrl: house.photo_url || null,
     purchasedYear: house.purchased_year || null,
-    price: house.price || null,
     collection: house.collection || null,
     series: house.series || null,
     createdAt: serverTimestamp(),
@@ -168,6 +174,7 @@ export async function createHouse(
   // Add house
   const houseRef = doc(collection(db, 'houses'));
   batch.set(houseRef, houseData);
+  if (house.price) batch.set(doc(db, 'prices', houseRef.id), { price: house.price });
   
   // Link collections
   for (const collectionId of collectionIds) {
@@ -215,19 +222,24 @@ export async function updateHouse(
   if (updates.notes !== undefined) firestoreUpdates.notes = updates.notes;
   if (updates.photo_url !== undefined) firestoreUpdates.photoUrl = updates.photo_url;
   if (updates.purchased_year !== undefined) firestoreUpdates.purchasedYear = updates.purchased_year;
-  if (updates.price !== undefined) firestoreUpdates.price = updates.price;
   if (updates.collection !== undefined) firestoreUpdates.collection = updates.collection;
   if (updates.series !== undefined) firestoreUpdates.series = updates.series;
   
   const houseRef = doc(db, 'houses', id);
-  await updateDoc(houseRef, firestoreUpdates);
+  const batch = writeBatch(db);
+  batch.update(houseRef, firestoreUpdates);
+  if (updates.price !== undefined) batch.set(doc(db, 'prices', id), { price: updates.price });
+  await batch.commit();
   
   const updatedDoc = await getDoc(houseRef);
   return firestoreToHouse(updatedDoc.id, updatedDoc.data());
 }
 
 export async function deleteHouse(id: string): Promise<void> {
-  await deleteDoc(doc(db, 'houses', id));
+  const batch = writeBatch(db);
+  batch.delete(doc(db, 'houses', id));
+  batch.delete(doc(db, 'prices', id));
+  await batch.commit();
 }
 
 export async function updateHouseRelations(
@@ -300,7 +312,6 @@ export async function createAccessory(
     notes: accessory.notes || null,
     photoUrl: accessory.photo_url || null,
     purchasedYear: accessory.purchased_year || null,
-    price: accessory.price || null,
     collection: accessory.collection || null,
     series: accessory.series || null,
     createdAt: serverTimestamp(),
@@ -309,6 +320,7 @@ export async function createAccessory(
   
   const accessoryRef = doc(collection(db, 'accessories'));
   batch.set(accessoryRef, accessoryData);
+  if (accessory.price) batch.set(doc(db, 'prices', accessoryRef.id), { price: accessory.price });
   
   for (const collectionId of collectionIds) {
     const linkRef = doc(collection(db, 'accessoryCollections'));
@@ -352,19 +364,24 @@ export async function updateAccessory(
   if (updates.notes !== undefined) firestoreUpdates.notes = updates.notes;
   if (updates.photo_url !== undefined) firestoreUpdates.photoUrl = updates.photo_url;
   if (updates.purchased_year !== undefined) firestoreUpdates.purchasedYear = updates.purchased_year;
-  if (updates.price !== undefined) firestoreUpdates.price = updates.price;
   if (updates.collection !== undefined) firestoreUpdates.collection = updates.collection;
   if (updates.series !== undefined) firestoreUpdates.series = updates.series;
   
   const accessoryRef = doc(db, 'accessories', id);
-  await updateDoc(accessoryRef, firestoreUpdates);
+  const batch = writeBatch(db);
+  batch.update(accessoryRef, firestoreUpdates);
+  if (updates.price !== undefined) batch.set(doc(db, 'prices', id), { price: updates.price });
+  await batch.commit();
   
   const updatedDoc = await getDoc(accessoryRef);
   return firestoreToAccessory(updatedDoc.id, updatedDoc.data());
 }
 
 export async function deleteAccessory(id: string): Promise<void> {
-  await deleteDoc(doc(db, 'accessories', id));
+  const batch = writeBatch(db);
+  batch.delete(doc(db, 'accessories', id));
+  batch.delete(doc(db, 'prices', id));
+  await batch.commit();
 }
 
 export async function updateAccessoryRelations(
