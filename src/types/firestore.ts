@@ -24,7 +24,6 @@ export interface FirestoreHouse {
   notes?: string;
   photoUrl?: string;
   purchasedYear?: number;
-  price?: number;
   collection?: string;
   series?: string;
   createdAt: Timestamp;
@@ -41,7 +40,6 @@ export interface FirestoreAccessory {
   notes?: string;
   photoUrl?: string;
   purchasedYear?: number;
-  price?: number;
   collection?: string;
   series?: string;
   createdAt: Timestamp;

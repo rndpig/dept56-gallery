@@ -16,16 +16,23 @@ service cloud.firestore {
         ];
     }
     
-    // Houses: Public read, write for whitelisted admins only
+    // Houses: Public read, write for whitelisted admins only. Prices belong in /prices, never here.
     match /houses/{houseId} {
       allow read: if true;
-      allow write: if isWhitelisted();
+      allow create, update: if isWhitelisted() && !('price' in request.resource.data);
+      allow delete: if isWhitelisted();
     }
     
     // Accessories: Public read, write for whitelisted admins only
     match /accessories/{accessoryId} {
       allow read: if true;
-      allow write: if isWhitelisted();
+      allow create, update: if isWhitelisted() && !('price' in request.resource.data);
+      allow delete: if isWhitelisted();
+    }
+    
+    // Prices: admins only. Each document has the same ID as its house or accessory.
+    match /prices/{itemId} {
+      allow read, write: if isWhitelisted();
     }
     
     // Collections: Public read, write for whitelisted admins only

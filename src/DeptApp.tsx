@@ -1829,7 +1829,8 @@ export default function App() {
       console.log("Auth checked, loading data...");
       loadData();
     }
-  }, [authChecked]);
+    // Signing in or out changes whether prices load.
+  }, [authChecked, isAdmin]);
 
   // Auto-collapse filters when scrolling down
   useEffect(() => {
