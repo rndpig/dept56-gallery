@@ -10,6 +10,7 @@ import { signInWithGoogle, signOut, onAuthStateChange, isAllowedUser } from "./l
 // scraper-pipeline decision, not a mechanical swap. See ENHANCED_DATA_REVIEW_STATUS.md.
 // import { DataReviewTab } from "./DataReviewTab"; // NOT ported — needs new Firestore collections + scraper migration
 import { EnhancedDataReview } from "./EnhancedDataReview";
+import { ThemeToggle } from "./ThemeToggle";
 import Fuse from 'fuse.js';
 
 // Type for search index items
@@ -122,7 +123,7 @@ function TextInput(props: React.InputHTMLAttributes<HTMLInputElement>) {
     <input
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
@@ -133,7 +134,7 @@ function TextArea(props: React.TextareaHTMLAttributes<HTMLTextAreaElement>) {
     <textarea
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm min-h-[90px] focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-sm min-h-[90px] focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
@@ -144,14 +145,14 @@ function Select(props: React.SelectHTMLAttributes<HTMLSelectElement>) {
     <select
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm bg-surface focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
   );
 }
 const Card = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => (
-  <div className={"rounded-3xl border border-gray-200 bg-white shadow-sm " + className}>
+  <div className={"rounded-3xl border border-gray-200 bg-surface shadow-sm " + className}>
     {children}
   </div>
 );
@@ -791,7 +792,7 @@ function MultiSelectChips<T extends { id: string; name: string }>({
                 );
               }}
               className={`px-2 py-1 rounded-full text-xs border ${
-                active ? "bg-indigo-600 text-white border-indigo-600" : "bg-white"
+                active ? "bg-indigo-600 text-white border-indigo-600" : "bg-surface"
               }`}
             >
               {o.name}
@@ -1870,7 +1871,7 @@ export default function App() {
 
   if (loading || !authChecked) {
     return (
-      <div className="min-h-screen grid place-items-center bg-gradient-to-b from-gray-50 to-white">
+      <div className="min-h-screen grid place-items-center bg-gradient-to-b from-page-top to-page">
         <div className="text-center">
           <div className="inline-grid place-items-center h-16 w-16 rounded-2xl bg-red-600 text-white font-bold text-2xl mb-4 animate-pulse">
             56
@@ -1883,7 +1884,7 @@ export default function App() {
 
   if (error) {
     return (
-      <div className="min-h-screen grid place-items-center bg-gradient-to-b from-gray-50 to-white p-4">
+      <div className="min-h-screen grid place-items-center bg-gradient-to-b from-page-top to-page p-4">
         <Card className="p-6 max-w-md">
           <div className="text-center space-y-4">
             <div className="text-red-600 font-semibold text-lg">Error Loading Data</div>
@@ -2579,19 +2580,19 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white text-gray-900">
-      <header className="sticky top-0 z-40 backdrop-blur bg-white/70 border-b">
+    <div className="min-h-screen bg-gradient-to-b from-page-top to-page text-gray-900">
+      <header className="sticky top-0 z-40 backdrop-blur bg-surface/70 border-b">
         <div className="mx-auto max-w-6xl px-4 py-3 flex items-center gap-3">
           <div className="flex items-center gap-2">
-            <span className="inline-grid place-items-center h-9 w-9 rounded-xl bg-red-600 text-white font-bold">
+            <span className="inline-grid shrink-0 place-items-center h-9 w-9 rounded-xl bg-red-600 text-white font-bold">
               56
             </span>
-            <div className="leading-tight">
+            <div className="hidden min-[360px]:block leading-tight">
               <div className="font-semibold">Department 56 Browser</div>
-              <div className="text-xs text-gray-500">Christmas in the Cloud</div>
+              <div className="hidden sm:block text-xs text-gray-500">Christmas in the Cloud</div>
             </div>
           </div>
-          <div className="ml-auto flex items-center gap-2">
+          <div className="ml-auto flex items-center gap-1 sm:gap-2">
             <Button 
               onClick={() => setTab("browse")} 
               className={tab === "browse" ? "bg-gray-100 text-gray-900 border-gray-300" : "bg-green-700 text-white border-green-700 hover:bg-green-800"}
@@ -2627,6 +2628,7 @@ export default function App() {
             {user && !isAdmin && (
               <span className="text-xs text-gray-500 ml-2">Signed in as {user.email}</span>
             )}
+            <ThemeToggle />
           </div>
         </div>
       </header>
@@ -2634,7 +2636,7 @@ export default function App() {
       <main className="mx-auto max-w-6xl px-4 py-4 space-y-6">
         {tab === "browse" ? (
           <>
-            <Card className="sticky top-[73px] z-30 bg-white shadow-md">
+            <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
               <div 
                 className="flex items-center justify-between p-3 sm:p-4 cursor-pointer hover:bg-gray-50 transition-colors"
@@ -3818,7 +3820,7 @@ Christmas at the Park`}
             )}
             
             {/* Filter Card for Manage Tab */}
-            <Card className="sticky top-[73px] z-30 bg-white shadow-md">
+            <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
               <div 
                 className="flex items-center justify-between p-3 sm:p-4 cursor-pointer hover:bg-gray-50 transition-colors"
