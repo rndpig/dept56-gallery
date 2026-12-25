@@ -4,6 +4,7 @@
  */
 
 import { useState } from "react";
+import { Button } from "./Button";
 import { updateHouse, updateAccessory } from "./lib/firebase-database";
 import { scanForEnrichments as clientSideScanner, EnrichmentScanResult } from "./enrichmentScanner";
 
@@ -34,7 +35,7 @@ interface Database {
 
 export function EnhancedDataReview({ data }: { data: Database | null }) {
   const [scanResult, setScanResult] = useState<EnrichmentScanResult | null>(null);
-  const [scanning, setScanning] = useState(false);
+  const [scanning, setScanning] = useState<false | 'houses' | 'accessories' | 'both'>(false);
   const [viewFilter, setViewFilter] = useState<'all' | 'high' | 'medium' | 'low'>('all');
   const [selectedItems, setSelectedItems] = useState<Set<string>>(new Set());
   const [processingApprovals, setProcessingApprovals] = useState(false);
@@ -42,7 +43,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
   const scanForEnrichments = async (itemType: 'houses' | 'accessories' | 'both' = 'both') => {
     if (!data) return;
     
-    setScanning(true);
+    setScanning(itemType);
     try {
       const itemsToScan = itemType === 'both' 
         ? [...data.houses, ...data.accessories]
@@ -165,38 +166,42 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
     <div className="space-y-6">
       {/* Header and Controls */}
       <div className="bg-surface rounded-lg shadow p-6">
-        <div className="flex items-center justify-between mb-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
           <div>
             <h2 className="text-xl font-semibold text-gray-900">Database Enrichment Scanner</h2>
             <p className="text-gray-600 mt-1">
               Scan your existing items against scraped data to find missing information and improvements
             </p>
           </div>
-          <button
+          <Button
+            variant="primary"
             onClick={() => scanForEnrichments('both')}
-            disabled={scanning || !data}
-            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:bg-gray-400 disabled:cursor-not-allowed"
+            busy={scanning === 'both'}
+            busyLabel="Scanning..."
+            disabled={!!scanning || !data}
           >
-            {scanning ? 'Scanning...' : 'Scan All Items'}
-          </button>
+            Scan All Items
+          </Button>
         </div>
 
         {/* Scan Options */}
-        <div className="flex gap-4 mb-4">
-          <button
+        <div className="flex flex-wrap gap-3 mb-4">
+          <Button
             onClick={() => scanForEnrichments('houses')}
-            disabled={scanning || !data}
-            className="px-3 py-1 bg-green-600 text-white rounded hover:bg-green-700 disabled:bg-gray-400"
+            busy={scanning === 'houses'}
+            busyLabel="Scanning..."
+            disabled={!!scanning || !data}
           >
             Scan Houses Only
-          </button>
-          <button
+          </Button>
+          <Button
             onClick={() => scanForEnrichments('accessories')}
-            disabled={scanning || !data}
-            className="px-3 py-1 bg-purple-600 text-white rounded hover:bg-purple-700 disabled:bg-gray-400"
+            busy={scanning === 'accessories'}
+            busyLabel="Scanning..."
+            disabled={!!scanning || !data}
           >
             Scan Accessories Only
-          </button>
+          </Button>
         </div>
 
         {/* Results Summary */}
@@ -229,7 +234,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
       {/* Filters and Actions */}
       {scanResult && scanResult.opportunities_found > 0 && (
         <div className="bg-surface rounded-lg shadow p-6">
-          <div className="flex items-center justify-between mb-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
             <div className="flex gap-4">
               <select
                 value={viewFilter}
@@ -243,29 +248,27 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
               </select>
             </div>
             
-            <div className="flex gap-2">
-              <button
+            <div className="flex flex-wrap gap-2">
+              <Button
                 onClick={() => {
                   const allIds = new Set(filteredOpportunities.map(opp => opp.db_item.id));
                   setSelectedItems(allIds);
                 }}
-                className="px-3 py-1 bg-blue-100 text-blue-700 rounded hover:bg-blue-200"
               >
                 Select All
-              </button>
-              <button
-                onClick={() => setSelectedItems(new Set())}
-                className="px-3 py-1 bg-gray-100 text-gray-700 rounded hover:bg-gray-200"
-              >
+              </Button>
+              <Button onClick={() => setSelectedItems(new Set())}>
                 Clear Selection
-              </button>
-              <button
+              </Button>
+              <Button
+                variant="primary"
                 onClick={applySelectedEnrichments}
-                disabled={selectedItems.size === 0 || processingApprovals}
-                className="px-4 py-1 bg-green-600 text-white rounded hover:bg-green-700 disabled:bg-gray-400"
+                busy={processingApprovals}
+                busyLabel="Applying..."
+                disabled={selectedItems.size === 0}
               >
-                {processingApprovals ? 'Applying...' : `Apply Selected (${selectedItems.size})`}
-              </button>
+                {`Apply Selected (${selectedItems.size})`}
+              </Button>
             </div>
           </div>
 
@@ -284,7 +287,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
                 <div className="flex items-start justify-between">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
-                      <div className={`w-4 h-4 rounded border-2 flex items-center justify-center ${
+                      <button type="button" role="checkbox" aria-checked={selectedItems.has(opportunity.db_item.id)} aria-label={`Select ${opportunity.db_item.name}`} className={`relative w-4 h-4 rounded border-2 flex items-center justify-center before:absolute before:-inset-3.5 ${
                         selectedItems.has(opportunity.db_item.id)
                           ? 'bg-green-600 border-green-600'
                           : 'border-gray-300'
@@ -294,7 +297,7 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
                             <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                           </svg>
                         )}
-                      </div>
+                      </button>
                       <h3 className="font-medium text-gray-900">{opportunity.db_item.name}</h3>
                       <span className={`px-2 py-1 rounded-full text-xs font-medium ${
                         opportunity.priority === 'high' ? 'bg-red-100 text-red-800' :
@@ -367,7 +370,9 @@ export function EnhancedDataReview({ data }: { data: Database | null }) {
       {/* No Results */}
       {scanResult && scanResult.opportunities_found === 0 && (
         <div className="bg-surface rounded-lg shadow p-8 text-center">
-          <div className="text-green-600 text-4xl mb-4">✅</div>
+          <svg className="mx-auto mb-4 h-10 w-10 text-green-600" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 13l4 4L19 7" />
+          </svg>
           <h3 className="text-lg font-medium text-gray-900 mb-2">No Enrichment Opportunities Found</h3>
           <p className="text-gray-600">
             All your items appear to have complete data, or no matches were found in the scraped dataset.

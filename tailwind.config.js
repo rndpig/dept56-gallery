@@ -36,6 +36,8 @@ for (const use of Object.keys(theme)) {
 
 /** @type {import('tailwindcss').Config} */
 export default {
+  // Hover styles only where there is a real pointer, so nothing stays lit after a tap.
+  future: { hoverOnlyWhenSupported: true },
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
