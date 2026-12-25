@@ -11,6 +11,7 @@ import { signInWithGoogle, signOut, onAuthStateChange, isAllowedUser } from "./l
 // import { DataReviewTab } from "./DataReviewTab"; // NOT ported — needs new Firestore collections + scraper migration
 import { EnhancedDataReview } from "./EnhancedDataReview";
 import { ThemeToggle } from "./ThemeToggle";
+import { Button } from "./Button";
 import Fuse from 'fuse.js';
 
 // Type for search index items
@@ -89,24 +90,6 @@ function fuzzyIncludes(hay: string, needle: string) {
 }
 
 // ------------------------ UI bits ------------------------
-function Button({
-  className = "",
-  ...props
-}: React.ButtonHTMLAttributes<HTMLButtonElement> & { className?: string }) {
-  const baseClasses = "px-3 py-2 rounded-2xl text-sm font-medium shadow-sm border active:scale-[.99] transition disabled:opacity-50 disabled:cursor-not-allowed";
-  const defaultClasses = "border-gray-200 bg-red-600 text-white hover:bg-red-700";
-  
-  return (
-    <button
-      {...props}
-      className={
-        className 
-          ? `${baseClasses} ${className}`
-          : `${baseClasses} ${defaultClasses}`
-      }
-    />
-  );
-}
 const Pill = ({ children }: { children: React.ReactNode }) => (
   <span className="inline-flex items-center px-2 py-0.5 rounded-full text-xs bg-gray-100 text-gray-700">
     {children}
@@ -123,7 +106,7 @@ function TextInput(props: React.InputHTMLAttributes<HTMLInputElement>) {
     <input
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
@@ -134,7 +117,7 @@ function TextArea(props: React.TextareaHTMLAttributes<HTMLTextAreaElement>) {
     <textarea
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-sm min-h-[90px] focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 bg-surface px-3 py-2 text-base sm:text-sm min-h-[90px] focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
@@ -145,13 +128,13 @@ function Select(props: React.SelectHTMLAttributes<HTMLSelectElement>) {
     <select
       {...props}
       className={
-        "w-full rounded-xl border border-gray-300 px-3 py-2 text-sm bg-surface focus:outline-none focus:ring-2 focus:ring-indigo-500" +
+        "w-full rounded-xl border border-gray-300 px-3 py-2 text-base sm:text-sm bg-surface focus:outline-none focus:ring-2 focus:ring-indigo-500" +
         (props.className ? " " + props.className : "")
       }
     />
   );
 }
-const Card = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => (
+const Card = ({ children, className = "" }: { children: React.ReactNode; className?: string; key?: React.Key }) => (
   <div className={"rounded-3xl border border-gray-200 bg-surface shadow-sm " + className}>
     {children}
   </div>
@@ -300,12 +283,12 @@ function HouseDetailModal({
         <Card className="overflow-hidden h-full flex flex-col">
           {/* Header */}
           <div className="flex items-center justify-between px-6 py-4 border-b bg-gray-50 flex-shrink-0">
-            <h2 className="text-xl font-semibold">{house.name}</h2>
+            <h2 className="min-w-0 pr-3 text-xl font-semibold">{house.name}</h2>
             <div className="flex gap-2">
               {isAdmin && (
                 <Button 
                   onClick={() => onEdit(house.id)}
-                  className="bg-green-700 text-white border-green-700 hover:bg-green-800"
+                  variant="primary"
                 >
                   Edit
                 </Button>
@@ -349,8 +332,10 @@ function HouseDetailModal({
                     <div>
                       <button
                         onClick={() => setSelectedImage({ url: house.photo_url!, name: house.name })}
+                        aria-pressed={selectedImage?.url === house.photo_url}
+                        aria-label={`Show ${house.name}`}
                         className={`w-full border-2 rounded overflow-hidden hover:border-blue-500 transition-colors ${
-                          selectedImage?.url === house.photo_url ? 'border-blue-500' : 'border-gray-300'
+                          selectedImage?.url === house.photo_url ? 'border-blue-600 ring-2 ring-blue-600' : 'border-gray-300'
                         }`}
                       >
                         <img
@@ -563,12 +548,12 @@ function AccessoryDetailModal({
         <Card className="overflow-hidden h-full flex flex-col">
           {/* Header */}
           <div className="flex items-center justify-between px-6 py-4 border-b bg-gray-50 flex-shrink-0">
-            <h2 className="text-xl font-semibold">{accessory.name}</h2>
+            <h2 className="min-w-0 pr-3 text-xl font-semibold">{accessory.name}</h2>
             <div className="flex gap-2">
               {isAdmin && (
                 <Button 
                   onClick={() => onEdit(accessory.id)}
-                  className="bg-green-700 text-white border-green-700 hover:bg-green-800"
+                  variant="primary"
                 >
                   Edit
                 </Button>
@@ -612,8 +597,10 @@ function AccessoryDetailModal({
                     <div>
                       <button
                         onClick={() => setSelectedImage({ url: accessory.photo_url!, name: accessory.name })}
+                        aria-pressed={selectedImage?.url === accessory.photo_url}
+                        aria-label={`Show ${accessory.name}`}
                         className={`w-full border-2 rounded overflow-hidden hover:border-blue-500 transition-colors ${
-                          selectedImage?.url === accessory.photo_url ? 'border-blue-500' : 'border-gray-300'
+                          selectedImage?.url === accessory.photo_url ? 'border-blue-600 ring-2 ring-blue-600' : 'border-gray-300'
                         }`}
                       >
                         <img
@@ -785,15 +772,15 @@ function MultiSelectChips<T extends { id: string; name: string }>({
           return (
             <button
               key={o.id}
+              type="button"
+              aria-pressed={active}
               onClick={(e) => {
                 e.preventDefault();
                 onChange(
                   active ? selectedIds.filter((id) => id !== o.id) : [...selectedIds, o.id]
                 );
               }}
-              className={`px-2 py-1 rounded-full text-xs border ${
-                active ? "bg-indigo-600 text-white border-indigo-600" : "bg-surface"
-              }`}
+              className="chip"
             >
               {o.name}
             </button>
@@ -944,8 +931,8 @@ function HouseForm({
         </Field>
       </div>
 
-      {/* Years Row - Compact, 4 columns */}
-      <div className="grid grid-cols-4 gap-3">
+      {/* Years Row */}
+      <div className="grid grid-cols-3 gap-3">
         <Field label="Released">
           <TextInput
             type="number"
@@ -1008,7 +995,7 @@ function HouseForm({
             accept="image/*"
             onChange={(e) => handleFile(e.target.files?.[0])}
             disabled={saving}
-            className="flex-1"
+            className="min-w-0 flex-1"
           />
           {photoUrl && (
             <div className="relative flex-shrink-0">
@@ -1026,10 +1013,14 @@ function HouseForm({
                   setPhotoFile(null);
                   setPhotoDeleted(true);
                 }}
-                className="absolute -top-2 -right-2 bg-red-600 text-white rounded-full w-6 h-6 flex items-center justify-center hover:bg-red-700 shadow-md"
+                className="absolute -top-2 -right-2 bg-red-600 text-white rounded-full w-6 h-6 flex items-center justify-center shadow-md before:absolute before:-inset-3"
                 title="Delete photo"
+                aria-label="Delete photo"
+                disabled={saving}
               >
-                ×
+                <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
               </button>
             </div>
           )}
@@ -1096,7 +1087,7 @@ function HouseForm({
                 }
               }}
               disabled={!linkAccessoryId || saving}
-              className="bg-green-600 text-white border-green-600 hover:bg-green-700"
+              variant="primary"
             >
               Link
             </Button>
@@ -1104,20 +1095,20 @@ function HouseForm({
         </div>
       )}
 
-      <div className="flex items-center gap-2 pt-2">
+      <div className="flex flex-wrap items-center gap-2 pt-2">
         <Button
           type="submit"
-          disabled={saving}
-          className="bg-green-700 text-white border-green-700 hover:bg-green-800"
+          busy={saving}
+          busyLabel="Saving..."
+          variant="primary"
         >
-          {saving ? "Saving..." : initial?.id ? "Update House" : "Save House"}
+          {initial?.id ? "Update House" : "Save House"}
         </Button>
         {initial?.id && onMoveToAccessory && (
           <Button
             type="button"
             onClick={() => onMoveToAccessory(initial.id!, name)}
             disabled={saving}
-            className="bg-amber-600 text-white border-amber-600 hover:bg-amber-700"
           >
             Move to Accessories
           </Button>
@@ -1127,7 +1118,8 @@ function HouseForm({
             type="button"
             onClick={() => onDelete(initial.id!, name)}
             disabled={saving}
-            className="bg-red-700 text-white border-red-700 hover:bg-red-800"
+            variant="danger"
+            className="ml-auto"
           >
             Delete
           </Button>
@@ -1275,8 +1267,8 @@ function AccessoryForm({
         </Field>
       </div>
 
-      {/* Years Row - Compact, 4 columns */}
-      <div className="grid grid-cols-4 gap-3">
+      {/* Years Row */}
+      <div className="grid grid-cols-3 gap-3">
         <Field label="Released">
           <TextInput
             type="number"
@@ -1339,7 +1331,7 @@ function AccessoryForm({
             accept="image/*"
             onChange={(e) => handleFile(e.target.files?.[0])}
             disabled={saving}
-            className="flex-1"
+            className="min-w-0 flex-1"
           />
           {photoUrl && (
             <div className="relative flex-shrink-0">
@@ -1357,10 +1349,14 @@ function AccessoryForm({
                   setPhotoFile(null);
                   setPhotoDeleted(true);
                 }}
-                className="absolute -top-2 -right-2 bg-red-600 text-white rounded-full w-6 h-6 flex items-center justify-center hover:bg-red-700 shadow-md"
+                className="absolute -top-2 -right-2 bg-red-600 text-white rounded-full w-6 h-6 flex items-center justify-center shadow-md before:absolute before:-inset-3"
                 title="Delete photo"
+                aria-label="Delete photo"
+                disabled={saving}
               >
-                ×
+                <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 6l12 12M18 6L6 18" />
+                </svg>
               </button>
             </div>
           )}
@@ -1427,7 +1423,7 @@ function AccessoryForm({
                 }
               }}
               disabled={!linkHouseId || saving}
-              className="bg-green-600 text-white border-green-600 hover:bg-green-700"
+              variant="primary"
             >
               Link
             </Button>
@@ -1435,20 +1431,20 @@ function AccessoryForm({
         </div>
       )}
 
-      <div className="flex items-center gap-2 pt-2">
+      <div className="flex flex-wrap items-center gap-2 pt-2">
         <Button
           type="submit"
-          disabled={saving}
-          className="bg-green-700 text-white border-green-700 hover:bg-green-800"
+          busy={saving}
+          busyLabel="Saving..."
+          variant="primary"
         >
-          {saving ? "Saving..." : initial?.id ? "Update Accessory" : "Save Accessory"}
+          {initial?.id ? "Update Accessory" : "Save Accessory"}
         </Button>
         {initial?.id && onMoveToHouse && (
           <Button
             type="button"
             onClick={() => onMoveToHouse(initial.id!, name)}
             disabled={saving}
-            className="bg-amber-600 text-white border-amber-600 hover:bg-amber-700"
           >
             Move to Houses
           </Button>
@@ -1458,7 +1454,8 @@ function AccessoryForm({
             type="button"
             onClick={() => onDelete(initial.id!, name)}
             disabled={saving}
-            className="bg-red-700 text-white border-red-700 hover:bg-red-800"
+            variant="danger"
+            className="ml-auto"
           >
             Delete
           </Button>
@@ -1752,9 +1749,10 @@ export default function App() {
   }, [data, q, houseFilter, accessoryFilter, collectionFilter, yearFrom, yearTo, showDuplicatesOnly, showNoPhotosOnly, duplicateItemIds]);
 
   // Load data from Firebase
-  const loadData = async () => {
+  // quiet: keep the page up and let the button that asked show the wait.
+  const loadData = async (quiet = false) => {
     try {
-      setLoading(true);
+      if (!quiet) setLoading(true);
       setError(null);
       console.log("Starting to fetch data from Firebase...");
       
@@ -1874,7 +1872,7 @@ export default function App() {
     return (
       <div className="min-h-screen grid place-items-center bg-gradient-to-b from-page-top to-page">
         <div className="text-center">
-          <div className="inline-grid place-items-center h-16 w-16 rounded-2xl bg-red-600 text-white font-bold text-2xl mb-4 animate-pulse">
+          <div className="inline-grid place-items-center h-16 w-16 rounded-2xl bg-red-600 text-white font-bold text-2xl mb-4 animate-pulse motion-reduce:animate-none">
             56
           </div>
           <div className="text-gray-600">Loading your collection...</div>
@@ -1900,7 +1898,7 @@ export default function App() {
               <div><strong>Has API Key:</strong> {import.meta.env.VITE_FIREBASE_API_KEY ? 'Yes' : 'NO - THIS IS THE PROBLEM'}</div>
             </div>
             
-            <Button onClick={loadData} className="bg-red-600 text-white hover:bg-red-700">
+            <Button onClick={() => loadData()} variant="primary">
               Retry
             </Button>
             
@@ -2389,7 +2387,8 @@ export default function App() {
     }
   }
 
-  // UI cards
+  // UI cards. Called as functions, not <components>: they live inside App, so as components every
+  // re-render would replace them and drop keyboard focus.
   function HouseCard({ h }: { h: House }) {
     // Get unique accessories with photos only
     const accessoryMap = new Map<string, { linkId: string; a: Accessory }>();
@@ -2417,11 +2416,8 @@ export default function App() {
       .filter(Boolean) as Tag[];
     
     return (
-      <Card className="overflow-hidden cursor-pointer hover:shadow-lg transition-shadow">
-        <div
-          className="block w-full"
-          onClick={() => houseModal.show(h)}
-        >
+      <Card key={h.id} className="relative overflow-hidden transition-shadow hover:shadow-lg">
+        <div className="block w-full">
           {h.photo_url ? (
             <img src={h.photo_url} alt={h.name} className="w-full h-48 object-cover" />
           ) : (
@@ -2429,12 +2425,9 @@ export default function App() {
           )}
         </div>
         <div className="p-3 space-y-2">
-          <div 
-            className="font-semibold leading-tight cursor-pointer hover:text-indigo-600"
-            onClick={() => houseModal.show(h)}
-          >
+          <button type="button" className="card-button block w-full text-left font-semibold leading-tight" onClick={() => houseModal.show(h)}>
             {h.name}
-          </div>
+          </button>
           {colls.length > 0 && (
             <div className="flex gap-2 flex-wrap">
               {colls.map((c) => (
@@ -2481,11 +2474,8 @@ export default function App() {
       .filter(Boolean) as Tag[];
     
     return (
-      <Card className="overflow-hidden cursor-pointer hover:shadow-lg transition-shadow">
-        <div
-          className="block w-full"
-          onClick={() => accessoryModal.show(a)}
-        >
+      <Card key={a.id} className="relative overflow-hidden transition-shadow hover:shadow-lg">
+        <div className="block w-full">
           {a.photo_url ? (
             <img src={a.photo_url} alt={a.name} className="w-full h-48 object-cover" />
           ) : (
@@ -2493,12 +2483,9 @@ export default function App() {
           )}
         </div>
         <div className="p-3 space-y-2">
-          <div 
-            className="font-semibold leading-tight cursor-pointer hover:text-indigo-600"
-            onClick={() => accessoryModal.show(a)}
-          >
+          <button type="button" className="card-button block w-full text-left font-semibold leading-tight" onClick={() => accessoryModal.show(a)}>
             {a.name}
-          </div>
+          </button>
           {colls.length > 0 && (
             <div className="flex gap-2 flex-wrap">
               {colls.map((c) => (
@@ -2596,7 +2583,7 @@ export default function App() {
           <div className="ml-auto flex items-center gap-1 sm:gap-2">
             <Button 
               onClick={() => setTab("browse")} 
-              className={tab === "browse" ? "bg-gray-100 text-gray-900 border-gray-300" : "bg-green-700 text-white border-green-700 hover:bg-green-800"}
+              aria-current={tab === "browse" ? "page" : undefined}
             >
               Browse
             </Button>
@@ -2622,7 +2609,7 @@ export default function App() {
                   }
                 }
               }} 
-              className={tab === "manage" ? "bg-gray-100 text-gray-900 border-gray-300" : "bg-red-700 text-white border-red-700 hover:bg-red-800"}
+              aria-current={tab === "manage" ? "page" : undefined}
             >
               Manage
             </Button>
@@ -2639,11 +2626,13 @@ export default function App() {
           <>
             <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
-              <div 
-                className="flex items-center justify-between p-3 sm:p-4 cursor-pointer hover:bg-gray-50 transition-colors"
+              <button
+                type="button"
+                aria-expanded={!filtersCollapsed}
+                className="flex w-full items-center justify-between rounded-3xl p-3 text-left transition-colors hover:bg-gray-50 active:bg-gray-200 focus-visible:!-outline-offset-2 sm:p-4"
                 onClick={() => setFiltersCollapsed(!filtersCollapsed)}
               >
-                <div className="flex items-center gap-2">
+                <span className="flex items-center gap-2">
                   <span className="font-semibold text-gray-700">
                     {filtersCollapsed ? "Show Filters & Navigation" : "Hide Filters & Navigation"}
                   </span>
@@ -2652,7 +2641,7 @@ export default function App() {
                       ({browseView === "houses" ? "Houses" : browseView === "accessories" ? "Accessories" : browseView === "both" ? "Both" : "None"})
                     </span>
                   )}
-                </div>
+                </span>
                 <svg 
                   className={`w-5 h-5 text-gray-600 transition-transform ${filtersCollapsed ? '' : 'rotate-180'}`}
                   fill="none" 
@@ -2661,7 +2650,7 @@ export default function App() {
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
-              </div>
+              </button>
 
               {/* Collapsible Content */}
               {!filtersCollapsed && (
@@ -2701,10 +2690,7 @@ export default function App() {
                     setBrowseView("houses");
                   }
                 }}
-                className={browseView === "houses" 
-                  ? "bg-red-700 text-white border-red-700" 
-                  : "bg-red-600 text-white border-red-600 hover:bg-red-700"
-                }
+                aria-pressed={browseView === "houses"}
               >
                 {tab === "manage" 
                   ? `Houses (${data.houses.length})`
@@ -2744,10 +2730,7 @@ export default function App() {
                     setBrowseView("accessories");
                   }
                 }}
-                className={browseView === "accessories" 
-                  ? "bg-green-700 text-white border-green-700" 
-                  : "bg-green-600 text-white border-green-600 hover:bg-green-700"
-                }
+                aria-pressed={browseView === "accessories"}
               >
                 {tab === "manage"
                   ? `Accessories (${data.accessories.length})`
@@ -2787,10 +2770,7 @@ export default function App() {
                     setBrowseView("both");
                   }
                 }}
-                className={browseView === "both" 
-                  ? "bg-gray-700 text-white border-gray-700" 
-                  : "bg-gray-600 text-white border-gray-600 hover:bg-gray-700"
-                }
+                aria-pressed={browseView === "both"}
               >
                 {tab === "manage"
                   ? "All"
@@ -2803,30 +2783,21 @@ export default function App() {
                 <>
                   <Button 
                     onClick={toggleDuplicateFilter}
-                    className={showDuplicatesOnly 
-                      ? "bg-orange-700 text-white border-orange-700" 
-                      : "bg-orange-600 text-white border-orange-600 hover:bg-orange-700"
-                    }
+                    aria-pressed={showDuplicatesOnly}
                     title={showDuplicatesOnly ? "Show all items" : "Show only duplicates"}
                   >
                     {showDuplicatesOnly ? "Show All" : "Show Duplicates"}
                   </Button>
                   <Button 
                     onClick={toggleUnlinkedHousesFilter}
-                    className={showUnlinkedHousesOnly 
-                      ? "bg-blue-700 text-white border-blue-700" 
-                      : "bg-blue-600 text-white border-blue-600 hover:bg-blue-700"
-                    }
+                    aria-pressed={showUnlinkedHousesOnly}
                     title={showUnlinkedHousesOnly ? "Show all houses" : "Show only houses without linked accessories"}
                   >
                     {showUnlinkedHousesOnly ? "Show All" : "Unlinked Houses"}
                   </Button>
                   <Button 
                     onClick={toggleNoPhotosFilter}
-                    className={showNoPhotosOnly 
-                      ? "bg-purple-700 text-white border-purple-700" 
-                      : "bg-purple-600 text-white border-purple-600 hover:bg-purple-700"
-                    }
+                    aria-pressed={showNoPhotosOnly}
                     title={showNoPhotosOnly ? "Show all items" : "Show only items without photos"}
                   >
                     {showNoPhotosOnly ? "Show All" : "No Photos"}
@@ -2836,8 +2807,8 @@ export default function App() {
             </div>
 
             {/* Second row: Search and Filter fields */}
-            <div className="grid grid-cols-1 sm:grid-cols-12 gap-3 items-end pt-2 border-t">
-              <div className="sm:col-span-3">
+            <div className="grid grid-cols-2 sm:grid-cols-12 gap-3 items-end pt-2 border-t">
+              <div className="col-span-2 sm:col-span-3">
                 <Field label="Search">
                   <TextInput
                     value={q}
@@ -3014,7 +2985,7 @@ export default function App() {
                     ) : (
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {filteredHouses.map((h) => (
-                          <HouseCard key={h.id} h={h} />
+                          HouseCard({ h })
                         ))}
                       </div>
                     )}
@@ -3032,7 +3003,7 @@ export default function App() {
                     ) : (
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {filteredAccessories.map((a) => (
-                          <AccessoryCard key={a.id} a={a} />
+                          AccessoryCard({ a })
                         ))}
                       </div>
                     )}
@@ -3057,7 +3028,7 @@ export default function App() {
                     ) : (
                       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                         {filteredHouses.map((h) => (
-                          <HouseCard key={h.id} h={h} />
+                          HouseCard({ h })
                         ))}
                       </div>
                     )}
@@ -3077,7 +3048,7 @@ export default function App() {
                     ) : (
                       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                         {filteredAccessories.map((a) => (
-                          <AccessoryCard key={a.id} a={a} />
+                          AccessoryCard({ a })
                         ))}
                       </div>
                     )}
@@ -3089,7 +3060,10 @@ export default function App() {
         ) : !isAdmin ? (
           <Card className="p-8 text-center">
             <div className="space-y-4">
-              <div className="text-6xl">🔒</div>
+              <svg className="mx-auto h-12 w-12 text-gray-500" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5" y="11" width="14" height="9" rx="2" />
+                <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+              </svg>
               <div className="text-xl font-semibold text-gray-900">Admin Access Required</div>
               <div className="text-gray-600">
                 Please sign in with an authorized account to access the management features.
@@ -3105,9 +3079,9 @@ export default function App() {
                       alert(err.message || 'Unable to sign in. Please try again.');
                     }
                   }}
-                  className="bg-blue-600 text-white border-blue-600 hover:bg-blue-700"
+                  variant="primary"
                 >
-                  <svg className="w-4 h-4 mr-2 inline-block" viewBox="0 0 24 24" fill="currentColor">
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
                     <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
                     <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
@@ -3134,7 +3108,6 @@ export default function App() {
                     await signOut();
                     setTab("browse"); // Return to browse on logout
                   }}
-                  className="bg-gray-200 text-gray-700 border-gray-300 hover:bg-gray-300"
                 >
                   Logout
                 </Button>
@@ -3144,30 +3117,21 @@ export default function App() {
               <div className="flex flex-wrap gap-3">
                 <Button
                   onClick={() => setManageView("edit")}
-                  className={manageView === "edit" 
-                    ? "bg-blue-600 text-white border-blue-600" 
-                    : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                  }
+                  aria-pressed={manageView === "edit"}
                 >
-                  📝 Edit Items
+                  Edit Items
                 </Button>
                 <Button
                   onClick={() => setManageView("dataReview")}
-                  className={manageView === "dataReview" 
-                    ? "bg-green-600 text-white border-green-600" 
-                    : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                  }
+                  aria-pressed={manageView === "dataReview"}
                 >
-                  🔍 Data Review
+                  Data Review
                 </Button>
                 <Button
                   onClick={() => setManageView("import")}
-                  className={manageView === "import" 
-                    ? "bg-purple-600 text-white border-purple-600" 
-                    : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                  }
+                  aria-pressed={manageView === "import"}
                 >
-                  📥 Import Houses
+                  Import Houses
                 </Button>
               </div>
             </Card>
@@ -3340,9 +3304,10 @@ export default function App() {
                               // Switch to browse tab to show the filtered results
                               setTab("browse");
                             }}
-                            className={`w-full justify-start ${showDuplicatesOnly ? 'bg-orange-600 text-white' : 'bg-gray-100 text-gray-700'}`}
+                            aria-pressed={showDuplicatesOnly}
+                            className="w-full !justify-start"
                           >
-                            🔍 {showDuplicatesOnly ? "Hide" : "Show"} Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
+                            {showDuplicatesOnly ? "Hide" : "Show"} Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
                           </Button>
                           <Button 
                             onClick={() => {
@@ -3350,9 +3315,10 @@ export default function App() {
                               // Switch to browse tab to show the filtered results
                               setTab("browse");
                             }}
-                            className={`w-full justify-start ${showUnlinkedHousesOnly ? 'bg-blue-600 text-white' : 'bg-gray-100 text-gray-700'}`}
+                            aria-pressed={showUnlinkedHousesOnly}
+                            className="w-full !justify-start"
                           >
-                            🏠 {showUnlinkedHousesOnly ? "Hide" : "Show"} Unlinked Houses ({data.houses.filter(h => data.houseAccessoryLinks.filter(l => l.house_id === h.id).length === 0).length})
+                            {showUnlinkedHousesOnly ? "Hide" : "Show"} Unlinked Houses ({data.houses.filter(h => data.houseAccessoryLinks.filter(l => l.house_id === h.id).length === 0).length})
                           </Button>
                           <Button 
                             onClick={() => {
@@ -3360,9 +3326,10 @@ export default function App() {
                               // Switch to browse tab to show the filtered results
                               setTab("browse");
                             }}
-                            className={`w-full justify-start ${showNoPhotosOnly ? 'bg-purple-600 text-white' : 'bg-gray-100 text-gray-700'}`}
+                            aria-pressed={showNoPhotosOnly}
+                            className="w-full !justify-start"
                           >
-                            📷 {showNoPhotosOnly ? "Hide" : "Show"} No Photos ({[...data.houses, ...data.accessories].filter(item => !item.photo_url).length})
+                            {showNoPhotosOnly ? "Hide" : "Show"} No Photos ({[...data.houses, ...data.accessories].filter(item => !item.photo_url).length})
                           </Button>
                         </div>
                       </Card>
@@ -3401,9 +3368,7 @@ export default function App() {
                             <Button
                               onClick={() => addLink(linkHouseId, linkAccId)}
                               disabled={!canLink}
-                              className={`bg-emerald-600 text-white border-emerald-600 hover:bg-emerald-700 ${
-                                !canLink ? "opacity-60 cursor-not-allowed" : ""
-                              }`}
+                              variant="primary"
                             >
                               Link
                             </Button>
@@ -3455,7 +3420,7 @@ export default function App() {
                         <SectionTitle>Data Tools</SectionTitle>
                         <div className="pt-3 flex flex-wrap gap-2">
                           <Button onClick={exportJSON}>Export JSON</Button>
-                          <Button onClick={loadData}>Refresh Data</Button>
+                          <Button onClick={() => loadData(true)}>Refresh Data</Button>
                         </div>
                         <p className="text-xs text-gray-500 pt-2">
                           Data is automatically synced to the cloud. Export for backup purposes.
@@ -3507,14 +3472,15 @@ Christmas at the Park`}
                       <div className="flex gap-3">
                         <Button
                           onClick={handleImportHouses}
-                          disabled={importLoading || !importText.trim()}
-                          className="bg-purple-600 text-white border-purple-600 hover:bg-purple-700 disabled:bg-gray-300"
+                          busy={importLoading}
+                          busyLabel="Searching..."
+                          disabled={!importText.trim()}
+                          variant="primary"
                         >
-                          {importLoading ? "🔄 Searching..." : "🔍 Search & Import"}
+                          Search & Import
                         </Button>
                         <Button
                           onClick={() => setImportText("")}
-                          className="bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
                         >
                           Clear
                         </Button>
@@ -3529,7 +3495,7 @@ Christmas at the Park`}
 
                   {importStep === "results" && importResults && (
                     <div className="space-y-4">
-                      <div className="flex items-center justify-between">
+                      <div className="flex flex-wrap items-center justify-between gap-3">
                         <div>
                           <h3 className="font-semibold text-gray-900">Import Results</h3>
                           <div className="text-sm text-gray-600">
@@ -3539,13 +3505,12 @@ Christmas at the Park`}
                         <div className="flex gap-2">
                           <Button
                             onClick={resetImport}
-                            className="bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
                           >
                             Start Over
                           </Button>
                           <Button
                             onClick={() => setImportStep("review")}
-                            className="bg-green-600 text-white border-green-600 hover:bg-green-700"
+                            variant="primary"
                           >
                             Review & Approve
                           </Button>
@@ -3628,7 +3593,7 @@ Christmas at the Park`}
 
                   {importStep === "review" && importResults && (
                     <div className="space-y-4">
-                      <div className="flex items-center justify-between">
+                      <div className="flex flex-wrap items-center justify-between gap-3">
                         <div>
                           <h3 className="font-semibold text-gray-900">Review & Approve</h3>
                           <div className="text-sm text-gray-600">
@@ -3638,16 +3603,17 @@ Christmas at the Park`}
                         <div className="flex gap-2">
                           <Button
                             onClick={() => setImportStep("results")}
-                            className="bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
                           >
                             ← Back to Results
                           </Button>
                           <Button
                             onClick={approveSelectedItems}
-                            disabled={selectedForApproval.size === 0 || approvalInProgress}
-                            className="bg-green-600 text-white border-green-600 hover:bg-green-700 disabled:bg-gray-300"
+                            busy={approvalInProgress}
+                            busyLabel="Adding..."
+                            disabled={selectedForApproval.size === 0}
+                            variant="primary"
                           >
-                            {approvalInProgress ? "Adding..." : `Add ${selectedForApproval.size} Houses`}
+                            {`Add ${selectedForApproval.size} Houses`}
                           </Button>
                         </div>
                       </div>
@@ -3668,7 +3634,7 @@ Christmas at the Park`}
                                   onClick={() => toggleItemSelection(actualIndex)}
                                 >
                                   <div className="flex-shrink-0 pt-1">
-                                    <div className={`w-5 h-5 rounded border-2 flex items-center justify-center ${
+                                    <button type="button" role="checkbox" aria-checked={isSelected} aria-label={`Select ${result.scraped_data?.name || result.input_name}`} className={`relative w-5 h-5 rounded border-2 flex items-center justify-center before:absolute before:-inset-3 ${
                                       isSelected 
                                         ? 'bg-green-600 border-green-600' 
                                         : 'border-gray-300'
@@ -3678,7 +3644,7 @@ Christmas at the Park`}
                                           <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                                         </svg>
                                       )}
-                                    </div>
+                                    </button>
                                   </div>
                                   
                                   <div className="flex-1 min-w-0">
@@ -3783,12 +3749,11 @@ Christmas at the Park`}
 
                       {importResults.filter(r => r.status === 'found').length === 0 && (
                         <div className="text-center py-8 text-gray-500">
-                          <div className="text-2xl mb-2">�</div>
-                          <div>No houses found to review. Try different search terms.</div>
+                                                    <div>No houses found to review. Try different search terms.</div>
                         </div>
                       )}
 
-                      <div className="flex items-center justify-between pt-4 border-t">
+                      <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t">
                         <div className="text-sm text-gray-600">
                           {importResults.filter(r => r.status === 'found').length} house(s) available for import
                         </div>
@@ -3802,13 +3767,11 @@ Christmas at the Park`}
                               );
                               setSelectedForApproval(foundIndices);
                             }}
-                            className="bg-blue-100 text-blue-700 border-blue-300 hover:bg-blue-200"
                           >
                             Select All
                           </Button>
                           <Button
                             onClick={() => setSelectedForApproval(new Set())}
-                            className="bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
                           >
                             Clear Selection
                           </Button>
@@ -3823,11 +3786,13 @@ Christmas at the Park`}
             {/* Filter Card for Manage Tab */}
             <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
-              <div 
-                className="flex items-center justify-between p-3 sm:p-4 cursor-pointer hover:bg-gray-50 transition-colors"
+              <button
+                type="button"
+                aria-expanded={!filtersCollapsed}
+                className="flex w-full items-center justify-between rounded-3xl p-3 text-left transition-colors hover:bg-gray-50 active:bg-gray-200 focus-visible:!-outline-offset-2 sm:p-4"
                 onClick={() => setFiltersCollapsed(!filtersCollapsed)}
               >
-                <div className="flex items-center gap-2">
+                <span className="flex items-center gap-2">
                   <span className="font-semibold text-gray-700">
                     {filtersCollapsed ? "Show Filters & Navigation" : "Hide Filters & Navigation"}
                   </span>
@@ -3836,7 +3801,7 @@ Christmas at the Park`}
                       ({browseView === "houses" ? "Houses" : browseView === "accessories" ? "Accessories" : browseView === "both" ? "Both" : "None"})
                     </span>
                   )}
-                </div>
+                </span>
                 <svg 
                   className={`w-5 h-5 text-gray-600 transition-transform ${filtersCollapsed ? '' : 'rotate-180'}`}
                   fill="none" 
@@ -3845,7 +3810,7 @@ Christmas at the Park`}
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
-              </div>
+              </button>
 
               {/* Collapsible Content */}
               {!filtersCollapsed && (
@@ -3855,30 +3820,21 @@ Christmas at the Park`}
                     <div className="flex gap-2 justify-center">
                       <Button
                         onClick={() => setBrowseView("houses")}
-                        className={browseView === "houses" 
-                          ? "bg-blue-600 text-white border-blue-600" 
-                          : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                        }
+                        aria-pressed={browseView === "houses"}
                       >
-                        🏠 Houses
+                        Houses
                       </Button>
                       <Button
                         onClick={() => setBrowseView("accessories")}
-                        className={browseView === "accessories" 
-                          ? "bg-green-600 text-white border-green-600" 
-                          : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                        }
+                        aria-pressed={browseView === "accessories"}
                       >
-                        🎄 Accessories
+                        Accessories
                       </Button>
                       <Button
                         onClick={() => setBrowseView("both")}
-                        className={browseView === "both" 
-                          ? "bg-purple-600 text-white border-purple-600" 
-                          : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                        }
+                        aria-pressed={browseView === "both"}
                       >
-                        📋 All
+                        All
                       </Button>
                     </div>
 
@@ -3901,30 +3857,21 @@ Christmas at the Park`}
                             <div className="flex flex-wrap gap-2">
                               <Button
                                 onClick={toggleDuplicateFilter}
-                                className={showDuplicatesOnly 
-                                  ? "bg-orange-600 text-white border-orange-600" 
-                                  : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                                }
+                                aria-pressed={showDuplicatesOnly}
                               >
-                                🔍 Show Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
+                                Show Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
                               </Button>
                               <Button
                                 onClick={toggleUnlinkedHousesFilter}
-                                className={showUnlinkedHousesOnly 
-                                  ? "bg-blue-600 text-white border-blue-600" 
-                                  : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                                }
+                                aria-pressed={showUnlinkedHousesOnly}
                               >
-                                🔗 Unlinked Houses ({unlinkedHousesCount})
+                                Unlinked Houses ({unlinkedHousesCount})
                               </Button>
                               <Button
                                 onClick={toggleNoPhotosFilter}
-                                className={showNoPhotosOnly 
-                                  ? "bg-red-600 text-white border-red-600" 
-                                  : "bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200"
-                                }
+                                aria-pressed={showNoPhotosOnly}
                               >
-                                📷 No Photos ({noPhotosCount})
+                                No Photos ({noPhotosCount})
                               </Button>
                             </div>
                           </div>
@@ -4043,7 +3990,6 @@ Christmas at the Park`}
                       </div>
                       <Button 
                         onClick={toggleDuplicateFilter}
-                        className="bg-orange-600 text-white border-orange-600 hover:bg-orange-700"
                       >
                         Clear Filter
                       </Button>
@@ -4064,7 +4010,7 @@ Christmas at the Park`}
                       </div>
                       <Button 
                         onClick={toggleUnlinkedHousesFilter}
-                        className="bg-blue-600 text-white border-blue-600 hover:bg-blue-700"
+                        variant="primary"
                       >
                         Clear Filter
                       </Button>
@@ -4085,7 +4031,6 @@ Christmas at the Park`}
                       </div>
                       <Button 
                         onClick={toggleNoPhotosFilter}
-                        className="bg-purple-600 text-white border-purple-600 hover:bg-purple-700"
                       >
                         Clear Filter
                       </Button>
@@ -4107,10 +4052,7 @@ Christmas at the Park`}
                     ) : (
                       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {filteredHouses.map((house) => (
-                          <HouseCard
-                            key={house.id}
-                            h={house}
-                          />
+                          HouseCard({ h: house })
                         ))}
                       </div>
                     )}
@@ -4130,10 +4072,7 @@ Christmas at the Park`}
                       ) : (
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                           {filteredHouses.map((house) => (
-                            <HouseCard
-                              key={house.id}
-                              h={house}
-                            />
+                            HouseCard({ h: house })
                           ))}
                         </div>
                       )}
@@ -4151,10 +4090,7 @@ Christmas at the Park`}
                       ) : (
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                           {filteredAccessories.map((accessory) => (
-                            <AccessoryCard
-                              key={accessory.id}
-                              a={accessory}
-                            />
+                            AccessoryCard({ a: accessory })
                           ))}
                         </div>
                       )}
@@ -4278,19 +4214,26 @@ Christmas at the Park`}
   );
 }
 
-function AddOneLine({ label, onAdd }: { label: string; onAdd: (name: string) => void }) {
+function AddOneLine({ label, onAdd }: { label: string; onAdd: (name: string) => Promise<void> }) {
   const [v, setV] = useState("");
+  const [adding, setAdding] = useState(false);
   return (
     <form
       className="flex gap-2"
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        onAdd(v);
-        setV("");
+        if (adding) return;
+        setAdding(true);
+        try {
+          await onAdd(v);
+          setV("");
+        } finally {
+          setAdding(false);
+        }
       }}
     >
       <TextInput value={v} onChange={(e) => setV(e.target.value)} placeholder={label} />
-      <Button type="submit">Add</Button>
+      <Button type="submit" busy={adding} busyLabel="Adding..." disabled={!v.trim()}>Add</Button>
     </form>
   );
 }

@@ -80,7 +80,7 @@ function Step({ progress, onChange }: { progress: Progress; onChange: (p: Progre
 
       {mode === 'tour' && (
         <details className="rounded-xl bg-emerald-900 px-4 py-3">
-          <summary className={`cursor-pointer rounded ${focusRing}`}>Look closer: {piece.question}</summary>
+          <summary className={`-my-3 cursor-pointer rounded py-3 ${focusRing}`}>Look closer: {piece.question}</summary>
           <p className="mt-2 font-semibold text-amber-200">{piece.answer}</p>
         </details>
       )}
@@ -180,13 +180,13 @@ export default function Tour() {
                 key={mode}
                 type="button"
                 onClick={() => update(start(mode, pieces))}
-                className={`w-full rounded-2xl bg-emerald-900 p-5 text-left active:bg-emerald-800 ${focusRing}`}
+                className={`w-full rounded-2xl bg-emerald-900 p-5 text-left hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}
               >
                 <span className="block text-xl font-semibold text-amber-200">{title}</span>
                 <span className="mt-1 block">{blurb}</span>
               </button>
             ))}
-            <a href="/tour/vote" className={`block rounded-2xl bg-emerald-900 p-5 active:bg-emerald-800 ${focusRing}`}>
+            <a href="/tour/vote" className={`block rounded-2xl bg-emerald-900 p-5 hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>
               <span className="block text-xl font-semibold text-amber-200">Vote for your favorite</span>
               <span className="mt-1 block">Pick the house you love most. One vote per phone.</span>
             </a>
@@ -198,7 +198,7 @@ export default function Tour() {
             <Step key={progress.queue[0]} progress={progress} onChange={update} />
             <button
               type="button"
-              className={`mt-6 w-full rounded py-3 text-emerald-200 underline ${focusRing}`}
+              className={`mt-6 w-full rounded py-3 text-emerald-200 underline hover:bg-emerald-900 active:bg-emerald-800 ${focusRing}`}
               onClick={() => update(null)}
             >
               Start over
