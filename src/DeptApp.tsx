@@ -829,8 +829,7 @@ function HouseForm({
   const [saving, setSaving] = useState(false);
   const [linkAccessoryId, setLinkAccessoryId] = useState<string>("");
 
-  // Update form when initial changes (when user selects a different house)
-  React.useEffect(() => {
+  function reset() {
     setName(initial?.name || "");
     setYear(initial?.year);
     setRetiredYear(initial?.retired_year);
@@ -846,7 +845,10 @@ function HouseForm({
     setTagIds(initial?.tagIds || []);
     setPhotoFile(null);
     setPhotoDeleted(false);
-  }, [initial]);
+  }
+
+  // Update form when initial changes (when user selects a different house)
+  React.useEffect(reset, [initial]);
 
   async function handleFile(file?: File) {
     if (file) {
@@ -862,6 +864,7 @@ function HouseForm({
     <form
       onSubmit={async (e) => {
         e.preventDefault();
+        const form = e.currentTarget;
         setSaving(true);
         try {
           let finalPhotoUrl = photoUrl;
@@ -888,6 +891,10 @@ function HouseForm({
             purchased_year: purchasedYear,
           };
           await onSave(h, collectionIds, tagIds, initial?.id);
+          // Saved. A new item leaves `initial` unchanged, so clear it here or a second tap adds it twice.
+          const fileInput = form.querySelector<HTMLInputElement>('input[type=file]');
+          if (fileInput) fileInput.value = '';
+          if (!initial?.id) reset();
         } catch (error) {
           console.error("Error saving house:", error);
           const errorMessage = error instanceof Error ? error.message : String(error);
@@ -1167,8 +1174,7 @@ function AccessoryForm({
   const [saving, setSaving] = useState(false);
   const [linkHouseId, setLinkHouseId] = useState<string>("");
 
-  // Update form when initial changes (when user selects a different accessory)
-  React.useEffect(() => {
+  function reset() {
     setName(initial?.name || "");
     setYear(initial?.year);
     setRetiredYear(initial?.retired_year);
@@ -1184,7 +1190,10 @@ function AccessoryForm({
     setTagIds(initial?.tagIds || []);
     setPhotoFile(null);
     setPhotoDeleted(false);
-  }, [initial]);
+  }
+
+  // Update form when initial changes (when user selects a different accessory)
+  React.useEffect(reset, [initial]);
 
   async function handleFile(file?: File) {
     if (file) {
@@ -1199,6 +1208,7 @@ function AccessoryForm({
     <form
       onSubmit={async (e) => {
         e.preventDefault();
+        const form = e.currentTarget;
         setSaving(true);
         try {
           let finalPhotoUrl = photoUrl;
@@ -1224,6 +1234,10 @@ function AccessoryForm({
             purchased_year: purchasedYear,
           };
           await onSave(a, collectionIds, tagIds, initial?.id);
+          // Saved. A new item leaves `initial` unchanged, so clear it here or a second tap adds it twice.
+          const fileInput = form.querySelector<HTMLInputElement>('input[type=file]');
+          if (fileInput) fileInput.value = '';
+          if (!initial?.id) reset();
         } catch (error) {
           console.error("Error saving accessory:", error);
           const errorMessage = error instanceof Error ? error.message : String(error);
@@ -1749,7 +1763,8 @@ export default function App() {
   }, [data, q, houseFilter, accessoryFilter, collectionFilter, yearFrom, yearTo, showDuplicatesOnly, showNoPhotosOnly, duplicateItemIds]);
 
   // Load data from Firebase
-  // quiet: keep the page up and let the button that asked show the wait.
+  // quiet: keep the page up and let the button that asked show the wait. Use it after every change:
+  // the splash would unmount the form and its button, and lose the scroll position and focus.
   const loadData = async (quiet = false) => {
     try {
       if (!quiet) setLoading(true);
@@ -1954,7 +1969,7 @@ export default function App() {
         houseId = newHouse.id;
       }
       
-      await loadData(); // Refresh data
+      await loadData(true); // Refresh data
       // Stay in current tab instead of switching to browse
       // setTab("browse");
       // setBrowseView("both");
@@ -2000,7 +2015,7 @@ export default function App() {
         accessoryId = newAccessory.id;
       }
       
-      await loadData(); // Refresh data
+      await loadData(true); // Refresh data
       // Stay in current tab instead of switching to browse
       // setTab("browse");
       // setBrowseView("both");
@@ -2020,7 +2035,7 @@ export default function App() {
     if (exists) return;
     try {
       await db.linkHouseToAccessory(houseId, accessoryId);
-      await loadData();
+      await loadData(true);
     } catch (error) {
       console.error("Error linking:", error);
       alert("Failed to link. Please try again.");
@@ -2030,7 +2045,7 @@ export default function App() {
   async function unlink(linkId: string) {
     try {
       await db.unlinkHouseFromAccessory(linkId);
-      await loadData();
+      await loadData(true);
     } catch (error) {
       console.error("Error unlinking:", error);
       alert("Failed to unlink. Please try again.");
@@ -2045,7 +2060,7 @@ export default function App() {
     
     try {
       await db.deleteHouse(houseId);
-      await loadData();
+      await loadData(true);
       setEditHouseId(""); // Clear the edit selection
       alert("House deleted successfully.");
     } catch (error) {
@@ -2062,7 +2077,7 @@ export default function App() {
     
     try {
       await db.deleteAccessory(accessoryId);
-      await loadData();
+      await loadData(true);
       setEditAccessoryId(""); // Clear the edit selection
       alert("Accessory deleted successfully.");
     } catch (error) {
@@ -2115,7 +2130,7 @@ export default function App() {
       // Delete the accessory (this also removes links)
       await db.deleteAccessory(accessoryId);
       
-      await loadData();
+      await loadData(true);
       setEditAccessoryId(""); // Clear the edit selection
       alert(`"${accessoryName}" moved to Houses successfully.`);
     } catch (error) {
@@ -2168,7 +2183,7 @@ export default function App() {
       // Delete the house (this also removes links)
       await db.deleteHouse(houseId);
       
-      await loadData();
+      await loadData(true);
       setEditHouseId(""); // Clear the edit selection
       alert(`"${houseName}" moved to Accessories successfully.`);
     } catch (error) {
@@ -2187,7 +2202,7 @@ export default function App() {
     }
     try {
       await db.createCollection(trimmed);
-      await loadData();
+      await loadData(true);
     } catch (error) {
       console.error("Error adding collection:", error);
       alert("Failed to add collection. Please try again.");
@@ -2203,7 +2218,7 @@ export default function App() {
     }
     try {
       await db.createTag(trimmed);
-      await loadData();
+      await loadData(true);
     } catch (error) {
       console.error("Error adding tag:", error);
       alert("Failed to add tag. Please try again.");
@@ -2376,7 +2391,7 @@ export default function App() {
         // Reset the import workflow on success
         resetImport();
         // Reload data to show new houses
-        await loadData();
+        await loadData(true);
       }
 
     } catch (error) {
@@ -2692,12 +2707,7 @@ export default function App() {
                 }}
                 aria-pressed={browseView === "houses"}
               >
-                {tab === "manage" 
-                  ? `Houses (${data.houses.length})`
-                  : browseView === "houses" 
-                    ? "Hide Houses" 
-                    : `Houses (${data.houses.length})`
-                }
+                Houses ({data.houses.length})
               </Button>
               <Button 
                 onClick={() => {
@@ -2732,12 +2742,7 @@ export default function App() {
                 }}
                 aria-pressed={browseView === "accessories"}
               >
-                {tab === "manage"
-                  ? `Accessories (${data.accessories.length})`
-                  : browseView === "accessories" 
-                    ? "Hide Accessories" 
-                    : `Accessories (${data.accessories.length})`
-                }
+                Accessories ({data.accessories.length})
               </Button>
               <Button 
                 onClick={() => {
@@ -2772,35 +2777,30 @@ export default function App() {
                 }}
                 aria-pressed={browseView === "both"}
               >
-                {tab === "manage"
-                  ? "All"
-                  : browseView === "both" 
-                    ? "Hide All" 
-                    : "All"
-                }
+                All
               </Button>
               {isAdmin && tab === "manage" && (
                 <>
                   <Button 
                     onClick={toggleDuplicateFilter}
                     aria-pressed={showDuplicatesOnly}
-                    title={showDuplicatesOnly ? "Show all items" : "Show only duplicates"}
+                    title="Show only duplicates"
                   >
-                    {showDuplicatesOnly ? "Show All" : "Show Duplicates"}
+                    Duplicates
                   </Button>
                   <Button 
                     onClick={toggleUnlinkedHousesFilter}
                     aria-pressed={showUnlinkedHousesOnly}
-                    title={showUnlinkedHousesOnly ? "Show all houses" : "Show only houses without linked accessories"}
+                    title="Show only houses without linked accessories"
                   >
-                    {showUnlinkedHousesOnly ? "Show All" : "Unlinked Houses"}
+                    Unlinked Houses
                   </Button>
                   <Button 
                     onClick={toggleNoPhotosFilter}
                     aria-pressed={showNoPhotosOnly}
-                    title={showNoPhotosOnly ? "Show all items" : "Show only items without photos"}
+                    title="Show only items without photos"
                   >
-                    {showNoPhotosOnly ? "Show All" : "No Photos"}
+                    No Photos
                   </Button>
                 </>
               )}
@@ -3307,7 +3307,7 @@ export default function App() {
                             aria-pressed={showDuplicatesOnly}
                             className="w-full !justify-start"
                           >
-                            {showDuplicatesOnly ? "Hide" : "Show"} Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
+                            Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
                           </Button>
                           <Button 
                             onClick={() => {
@@ -3318,7 +3318,7 @@ export default function App() {
                             aria-pressed={showUnlinkedHousesOnly}
                             className="w-full !justify-start"
                           >
-                            {showUnlinkedHousesOnly ? "Hide" : "Show"} Unlinked Houses ({data.houses.filter(h => data.houseAccessoryLinks.filter(l => l.house_id === h.id).length === 0).length})
+                            Unlinked Houses ({data.houses.filter(h => data.houseAccessoryLinks.filter(l => l.house_id === h.id).length === 0).length})
                           </Button>
                           <Button 
                             onClick={() => {
@@ -3329,7 +3329,7 @@ export default function App() {
                             aria-pressed={showNoPhotosOnly}
                             className="w-full !justify-start"
                           >
-                            {showNoPhotosOnly ? "Hide" : "Show"} No Photos ({[...data.houses, ...data.accessories].filter(item => !item.photo_url).length})
+                            No Photos ({[...data.houses, ...data.accessories].filter(item => !item.photo_url).length})
                           </Button>
                         </div>
                       </Card>
@@ -3859,7 +3859,7 @@ Christmas at the Park`}
                                 onClick={toggleDuplicateFilter}
                                 aria-pressed={showDuplicatesOnly}
                               >
-                                Show Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
+                                Duplicates ({duplicateItemIds.houseIds.size + duplicateItemIds.accessoryIds.size})
                               </Button>
                               <Button
                                 onClick={toggleUnlinkedHousesFilter}
@@ -4223,10 +4223,15 @@ function AddOneLine({ label, onAdd }: { label: string; onAdd: (name: string) => 
       onSubmit={async (e) => {
         e.preventDefault();
         if (adding) return;
+        const form = e.currentTarget;
+        const byKeyboard = !!form.querySelector("button:focus-visible");
         setAdding(true);
         try {
           await onAdd(v);
           setV("");
+          // The emptied form disables Add, which would drop keyboard focus. Not after a tap:
+          // that would raise the phone's keyboard.
+          if (byKeyboard) form.querySelector("input")?.focus();
         } finally {
           setAdding(false);
         }

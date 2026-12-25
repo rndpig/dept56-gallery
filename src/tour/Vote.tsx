@@ -38,7 +38,7 @@ export default function Vote() {
   const shown = houses?.filter((h) => h.name.toLowerCase().includes(search.trim().toLowerCase()))
 
   return (
-    <main className="min-h-screen bg-emerald-950 px-5 py-8 text-emerald-50">
+    <main className="own-states min-h-screen bg-emerald-950 px-5 py-8 text-emerald-50">
       <div className="mx-auto max-w-3xl space-y-5">
         <h1 className="font-serif text-3xl leading-tight text-balance">Vote for your favorite house</h1>
         <div className="sticky top-0 z-10 -mx-5 space-y-3 bg-emerald-950 px-5 py-3">
@@ -76,7 +76,9 @@ export default function Vote() {
                 aria-busy={saving === h.id || undefined}
                 onClick={() => choose(h.id)}
                 className={`relative h-full w-full rounded-2xl p-2 text-left text-sm disabled:opacity-70 ${focusRing} ${
-                  h.id === vote ? 'bg-amber-300 font-semibold text-emerald-950 hover:bg-amber-200 active:bg-amber-500' : 'bg-emerald-900 hover:bg-emerald-800 active:bg-emerald-700'
+                  h.id === vote
+                    ? `bg-amber-300 font-semibold text-emerald-950 ${saving ? '' : 'hover:bg-amber-200 active:bg-amber-500'}`
+                    : `bg-emerald-900 ${saving ? '' : 'hover:bg-emerald-800 active:bg-emerald-700'}`
                 }`}
               >
                 <img src={h.photo} alt="" loading="lazy" className="aspect-square w-full rounded-xl bg-white object-contain p-1" />

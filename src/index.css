@@ -28,7 +28,8 @@ body {
   box-sizing: border-box;
 }
 
-/* Button states (rndpig.com interface standard). :where() keeps these easy to override. */
+/* Button states (rndpig.com interface standard). :where() keeps these easy to override.
+   The brightness filter skips .own-states (the tour screens), which set their own fills. */
 @layer base {
   :where(button, a, summary, [role='checkbox']):focus-visible {
     outline: 2px solid #6366f1;
@@ -37,17 +38,17 @@ body {
   :where(button, summary) {
     -webkit-tap-highlight-color: transparent;
   }
-  :where(button:not(.btn, .card-button), summary):active:not(:disabled, [aria-busy='true']) {
+  :where(button:not(.btn, .card-button, .own-states *), summary:not(.own-states *)):active:not(:disabled, [aria-busy='true']) {
     filter: brightness(0.86);
   }
-  :where(:root[data-theme='dark']) :where(button:not(.btn, .card-button), summary):active:not(:disabled, [aria-busy='true']) {
+  :where(:root[data-theme='dark']) :where(button:not(.btn, .card-button, .own-states *), summary:not(.own-states *)):active:not(:disabled, [aria-busy='true']) {
     filter: brightness(1.3);
   }
   @media (hover: hover) and (pointer: fine) {
-    :where(button:not(.btn, .card-button), summary):hover:not(:disabled, :active, [aria-busy='true']) {
+    :where(button:not(.btn, .card-button, .own-states *), summary:not(.own-states *)):hover:not(:disabled, :active, [aria-busy='true']) {
       filter: brightness(0.94);
     }
-    :where(:root[data-theme='dark']) :where(button:not(.btn, .card-button), summary):hover:not(:disabled, :active, [aria-busy='true']) {
+    :where(:root[data-theme='dark']) :where(button:not(.btn, .card-button, .own-states *), summary:not(.own-states *)):hover:not(:disabled, :active, [aria-busy='true']) {
       filter: brightness(1.15);
     }
   }

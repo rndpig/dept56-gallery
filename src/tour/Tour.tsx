@@ -80,7 +80,7 @@ function Step({ progress, onChange }: { progress: Progress; onChange: (p: Progre
 
       {mode === 'tour' && (
         <details className="rounded-xl bg-emerald-900 px-4 py-3">
-          <summary className={`-my-3 cursor-pointer rounded py-3 ${focusRing}`}>Look closer: {piece.question}</summary>
+          <summary className={`-mx-4 -my-3 cursor-pointer rounded-xl px-4 py-3 hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>Look closer: {piece.question}</summary>
           <p className="mt-2 font-semibold text-amber-200">{piece.answer}</p>
         </details>
       )}
@@ -169,7 +169,7 @@ export default function Tour() {
   }
 
   return (
-    <main className="min-h-screen bg-emerald-950 px-5 py-8 text-emerald-50">
+    <main className="own-states min-h-screen bg-emerald-950 px-5 py-8 text-emerald-50">
       <div className="mx-auto max-w-md">
         {!progress ? (
           <div className="space-y-5">
