@@ -17,7 +17,7 @@ About 15 minutes. If you only have time for one thing, do this and part 2.
 
 - [ ] Room lights on, village lights on. Wipe the lens.
 - [ ] Take a wide photo from each corner of the room.
-- [ ] Split the village into sections, left to right as a guest walks in. Put a sticky note on each: Section 1, Section 2.
+- [ ] Split the village into sections about 4 to 6 feet wide, left to right as a guest walks in. Break at natural spots, like the end of a table or a street. Put a numbered sticky note on each.
 - [ ] Take one straight-on photo of each section with its sticky note showing.
 - [ ] Work along each section. Overlap each photo with the last by about a third.
 - [ ] Zoom in on one photo of each section. Can you read the signs on the buildings? If not, move closer and retake.
@@ -61,14 +61,17 @@ About 10 minutes. One clip per section is easier to send than one long one.
 
 ## 4. The 3D scans
 
-About 30 minutes. These become the 3D village people can look around in.
+About 30 minutes for the best five sections. You do not scan the whole loft at once: each section gets its own short scan, from the front only. In the app, guests tap a section on a map to look around it in 3D.
 
 - [ ] Stop trains and anything that spins. Keep people and pets out of the way.
 - [ ] Leave the lighting the same for the whole scan, and watch for your own shadow.
 - [ ] Choose **Splat**, not Mesh. It suits snow, glitter and lights better.
-- [ ] Scan one section at a time, **under 3 minutes each**. Longer scans can fail. Move slowly and keep the phone moving: once low, once at eye level, once looking down.
-- [ ] Scan two or three favorite buildings up close, circling as far around as you can.
-- [ ] If the room allows, make one scan of the whole village.
+- [ ] Scan one section at a time, **under 3 minutes each**. Longer scans can fail. Walk slowly along the front three times: phone low, then at eye level, then held high looking down.
+- [ ] Pick the best five sections and scan those first. Do more only if there is time.
+- [ ] Start and end each scan a building or two past the section, so neighbors overlap.
+- [ ] At each end, lean in and angle the phone to catch the sides of the houses. The backs will be blank, and that is fine.
+- [ ] Scan two or three favorite buildings up close, from the front and both sides.
+- [ ] Last and optional: one scan from the middle of the loft, turning slowly. It may come out rough.
 - [ ] Look at every scan before you move on. Redo any with holes or smears.
 - [ ] Name each scan by its section, and keep the original in the app.
 - [ ] Do not post or share scans to the Scaniverse map. That map is public. Export them only.
