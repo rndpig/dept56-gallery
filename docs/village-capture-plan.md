@@ -57,13 +57,15 @@ About 10 minutes. One clip per section is easier to send than one long one.
 
 - [ ] Say the section number, then walk it slowly from left to right.
 - [ ] Name the pieces you know, and point out anything that moves or lights up.
+- [ ] For each house that moves or flashes, hold the phone still and record a 10-second clip. Say its name first. Later, the app could play the clip when a guest taps that house.
 - [ ] Ask the collectors for their favorite pieces and the stories behind them. If they are happy to be recorded, let them do the talking.
 
 ## 4. The 3D scans
 
 About 30 minutes for the best five sections. You do not scan the whole loft at once: each section gets its own short scan, from the front only. In the app, guests tap a section on a map to look around it in 3D.
 
-- [ ] Stop trains and anything that spins. Keep people and pets out of the way.
+- [ ] Keep both trains off, and people and pets out of the way. Houses that move or flash can stay on: those small spots may look blurry, but the rest should be fine.
+- [ ] Turn the room lights up bright, so the flashing lights stand out less.
 - [ ] Leave the lighting the same for the whole scan, and watch for your own shadow.
 - [ ] Choose **Splat**, not Mesh. It suits snow, glitter and lights better.
 - [ ] Scan one section at a time, **under 3 minutes each**. Longer scans can fail. Walk slowly along the front three times: phone low, then at eye level, then held high looking down.
