@@ -4,10 +4,12 @@ What to photograph, film and scan at the display, in order of importance. It fee
 
 ## Before you leave home
 
-- [ ] Install or update **Scaniverse Classic**. Your project notes name this version for its SPZ export.
+- [ ] Install **Scaniverse - 3D Scanner** by Niantic Spatial from the App Store. It is free. When it asks you to choose your experience, pick **Classic**, not New.
 - [ ] Scan something small on a table at home. Export it as **SPZ** and send it to yourself, so you know the whole path works.
 - [ ] Free up plenty of space on the phone, and pack the charger.
 - [ ] Pack a tape measure, sticky notes, a marker and a lens cloth.
+- [ ] Send a one-minute video from the phone to the Surface with the usual Shortcut, to be sure video works.
+- [ ] Pack the Surface, its charger, and a USB cable that connects it to the iPhone.
 
 ## 1. The whole village, in still photos
 
@@ -64,11 +66,12 @@ About 30 minutes. These become the 3D village people can look around in.
 - [ ] Stop trains and anything that spins. Keep people and pets out of the way.
 - [ ] Leave the lighting the same for the whole scan, and watch for your own shadow.
 - [ ] Choose **Splat**, not Mesh. It suits snow, glitter and lights better.
-- [ ] Scan one section at a time. Move slowly and keep the phone moving: once low, once at eye level, once looking down.
+- [ ] Scan one section at a time, **under 3 minutes each**. Longer scans can fail. Move slowly and keep the phone moving: once low, once at eye level, once looking down.
 - [ ] Scan two or three favorite buildings up close, circling as far around as you can.
 - [ ] If the room allows, make one scan of the whole village.
 - [ ] Look at every scan before you move on. Redo any with holes or smears.
 - [ ] Name each scan by its section, and keep the original in the app.
+- [ ] Do not post or share scans to the Scaniverse map. That map is public. Export them only.
 
 ## 5. The village at night
 
@@ -88,6 +91,18 @@ About 10 minutes.
 - [ ] Ask when the open house is, and about how many people come.
 - [ ] Ask whether they are comfortable with the room showing on the website, and keep family photos and mail out of the pictures.
 - [ ] Ask which pieces are new, or missing from the app.
+
+## 7. Send it all to the Surface
+
+This can run while you do other things. Their Wi-Fi is fine: the phone reaches the Surface through Tailscale.
+
+- [ ] Connect the phone and the Surface to the Wi-Fi. Keep the Surface awake with its lid open.
+- [ ] Turn on **Tailscale** on the iPhone. If a send fails, check this first.
+- [ ] Send one photo with the usual Shortcut. Check that it lands in Pictures, phone_captures on the Surface.
+- [ ] Send the photos one section at a time.
+- [ ] Send short videos one clip at a time. Use the USB cable for anything longer than a minute or two.
+- [ ] Export each scan as **SPZ** and send them one at a time. Write down the order: they arrive named capture and the date, ending in .bin. That is normal.
+- [ ] If something will not send, keep it on the phone and send it from home.
 
 ## Before you leave their house
 
