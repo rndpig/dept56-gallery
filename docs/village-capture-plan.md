@@ -15,6 +15,7 @@ About 15 minutes. This is the step that matters most.
 
 - [ ] Turn on the room lights and the village lights. From the middle of the room, take one **panorama of each wall**, turning slowly in place. These show how everything fits together.
 - [ ] Start where guests come in and walk along the front. Take straight-on photos with the phone held sideways, each overlapping the last by about **half**. Take plenty, and keep them in order. Use regular photos here: a panorama bends and blurs when you walk with it.
+- [ ] **For each area that stands apart:** first take one photo of the floor as a divider, then one from far enough back to show what is around it, like a door or window. Then photograph it like the rest.
 - [ ] **Test first:** send Claude the first three photos and ask which houses it can name. If it struggles, move closer before you do the rest.
 - [ ] Where houses sit several rows deep, take a second photo from higher up so the back rows show.
 - [ ] Zoom in on a few. If you can't read the signs on the houses, move closer and retake.
@@ -27,12 +28,14 @@ Do this before the scans, while you can still fix a gap.
 - [ ] Tell Claude the photos are in. You'll get back a short list of any featured houses it couldn't find.
 - [ ] Take a close-up of each one on that list, with its neighbors showing. If it isn't on display, just say so and it will be swapped out.
 
-## 3. Scan the five best spots in 3D
+## 3. Scan each area in 3D
 
-About 20 minutes. Each scan is its own little scene, so they don't need to connect or cover everything. They are for looking around, so blurry signs are fine.
+The owner expects at least 9 areas: 7 or more touching, the rest apart. About 45 minutes for nine. Start with your favorites, so you can stop anytime. Scans are for looking around, so blurry signs are fine.
 
 - [ ] In Scaniverse, choose **Splat**. Turn the room lights up bright, stop both trains, and keep people and pets out of the way.
-- [ ] Pick a spot 4 to 6 feet wide. Walk slowly along it three times: phone low, at eye level, then high looking down. **About 2 minutes, never more than 3.**
+- [ ] Make one scan per area, or two if it is wider than about 6 feet. Walk slowly along it three times: phone low, at eye level, then high looking down. **About 2 minutes, never more than 3.**
+- [ ] Where areas touch, start and end a building or two into the next one. That leaves the option of joining them later. Areas that stand apart don't need this.
+- [ ] Name each scan for what is in it, like "Coca-Cola corner" or "by the stairs."
 - [ ] Curve around anything tall or bulky to get its front, top and both sides. Seen from one side only, it smears, as it did in the shop.
 - [ ] Swing each scan around to the side before you move on. Redo it if you see holes or smears.
 - [ ] Export each one as **PLY**. Don't post it to the Scaniverse map, which is public.
