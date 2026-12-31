@@ -1,5 +1,5 @@
 # coarse 4-DOF fit (yaw + shift) of scan k onto scan ref by colour-voxel cross-correlation
-import sys,numpy as np,json
+import ast,sys,numpy as np,json
 from scipy import fft
 from lib import *
 k=int(sys.argv[1]);ref=int(sys.argv[2]) if len(sys.argv)>2 else 1
@@ -14,8 +14,8 @@ def grid(x,c,lo,n):
     return np.stack(out).reshape(4,*n)
 xr,cr=get(ref,9);xk,ck=get(k,3.2);mean=cr.mean(0);ck=ck-ck.mean(0)+mean
 if len(sys.argv)>3:
-    b=np.array(eval(sys.argv[3]));m=((xr>b[0])&(xr<b[1])).all(1);xr=xr[m];cr=cr[m];mean=cr.mean(0)
-    b=np.array(eval(sys.argv[4]));m=((xk>b[0])&(xk<b[1])).all(1);xk=xk[m];ck=ck[m];ck=ck-ck.mean(0)+mean;print(len(xr),len(xk))
+    b=np.array(ast.literal_eval(sys.argv[3]));m=((xr>b[0])&(xr<b[1])).all(1);xr=xr[m];cr=cr[m];mean=cr.mean(0)
+    b=np.array(ast.literal_eval(sys.argv[4]));m=((xk>b[0])&(xk<b[1])).all(1);xk=xk[m];ck=ck[m];ck=ck-ck.mean(0)+mean;print(len(xr),len(xk))
 lo=np.percentile(xr,.2,0)-.3;hi=np.percentile(xr,99.8,0)+.3
 rad=np.percentile(np.linalg.norm(xk[:,[0,2]],axis=1),97);h=np.percentile(xk[:,1],[1,99])
 xk=xk[(np.linalg.norm(xk[:,[0,2]],axis=1)<rad)&(xk[:,1]>h[0])&(xk[:,1]<h[1])]if 0 else xk
