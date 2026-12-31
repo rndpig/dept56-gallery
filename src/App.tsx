@@ -5,6 +5,7 @@ const DeptApp = lazy(() => import('./DeptApp'))
 const guestPages: Record<string, ReturnType<typeof lazy>> = {
   '/tour': lazy(() => import('./tour/Tour')),
   '/tour/vote': lazy(() => import('./tour/Vote')),
+  '/village': lazy(() => import('./tour/Village')),
   '/tour/results': lazy(() => import('./tour/Results')),
 }
 

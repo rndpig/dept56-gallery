@@ -186,6 +186,10 @@ export default function Tour() {
                 <span className="mt-1 block">{blurb}</span>
               </button>
             ))}
+            <a href="/village" className={`block rounded-2xl bg-emerald-900 p-5 hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>
+              <span className="block text-xl font-semibold text-amber-200">See the village in 3D</span>
+              <span className="mt-1 block">Fly around the whole display and find any house by name.</span>
+            </a>
             <a href="/tour/vote" className={`block rounded-2xl bg-emerald-900 p-5 hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>
               <span className="block text-xl font-semibold text-amber-200">Vote for your favorite</span>
               <span className="mt-1 block">Pick the house you love most. One vote per phone.</span>

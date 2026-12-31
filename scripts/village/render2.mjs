@@ -1,0 +1,8 @@
+import {chromium} from 'playwright-core';import http from 'http';import fs from 'fs';import path from 'path';
+export async function open(w=1100,h=800){const root=process.cwd();const srv=http.createServer((q,s)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)){s.writeHead(404);return s.end()}s.writeHead(200,{'content-type':f.endsWith('.html')?'text/html':/\.m?js$/.test(f)?'text/javascript':'application/octet-stream','content-length':fs.statSync(f).size});fs.createReadStream(f).pipe(s)}).listen(0,'127.0.0.1');await new Promise(r=>srv.once('listening',r));
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-gpu','--use-angle=d3d11','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:w,height:h}});p.on('console',m=>{if(m.type()=='error')console.log('!',m.text().slice(0,200))});p.on('pageerror',e=>console.log('!!',e.message.slice(0,300)));
+await p.goto(`http://127.0.0.1:${srv.address().port}/view2.html`);await p.waitForFunction('window.ready',null,{timeout:20000});return{p,close:async()=>{await b.close();srv.close()}}}
+if(process.argv[1].endsWith('render.mjs')){const fs_=fs.readdirSync('raw').filter(f=>f.endsWith('.bin')).sort();const v=await open(900,700);console.log(await v.p.evaluate(()=>{const g=T.r.getContext();const e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e.UNMASKED_RENDERER_WEBGL)}));
+const k=+process.argv[2];console.log(k,await v.p.evaluate(u=>load(u),'/raw/'+fs_[k-1]));
+for(let a=0;a<4;a++){const t=a*Math.PI/2;await v.p.evaluate(([t])=>shot([0,0,0],[Math.sin(t),0,-Math.cos(t)],95),[t]);await v.p.screenshot({path:`out/view/${String(k).padStart(2,'0')}_${a}.jpg`,type:'jpeg',quality:85})}
+await v.close()}

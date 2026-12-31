@@ -1,0 +1,11 @@
+<!doctype html><style>body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/","@sparkjsdev/spark":"/node_modules/@sparkjsdev/spark/dist/spark.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';import{SparkRenderer,SplatMesh}from'@sparkjsdev/spark';
+const r=new THREE.WebGLRenderer({preserveDrawingBuffer:true});document.body.append(r.domElement);r.setSize(innerWidth,innerHeight);
+const s=new THREE.Scene();const sp=new SparkRenderer({renderer:r});s.add(sp);
+const c=new THREE.PerspectiveCamera(75,innerWidth/innerHeight,.02,200);window.T={THREE,s,c,r,sp};
+window.load=async(u,m)=>{const x=new SplatMesh({url:u,fileType:u.endsWith('.sog')?'pcsogszip':'ply'});await x.initialized;if(m){x.matrixAutoUpdate=false;x.matrix.fromArray(m)}s.add(x);return x.packedSplats?.numSplats};
+window.shot=async(p,t,fov=75,up=[0,1,0])=>{c.fov=fov;c.updateProjectionMatrix();c.up.set(...up);c.position.set(...p);c.lookAt(...t);for(let i=0;i<14;i++){r.render(s,c);await new Promise(f=>setTimeout(f,60))}return 1};
+window.ready=1;
+</script>

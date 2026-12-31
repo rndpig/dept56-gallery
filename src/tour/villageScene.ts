@@ -1,0 +1,164 @@
+import { SparkRenderer, SplatFileType, SplatMesh } from '@sparkjsdev/spark'
+import { CatmullRomCurve3, Color, PerspectiveCamera, Scene as World, Vector3, WebGLRenderer } from 'three'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import data from './village.json'
+import type { VillagePiece } from './Village'
+
+/** Where to look and where to stand, in metres. +x is north (the window wall), +y is up, +z is east. */
+export type View = { pos: number[]; from: number[]; wide?: boolean; tall?: number[] }
+export type Scene = { fly: (v: View) => void; mark: (p: VillagePiece | null) => void; close: () => void }
+
+const vec = (a: number[]) => new Vector3(a[0], a[1], a[2])
+const [low, high] = data.bounds.map(vec)
+
+async function download(url: string, progress: (f: number) => void) {
+  const res = await fetch(url)
+  if (!res.ok || !res.body) throw new Error(`model: ${res.status}`)
+  const total = Number(res.headers.get('content-length')) || 1
+  const parts: Uint8Array[] = []
+  let got = 0
+  for (const reader = res.body.getReader(); ; ) {
+    const { done, value } = await reader.read()
+    if (done) break
+    parts.push(value)
+    progress(Math.min(0.99, (got += value.length) / total))
+  }
+  return new Uint8Array(await new Blob(parts as BlobPart[]).arrayBuffer())
+}
+
+export async function openScene(
+  canvas: HTMLCanvasElement,
+  pin: HTMLElement,
+  pieces: VillagePiece[],
+  start: View,
+  on: { progress: (f: number) => void; pick: (p: VillagePiece | null) => void },
+): Promise<Scene> {
+  // Everyone starts with the light model. Computers then swap in the full one, which is too much for a phone.
+  const phone = window.matchMedia('(pointer: coarse)').matches
+  const model = async (url: string, lod: boolean, progress: (f: number) => void) => {
+    const mesh = new SplatMesh({ fileBytes: await download(url, progress), fileType: SplatFileType.PCSOGSZIP, lod })
+    await mesh.initialized
+    return mesh
+  }
+  let splats = await model(data.phoneModel, false, on.progress)
+
+  const renderer = new WebGLRenderer({ canvas, antialias: false })
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, phone ? 1.5 : 2))
+  const world = new World()
+  world.background = new Color(0x0b1430)
+  world.add(new SparkRenderer({ renderer }), splats)
+  const camera = new PerspectiveCamera(55, 1, 0.02, 60)
+  const controls = new OrbitControls(camera, canvas)
+  Object.assign(controls, { enableDamping: true, minDistance: 0.25, maxDistance: 9, minPolarAngle: 0.15, maxPolarAngle: 1.62, zoomToCursor: true })
+
+  let flight: { path: CatmullRomCurve3; look: [Vector3, Vector3]; began: number; ms: number } | null = null
+  let marked: Vector3 | null = null
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  const seen = new Vector3()
+
+  const resize = () => {
+    const { clientWidth: w, clientHeight: h } = canvas
+    renderer.setSize(w, h, false)
+    camera.aspect = w / h
+    camera.fov = w < h ? 70 : 55
+    camera.updateProjectionMatrix()
+  }
+  const watcher = new ResizeObserver(resize)
+  watcher.observe(canvas)
+  resize()
+
+  /** Where to stand for a view. A tall screen is narrow, so whole areas need a step back to fit. */
+  const standing = (v: View) => {
+    const at = vec(v.pos)
+    if (v.tall && camera.aspect < 1) return vec(v.tall)
+    return at.clone().add(vec(v.from).sub(at).multiplyScalar(v.wide ? Math.min(1.9, Math.max(1, 1.2 / camera.aspect)) : 1))
+  }
+  camera.position.copy(standing(start))
+  controls.target.copy(vec(start.pos))
+
+  /** Screen position of a point, or null when it is behind the camera. */
+  const toScreen = (p: Vector3) => {
+    seen.copy(p).project(camera)
+    return seen.z > 1 ? null : { x: ((seen.x + 1) / 2) * canvas.clientWidth, y: ((1 - seen.y) / 2) * canvas.clientHeight }
+  }
+
+  renderer.setAnimationLoop((now) => {
+    if (flight) {
+      const t = Math.min(1, (now - flight.began) / flight.ms)
+      const ease = t * t * (3 - 2 * t)
+      camera.position.copy(flight.path.getPoint(ease))
+      controls.target.lerpVectors(...flight.look, ease)
+      if (t === 1) flight = null
+    }
+    controls.target.clamp(low, high)
+    controls.update()
+    renderer.render(world, camera)
+    const at = marked && toScreen(marked)
+    pin.style.display = at ? '' : 'none'
+    if (at) pin.style.transform = `translate(${at.x}px, ${at.y}px) translate(-50%, -50%)`
+  })
+
+  // A tap picks the closest piece under the finger. A drag does not.
+  let down = { x: 0, y: 0 }
+  const onDown = (e: PointerEvent) => {
+    down = { x: e.clientX, y: e.clientY }
+    flight = null
+  }
+  const onUp = (e: PointerEvent) => {
+    if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) return
+    const box = canvas.getBoundingClientRect()
+    const near = pieces
+      .map((p) => {
+        const spot = vec(p.pos)
+        const at = toScreen(spot)
+        const distance = spot.distanceTo(camera.position)
+        const size = Math.max(22, (0.07 / distance) * (canvas.clientHeight / 2 / Math.tan((camera.fov * Math.PI) / 360)))
+        return { p, distance, off: at ? Math.hypot(at.x - e.clientX + box.left, at.y - e.clientY + box.top) / size : 9 }
+      })
+      .filter((c) => c.off < 1)
+      .sort((a, b) => a.off + a.distance - (b.off + b.distance))
+    on.pick(near[0]?.p ?? null)
+  }
+  const onWheel = () => (flight = null)
+  canvas.addEventListener('pointerdown', onDown)
+  canvas.addEventListener('pointerup', onUp)
+  canvas.addEventListener('wheel', onWheel, { passive: true })
+
+  let closed = false
+  if (!phone) {
+    model(data.fullModel, true, () => {})
+      .then((full) => {
+        if (closed) return full.dispose()
+        world.add(full)
+        world.remove(splats)
+        splats.dispose()
+        splats = full
+      })
+      .catch((e) => console.warn('Staying with the light model.', e))
+  }
+
+  return {
+    fly(v) {
+      const a = camera.position.clone()
+      const b = standing(v)
+      const far = a.distanceTo(b)
+      // Rise over the rooftops on the way, so the camera never flies through a house.
+      const middle = a.clone().lerp(b, 0.5).setY(Math.max(a.y, b.y) + far * 0.18)
+      flight = { path: new CatmullRomCurve3([a, middle, b]), look: [controls.target.clone(), vec(v.pos)], began: performance.now(), ms: still ? 1 : 900 + far * 450 }
+    },
+    mark(p) {
+      marked = p && vec(p.pos)
+    },
+    close() {
+      closed = true
+      renderer.setAnimationLoop(null)
+      watcher.disconnect()
+      controls.dispose()
+      canvas.removeEventListener('pointerdown', onDown)
+      canvas.removeEventListener('pointerup', onUp)
+      canvas.removeEventListener('wheel', onWheel)
+      splats.dispose()
+      renderer.dispose()
+    },
+  }
+}

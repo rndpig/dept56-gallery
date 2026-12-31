@@ -1,0 +1,2 @@
+import {open} from './render.mjs';import fs from 'fs';const V=Object.assign({},...['idviews.json',...fs.readdirSync('loc').filter(f=>f.startsWith('views_')).map(f=>'loc/'+f)].map(f=>JSON.parse(fs.readFileSync(f))));const v=await open(1900,1150);await v.p.evaluate(()=>load('/out/twin.ply'));
+for(const k of process.argv.slice(2)){const[p,t,f]=V[k];await v.p.evaluate(([p,t,f])=>shot(p,t,f),[p,t,f]);await v.p.screenshot({path:`out/id/${k}.jpg`,type:'jpeg',quality:92})}await v.close()

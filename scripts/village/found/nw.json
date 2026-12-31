@@ -1,0 +1,1120 @@
+[
+ {
+  "name": "North Pole Dolls & Santa's Bear Works",
+  "id": "7f78eeee-b501-4f08-978f-cdb678cabd84",
+  "kind": "house",
+  "pos": [
+   3.464,
+   1.19,
+   -2.866
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "signs North Pole Dolls / Santa's Bear Works; the Dolls & Bears train stands in front"
+ },
+ {
+  "name": "Marie's Doll Museum",
+  "id": "94f86b9e-1cf6-47f1-a941-7863546fad53",
+  "kind": "house",
+  "pos": [
+   3.246,
+   0.8,
+   -2.826
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "sign Marie's Doll Museum"
+ },
+ {
+  "name": "Tin Soldier Shop",
+  "id": "3c67b138-8c9d-4169-b261-ba0756933595",
+  "kind": "house",
+  "pos": [
+   3.46,
+   0.83,
+   -2.834
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "sign TIN SOLDIER, matches picture"
+ },
+ {
+  "name": "Jack in the Box Plant No. 2",
+  "id": "d016559c-c97b-4f1b-b604-0890e30008cb",
+  "kind": "house",
+  "pos": [
+   3.482,
+   0.8,
+   -2.649
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "sign Jack-in-the-Box Plant No.2"
+ },
+ {
+  "name": "Jolly Fellow\u2019s Toy Company",
+  "id": "ade0feea-7580-4849-a827-48c676591ae1",
+  "kind": "house",
+  "pos": [
+   3.104,
+   0.42,
+   -2.832
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "sign Jolly Fellow Toy Co."
+ },
+ {
+  "name": "North Pole Baby Doll Boutique",
+  "id": "1d576135-69db-4382-a786-559c4684d88b",
+  "kind": "house",
+  "pos": [
+   3.424,
+   0.42,
+   -2.505
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "sign Baby Doll Boutique"
+ },
+ {
+  "name": "North Pole\u2019s Finest Wooden Toys",
+  "id": "f40d1631-6664-4122-9211-69b095c0f1d0",
+  "kind": "house",
+  "pos": [
+   3.536,
+   0.43,
+   -2.431
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "signs Hand Carved Wooden Toys; matches picture"
+ },
+ {
+  "name": "LEGO\u00ae Building Creation Station",
+  "id": "c84463a4-0a3a-49e0-96f4-7a83004a896d",
+  "kind": "house",
+  "pos": [
+   3.49,
+   0.51,
+   -2.828
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "LEGO sign, Ideation Station; back of this tier behind the brick wall"
+ },
+ {
+  "name": "Brick Lift & Little Builders",
+  "id": "714b1d0b-0139-4fc4-a65b-b358612416f2",
+  "kind": "accessory",
+  "pos": [
+   3.471,
+   0.458,
+   -2.734
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "brick forklift"
+ },
+ {
+  "name": "Brick Lift & Little Builders (builders piece)",
+  "id": "714b1d0b-0139-4fc4-a65b-b358612416f2",
+  "kind": "accessory",
+  "pos": [
+   3.346,
+   0.44,
+   -2.86
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "elves building bricks, second piece of the same set"
+ },
+ {
+  "name": "Jolly Fellow's Accessory set (bear sleigh)",
+  "id": "b7f0d221-2456-48d8-b441-043a016b6d14",
+  "kind": "accessory",
+  "pos": [
+   3.182,
+   0.37,
+   -2.735
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "polar bear pulling gift sleigh"
+ },
+ {
+  "name": "Jolly Fellow's Accessory set (Santa)",
+  "id": "b7f0d221-2456-48d8-b441-043a016b6d14",
+  "kind": "accessory",
+  "pos": [
+   3.088,
+   0.37,
+   -2.784
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "Santa with toys and JF box"
+ },
+ {
+  "name": "Jolly Fellow's Accessory set (sled kids)",
+  "id": "b7f0d221-2456-48d8-b441-043a016b6d14",
+  "kind": "accessory",
+  "pos": [
+   3.046,
+   0.365,
+   -2.892
+  ],
+  "confidence": "sure",
+  "photo": 20,
+  "note": "two children with sled"
+ },
+ {
+  "name": "Sew Perfect",
+  "id": "aa3cc72e-18b8-4e4f-90e3-ccc9dd347859",
+  "kind": "accessory",
+  "pos": [
+   3.361,
+   0.372,
+   -2.526
+  ],
+  "confidence": "likely",
+  "photo": 20,
+  "note": "woman and girl with sewing spool, in front of Baby Doll Boutique"
+ },
+ {
+  "name": "Ready For Paint",
+  "id": "290afe39-a9af-4c9f-a2d2-eb896ba08ad6",
+  "kind": "accessory",
+  "pos": [
+   3.47,
+   0.366,
+   -2.439
+  ],
+  "confidence": "likely",
+  "photo": 20,
+  "note": "elf with wooden horse on a stump"
+ },
+ {
+  "name": "Ice reindeer sculpture with carving elf",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.294,
+   0.392,
+   -2.716
+  ],
+  "confidence": "unsure",
+  "photo": 20,
+  "note": "clear ice reindeer with elf on a red ladder; not found in catalog"
+ },
+ {
+  "name": "Elves trimming tree with lift",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.375,
+   0.4,
+   -2.623
+  ],
+  "confidence": "unsure",
+  "photo": 20,
+  "note": "elves trimming a tree from a yellow lift; not found in catalog"
+ },
+ {
+  "name": "Fisher Price Fun Factory",
+  "id": "cfedf682-9d2c-4efd-9f52-97aa5a7ade28",
+  "kind": "house",
+  "pos": [
+   1.57,
+   0.0,
+   -2.56
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Fun Factory, FP clock tower"
+ },
+ {
+  "name": "Fisher Price Pull Toy Factory",
+  "id": "ea24f842-ab67-41cc-9613-6df92b27f7af",
+  "kind": "house",
+  "pos": [
+   1.781,
+   0.02,
+   -2.55
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Pull Toy Factory"
+ },
+ {
+  "name": "FAO Schwarz Toy Emporium",
+  "id": "9db3207f-7c5b-47fc-9742-8ff29044a023",
+  "kind": "house",
+  "pos": [
+   1.627,
+   -0.04,
+   -2.372
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "FAO Schwarz clock house, matches picture"
+ },
+ {
+  "name": "Bouncy\u2019s Ball Factory",
+  "id": "2074a1bc-a1f6-4367-a6a7-71e32e841ed5",
+  "kind": "house",
+  "pos": [
+   1.843,
+   -0.038,
+   -2.361
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Bouncy's Ball Factory"
+ },
+ {
+  "name": "North Pole Board Games Factory",
+  "id": "97a45257-fa58-4f01-bac5-6527b999ed01",
+  "kind": "house",
+  "pos": [
+   1.966,
+   0.12,
+   -2.813
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign North Pole Board Games"
+ },
+ {
+  "name": "Checking It Twice Wind-Up Toys",
+  "id": "d369ddb4-27ed-414c-88b9-d2862d923a70",
+  "kind": "house",
+  "pos": [
+   2.174,
+   0.115,
+   -2.827
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Wind-up Toys, plane on wire"
+ },
+ {
+  "name": "Jolly's Jigsaw Puzzle Workshop",
+  "id": "9eb259ee-e20f-47b2-90f1-85c1df07b515",
+  "kind": "house",
+  "pos": [
+   2.379,
+   0.111,
+   -2.855
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Jolly's Jigsaw Puzzle Workshop"
+ },
+ {
+  "name": "Dumpy\u2019s Toy Trucks",
+  "id": "7aa7996d-9582-4807-a6d0-c196d11aafb2",
+  "kind": "house",
+  "pos": [
+   2.614,
+   0.112,
+   -2.839
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Dumpy's Toy Trucks"
+ },
+ {
+  "name": "North Pole Bike Shop",
+  "id": "cb3289ee-94e2-46bb-8a74-131e9492fc2f",
+  "kind": "house",
+  "pos": [
+   2.007,
+   0.041,
+   -2.598
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign North Pole Bike Shop"
+ },
+ {
+  "name": "North Pole Snuffles Luv-A-Hug Center",
+  "id": "d066f489-b4f6-44d0-b141-506601608a60",
+  "kind": "house",
+  "pos": [
+   2.181,
+   0.054,
+   -2.57
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Snuffles"
+ },
+ {
+  "name": "Jacques\u2019 Jack In The Box Shop",
+  "id": "1db6e614-eb40-44d1-98fe-002e4575ae5c",
+  "kind": "house",
+  "pos": [
+   2.355,
+   0.075,
+   -2.593
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Jacques' Jack in the Box"
+ },
+ {
+  "name": "Robbie's Robot Factory",
+  "id": "7d41eac2-3c2f-43fd-a61b-917368f82050",
+  "kind": "house",
+  "pos": [
+   2.344,
+   -0.022,
+   -2.374
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Robbie's Robot Factory"
+ },
+ {
+  "name": "Rubber Duck Factory",
+  "id": "eb136566-1ec3-481e-aa92-5b9e112455c0",
+  "kind": "house",
+  "pos": [
+   2.592,
+   0.0,
+   -2.417
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Rubber Duck Factory"
+ },
+ {
+  "name": "Toot's Model Train Mfg.",
+  "id": "bcfba221-822b-47aa-ab8f-d2eca9e55393",
+  "kind": "house",
+  "pos": [
+   2.816,
+   0.0,
+   -2.405
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "water tower, green roof and #56 front match picture"
+ },
+ {
+  "name": "Animated Flight Test",
+  "id": "7c6cef97-5d70-4101-8b07-e6fc239831e8",
+  "kind": "accessory",
+  "pos": [
+   2.794,
+   0.022,
+   -2.675
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign RC Plane Testing"
+ },
+ {
+  "name": "FAO Piano Dance Contest",
+  "id": "ee15ca79-0c89-494e-ba45-423ae0e64be5",
+  "kind": "accessory",
+  "pos": [
+   1.522,
+   -0.126,
+   -2.362
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "piano mat with two dancers"
+ },
+ {
+  "name": "Fisher Price Lil Farmer",
+  "id": "98f76685-d3df-496e-b343-fc70348e0946",
+  "kind": "accessory",
+  "pos": [
+   1.66,
+   -0.07,
+   -2.535
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "girl with toy phone and stacking rings below Fun Factory"
+ },
+ {
+  "name": "Toot-toot Tester",
+  "id": "17e4839a-4769-471d-a357-0694559bcdda",
+  "kind": "accessory",
+  "pos": [
+   1.72,
+   -0.051,
+   -2.513
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "Santa pulling toy train"
+ },
+ {
+  "name": "Ready for Duty",
+  "id": "35de639b-3698-4322-8721-76a5810b191a",
+  "kind": "accessory",
+  "pos": [
+   1.66,
+   -0.114,
+   -2.355
+  ],
+  "confidence": "likely",
+  "photo": 23,
+  "note": "Santa in toy-soldier uniform with tall black hat, in front of FAO"
+ },
+ {
+  "name": "North Pole Commuter",
+  "id": "a2f0f1e3-8de0-459d-aa36-ba3a98d57256",
+  "kind": "accessory",
+  "pos": [
+   2.008,
+   -0.013,
+   -2.547
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "elf on bicycle"
+ },
+ {
+  "name": "Board Game Fun",
+  "id": "a673e5e2-4507-4a00-8567-ef574fb4754b",
+  "kind": "accessory",
+  "pos": [
+   1.95,
+   0.043,
+   -2.73
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "elves at board game"
+ },
+ {
+  "name": "A Puzzling Sign",
+  "id": "430146c7-6f53-4aaf-9f77-4afee5e3d169",
+  "kind": "accessory",
+  "pos": [
+   2.298,
+   0.06,
+   -2.8
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "sign Happy Holidays from Jolly's"
+ },
+ {
+  "name": "The Truck Works",
+  "id": "3c62fd1e-ca05-454c-8f85-0fa251fe5f94",
+  "kind": "accessory",
+  "pos": [
+   2.586,
+   0.05,
+   -2.772
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "two elves, truck, Test Track sign"
+ },
+ {
+  "name": "This One Passes QC",
+  "id": "a50b9146-7146-4c63-ae12-25096acad991",
+  "kind": "accessory",
+  "pos": [
+   2.303,
+   0.0,
+   -2.539
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "jack-in-the-box test station"
+ },
+ {
+  "name": "Time For a Tune Up",
+  "id": "59e230bc-0ed0-4b9e-8fee-e96e4629729d",
+  "kind": "accessory",
+  "pos": [
+   2.227,
+   -0.087,
+   -2.418
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "elf tuning silver cylinder"
+ },
+ {
+  "name": "Duck, Duck, Gray Duck",
+  "id": "36957065-5e02-4b4c-acf7-532a314f79e4",
+  "kind": "accessory",
+  "pos": [
+   2.492,
+   -0.092,
+   -2.352
+  ],
+  "confidence": "sure",
+  "photo": 23,
+  "note": "child pulling ducklings"
+ },
+ {
+  "name": "Chimney Sweep for Hire elf",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.824,
+   -0.094,
+   -2.307
+  ],
+  "confidence": "likely",
+  "photo": 23,
+  "note": "sign Chimney Sweep for Hire; not in catalog"
+ },
+ {
+  "name": "Teddy Bear Training Center",
+  "id": "10e0e72a-9381-4134-b1e1-88662da9edb1",
+  "kind": "house",
+  "pos": [
+   3.45,
+   0.2,
+   -2.87
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Teddy Bear Training; on raised shelf under the tower (position estimated, model is black there)"
+ },
+ {
+  "name": "Mickey\u2019s Stuffed Animals",
+  "id": "98899bfc-ec36-46d5-bbf9-dc157b8ccd32",
+  "kind": "house",
+  "pos": [
+   3.19,
+   0.02,
+   -2.69
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Mickey's Stuffed Animals"
+ },
+ {
+  "name": "North Pole Hobby Horse Barn",
+  "id": "5f6f473b-7aa5-43b6-8ba8-e45e4d568555",
+  "kind": "house",
+  "pos": [
+   3.326,
+   0.007,
+   -2.565
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Hobby Horse Barn"
+ },
+ {
+  "name": "Hasbro Easy-Bake Bakery",
+  "id": "25a84c5b-1e35-4d0f-bcc8-063860a85763",
+  "kind": "house",
+  "pos": [
+   3.475,
+   0.003,
+   -2.536
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "teal Easy-Bake Oven sign"
+ },
+ {
+  "name": "Bjorn Turoc Rocking Horse Maker",
+  "id": "91c9d8c3-41a5-4d11-b1c9-154d74544d5a",
+  "kind": "house",
+  "pos": [
+   3.075,
+   0.035,
+   -2.86
+  ],
+  "confidence": "likely",
+  "photo": 21,
+  "note": "rocking horse on front, mostly hidden behind the left candy pole"
+ },
+ {
+  "name": "Easy-Frost Frosting",
+  "id": "5c1c448e-af33-459e-8e38-8121556b5734",
+  "kind": "accessory",
+  "pos": [
+   3.54,
+   -0.02,
+   -2.42
+  ],
+  "confidence": "likely",
+  "photo": 21,
+  "note": "teal Easy-Bake bowl with elf right of the right pole (position estimated)"
+ },
+ {
+  "name": "Kringle Street Snowman",
+  "id": "9d2eae27-fd60-4ef9-98da-d31e0daace60",
+  "kind": "house",
+  "pos": [
+   2.983,
+   -0.005,
+   -2.658
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "clear snowman being built by elves"
+ },
+ {
+  "name": "Norny's Ornament House",
+  "id": "ded83a48-25fe-4e92-b392-f9ef83e4e50f",
+  "kind": "house",
+  "pos": [
+   3.031,
+   -0.052,
+   -2.469
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Norny's"
+ },
+ {
+  "name": "Finny's Ornament House",
+  "id": "cf85a2d9-33e5-4eca-bdb3-5ce13d8a7b04",
+  "kind": "house",
+  "pos": [
+   3.155,
+   0.0,
+   -2.379
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Finny's"
+ },
+ {
+  "name": "Bauble's Ornament House",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.978,
+   -0.061,
+   -2.314
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign Bauble's; light-blue ornament house, not in catalog"
+ },
+ {
+  "name": "Elf checking light bulbs at table",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.9,
+   -0.07,
+   -2.36
+  ],
+  "confidence": "unsure",
+  "photo": 26,
+  "note": "elf with string lights at blue table with Tinsel box; not matched"
+ },
+ {
+  "name": "Sugar Hill Row Houses",
+  "id": "8445000c-57dd-4f4d-82c6-4aa15352ee10",
+  "kind": "house",
+  "pos": [
+   3.269,
+   -0.013,
+   -2.223
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "gingerbread row houses match picture"
+ },
+ {
+  "name": "The Bitsy Bungalows",
+  "id": "050ec55e-26c9-40ba-b8eb-5c9cf1e732c3",
+  "kind": "house",
+  "pos": [
+   3.5,
+   -0.007,
+   -2.207
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign The Bitsy Bungalows"
+ },
+ {
+  "name": "Polar Bear Post",
+  "id": "a98e6526-623d-4147-8871-e80e12c643cb",
+  "kind": "accessory",
+  "pos": [
+   3.47,
+   -0.02,
+   -2.12
+  ],
+  "confidence": "likely",
+  "photo": 26,
+  "note": "elf and bear with green mail pack beside the bungalows (position estimated)"
+ },
+ {
+  "name": "Tinker's Tiny Home",
+  "id": "fd809c44-6fa0-4c4f-89fa-d707e560a77d",
+  "kind": "house",
+  "pos": [
+   3.104,
+   -0.037,
+   -2.139
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "thatched tiny home matches picture"
+ },
+ {
+  "name": "Moving Day",
+  "id": "1ea6ec0d-c367-41ab-a43f-23f5eb88f96e",
+  "kind": "accessory",
+  "pos": [
+   3.12,
+   -0.05,
+   -2.24
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "two elves carrying candy sofa"
+ },
+ {
+  "name": "Anniversary Gazebo - North Pole",
+  "id": "f2beffa6-6fdb-4881-a70a-e17229677d4f",
+  "kind": "house",
+  "pos": [
+   3.175,
+   -0.037,
+   -1.984
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "gazebo with N weathervane"
+ },
+ {
+  "name": "Sven's Swell House",
+  "id": "db741618-f857-4b54-a1ca-c0ab202ed691",
+  "kind": "house",
+  "pos": [
+   3.304,
+   0.045,
+   -1.847
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "red-roof green house with stone chimney, matches Sven's"
+ },
+ {
+  "name": "Mitten Manor",
+  "id": "a36d48b1-e915-4510-a8d7-bd72fc604900",
+  "kind": "house",
+  "pos": [
+   3.333,
+   0.029,
+   -1.674
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "snow-mitten roof matches Mitten Manor. BORDERLINE z (> -1.75)"
+ },
+ {
+  "name": "North Pole Chapel",
+  "id": "45edbf9a-1893-443d-8fb8-bcce6a6d2173",
+  "kind": "house",
+  "pos": [
+   3.521,
+   0.05,
+   -1.664
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "sign North Pole Chapel. BORDERLINE z (> -1.75)"
+ },
+ {
+  "name": "Merry Lane Cottages, #7 & 8 (gold, Starz)",
+  "id": "deca1294-825b-486c-82b6-a32f523064ab",
+  "kind": "house",
+  "pos": [
+   3.123,
+   -0.026,
+   -1.803
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "blue/gold striped hat cottage, sign 8 Starz"
+ },
+ {
+  "name": "Merry Lane Cottages Box Set (red, Minty)",
+  "id": "6a43b39f-826d-43d7-b71e-5a8387bd08b8",
+  "kind": "house",
+  "pos": [
+   3.087,
+   -0.031,
+   -1.699
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "red striped hat cottage, sign 5 Minty. BORDERLINE z"
+ },
+ {
+  "name": "Merry Lane Cottages Box Set (green)",
+  "id": "6a43b39f-826d-43d7-b71e-5a8387bd08b8",
+  "kind": "house",
+  "pos": [
+   3.172,
+   -0.025,
+   -1.64
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "green striped hat cottage. BORDERLINE z"
+ },
+ {
+  "name": "Merry Lane Cottages, #7 & 8 (blue, Flakey)",
+  "id": "deca1294-825b-486c-82b6-a32f523064ab",
+  "kind": "house",
+  "pos": [
+   3.085,
+   -0.037,
+   -1.548
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "blue hat cottage, sign Flakey. BORDERLINE z"
+ },
+ {
+  "name": "Heading Home on the Double",
+  "id": "df63a7cb-7813-441c-bc53-59126f6652b5",
+  "kind": "accessory",
+  "pos": [
+   3.21,
+   -0.04,
+   -1.78
+  ],
+  "confidence": "sure",
+  "photo": 26,
+  "note": "skiers with shaggy dog in front of Sven's"
+ },
+ {
+  "name": "Produce stand elves (Winter Squash, Snow Peas)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.0,
+   -0.08,
+   -1.74
+  ],
+  "confidence": "likely",
+  "photo": 27,
+  "note": "signs Winter Squash / Snow Peas / Iceberg Lettuce; not in catalog. BORDERLINE z"
+ },
+ {
+  "name": "Bear-drawn yellow sled with children",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.995,
+   -0.089,
+   -1.615
+  ],
+  "confidence": "unsure",
+  "photo": 27,
+  "note": "bear pulling yellow sled full of children; not in catalog. BORDERLINE z"
+ },
+ {
+  "name": "Ice fishing elves",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.934,
+   -0.102,
+   -1.888
+  ],
+  "confidence": "unsure",
+  "photo": 27,
+  "note": "two elves ice fishing on the pond; not in catalog"
+ },
+ {
+  "name": "DQ Blizzard Treat building",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   1.548,
+   -0.259,
+   -2.131
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "sign Dairy Queen Blizzard cup building; not in catalog (h178 is the cone house)"
+ },
+ {
+  "name": "Lucky's Pony Rides",
+  "id": "16d644fb-0b0f-456f-b5cf-31b55d1bfdba",
+  "kind": "house",
+  "pos": [
+   1.756,
+   -0.265,
+   -2.083
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "sign Lucky's Pony Rides"
+ },
+ {
+  "name": "PEZ Candy & Dispenser Factory",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   1.998,
+   -0.272,
+   -2.096
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "sign PEZ Candy & Dispenser Factory; not in catalog"
+ },
+ {
+  "name": "North Star Commuter Train Station",
+  "id": "1d13c136-4430-4464-ab6c-f6a2b15b57ab",
+  "kind": "house",
+  "pos": [
+   2.263,
+   -0.218,
+   -2.098
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "North Star station with train track circle"
+ },
+ {
+  "name": "Polar Roller Rink",
+  "id": "844da00c-da84-4871-b475-71a5bb3525f9",
+  "kind": "house",
+  "pos": [
+   2.529,
+   -0.219,
+   -2.083
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "sign Polar Roller Skating Rink"
+ },
+ {
+  "name": "Santa's Reindeer Rides",
+  "id": "122a196a-f419-47e5-bc38-471b52272438",
+  "kind": "house",
+  "pos": [
+   2.64,
+   -0.229,
+   -2.0
+  ],
+  "confidence": "sure",
+  "photo": 24,
+  "note": "elf on roof with flying reindeer on pole"
+ },
+ {
+  "name": "Santa and Mrs. outhouses",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.62,
+   -0.25,
+   -2.14
+  ],
+  "confidence": "sure",
+  "photo": 24,
+  "note": "signs SANTA / MRS over two moon doors, under the ledge; not in catalog (position estimated)"
+ },
+ {
+  "name": "North Pole Petting Zoo",
+  "id": "513af5db-5de9-4a45-b9a1-83576a5880f2",
+  "kind": "house",
+  "pos": [
+   1.57,
+   -0.27,
+   -1.9
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "petting zoo barn and pen. Front of ledge is not in the 3D model: position estimated"
+ },
+ {
+  "name": "Santa's DQ Cone House",
+  "id": "1aaf75f6-d176-4aff-9700-f5e0a579145b",
+  "kind": "house",
+  "pos": [
+   2.14,
+   -0.27,
+   -1.97
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "sign Dairy Queen, cone roof. Not visible in the model: position estimated"
+ },
+ {
+  "name": "Dairy Queen Delivers",
+  "id": "b5f451da-5869-4ef6-a196-b5e170d9740a",
+  "kind": "accessory",
+  "pos": [
+   2.08,
+   -0.27,
+   -1.86
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "DQ snowmobile. Position estimated"
+ },
+ {
+  "name": "DQ Yummy Treats to Eat",
+  "id": "0d32745d-2557-43a8-90c1-9c22947e13ed",
+  "kind": "accessory",
+  "pos": [
+   1.7,
+   -0.27,
+   -1.88
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "two children with DQ cups. Position estimated"
+ },
+ {
+  "name": "PEZ reindeer dispenser elves",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   1.92,
+   -0.27,
+   -1.9
+  ],
+  "confidence": "likely",
+  "photo": 25,
+  "note": "elves on PEZ reindeer dispenser with pink PEZ box; not in catalog. Position estimated"
+ },
+ {
+  "name": "Glacier Park palace",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.85,
+   -0.16,
+   -1.76
+  ],
+  "confidence": "sure",
+  "photo": 25,
+  "note": "blue-grey palace with Glacier Park banner; not in catalog. BORDERLINE z"
+ },
+ {
+  "name": "N.P. skating rink (Glacier Park)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.66,
+   -0.23,
+   -1.72
+  ],
+  "confidence": "likely",
+  "photo": 25,
+  "note": "rink with N.P. arch and stairs in front of the Glacier Park palace (probably same set). BORDERLINE z"
+ }
+]
