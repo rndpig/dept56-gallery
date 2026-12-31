@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "type-check": "tsc --noEmit",
-    "check:tour": "node scripts/check-tour.mjs"
+    "check:tour": "node scripts/check-tour.mjs",
+    "refresh:village": "node scripts/refresh-village.mjs"
   },
   "dependencies": {
     "@sparkjsdev/spark": "^2.5.0",
