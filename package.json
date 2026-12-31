@@ -12,15 +12,18 @@
     "check:tour": "node scripts/check-tour.mjs"
   },
   "dependencies": {
+    "@sparkjsdev/spark": "^2.5.0",
     "dotenv": "^17.2.3",
     "firebase": "^12.19.0",
     "fuse.js": "^7.1.0",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.47",
     "@types/react-dom": "^18.2.18",
+    "@types/three": "^0.180.0",
     "@vitejs/plugin-react": "^4.7.0",
     "autoprefixer": "^10.4.16",
     "firebase-admin": "^13.6.0",

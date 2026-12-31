@@ -1,0 +1,1289 @@
+[
+ {
+  "name": "North Pole signpost with elf",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -2.572,
+   0.533,
+   0.109
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign 'North Pole' on striped post, elf climbing; not in catalog"
+ },
+ {
+  "name": "Neenee's Dolls & Toys",
+  "id": "de55b558-8edf-464d-8ca6-325f6c35cfc8",
+  "kind": "house",
+  "pos": [
+   -2.628,
+   0.552,
+   0.066
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign Neenee's Dolls & Toys, wreath N"
+ },
+ {
+  "name": "Orly's Bell & Harness Supply",
+  "id": "f1341295-b4d3-497b-a32c-c8c6ecb17c32",
+  "kind": "house",
+  "pos": [
+   -2.633,
+   0.556,
+   -0.067
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign Orly's Bell & Harness Supply, wreath O"
+ },
+ {
+  "name": "Rimpy's Bakery",
+  "id": "95b8124d-f7c7-459c-b6d3-c9297472e6b9",
+  "kind": "house",
+  "pos": [
+   -2.634,
+   0.55,
+   -0.157
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign Rimpy's Bakery, wreath R"
+ },
+ {
+  "name": "Tassy's Mittens & Hassel's Woolies",
+  "id": "a96b14cb-ee7d-4959-b724-02a422eb2d99",
+  "kind": "house",
+  "pos": [
+   -2.631,
+   0.556,
+   -0.273
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign Tassy's Mittens, wreaths T and H; one piece with Hassel's"
+ },
+ {
+  "name": "Post Office",
+  "id": "74ab11da-a2c0-4d98-892f-2421cbe00cba",
+  "kind": "house",
+  "pos": [
+   -2.636,
+   0.546,
+   -0.394
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "sign Post Office, wreath P"
+ },
+ {
+  "name": "Obbie's Books & Letrinka's Candy",
+  "id": "87dc441c-706e-451d-9335-c94c42b765fa",
+  "kind": "house",
+  "pos": [
+   -2.631,
+   0.545,
+   -0.528
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "signs Obbie's / Letrinka, wreaths O and L; one piece, two shopfronts"
+ },
+ {
+  "name": "Elfie's Sleds & Skates",
+  "id": "dac51d24-89f8-43c1-b2b9-8fccbcfeb246",
+  "kind": "house",
+  "pos": [
+   -2.625,
+   0.552,
+   -0.662
+  ],
+  "confidence": "sure",
+  "photo": 13,
+  "note": "signs Sleds & Skates / Elfie's, wreath E"
+ },
+ {
+  "name": "Candy Cane Shack",
+  "id": "6e9fde64-e1ec-4108-a578-863879264ee3",
+  "kind": "accessory",
+  "pos": [
+   -2.672,
+   0.273,
+   0.083
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Candy Cane Shack"
+ },
+ {
+  "name": "Elves on candy-cane bench",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -2.569,
+   0.248,
+   0.096
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "red candy-cane bench, two elves reading; no catalog match"
+ },
+ {
+  "name": "Candy Cane and Peppermint Shop",
+  "id": "f33de29e-b8e4-4807-8956-580477e4292e",
+  "kind": "house",
+  "pos": [
+   -2.647,
+   0.265,
+   -0.021
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Candy Canes & Peppermints"
+ },
+ {
+  "name": "Candy Cane Elves Set of 2",
+  "id": "e53fb7e8-08c3-4cf3-bd5c-63e9fb11e6f9",
+  "kind": "accessory",
+  "pos": [
+   -2.613,
+   0.246,
+   0.009
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "elf carrying cane (piece 1 of 2)"
+ },
+ {
+  "name": "Candy Cane Elves Set of 2",
+  "id": "e53fb7e8-08c3-4cf3-bd5c-63e9fb11e6f9",
+  "kind": "accessory",
+  "pos": [
+   -2.616,
+   0.243,
+   -0.065
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "elf painting cane (piece 2 of 2)"
+ },
+ {
+  "name": "North Pole Candy Striper",
+  "id": "4142373c-6e20-4867-a888-e73aedb118ad",
+  "kind": "house",
+  "pos": [
+   -2.607,
+   0.254,
+   -0.215
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign North Pole Candy Striper"
+ },
+ {
+  "name": "Puttin' On the Stripes",
+  "id": "31ce667b-341d-45be-ac34-fefcbda60266",
+  "kind": "accessory",
+  "pos": [
+   -2.605,
+   0.242,
+   -0.236
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "cane on stand, elf with paint"
+ },
+ {
+  "name": "Peppermint Tea Shop",
+  "id": "b5476fe6-8260-4593-974e-26a35727f15b",
+  "kind": "house",
+  "pos": [
+   -2.643,
+   0.267,
+   -0.37
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Peppermint Tea Shop"
+ },
+ {
+  "name": "Teacup Delivery Service",
+  "id": "25424afa-12cd-401b-8deb-4bcc43099107",
+  "kind": "accessory",
+  "pos": [
+   -2.587,
+   0.23,
+   -0.392
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Teacup Delivery, polar bear and cup"
+ },
+ {
+  "name": "Peppermint Pete's",
+  "id": "98b2dffa-c271-4a39-9737-7ab3218b1877",
+  "kind": "house",
+  "pos": [
+   -2.622,
+   0.266,
+   -0.523
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Peppermint Pete's Candy Factory"
+ },
+ {
+  "name": "Peppermint Pete's candy machine (part of h142 set)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -2.58,
+   0.235,
+   -0.551
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "elves at candy machine; shown in the catalog picture of Peppermint Pete's (ships with it), no own entry"
+ },
+ {
+  "name": "Pop's Peppermint Barrel",
+  "id": "98e2ee53-19ad-4065-a3ed-b567f5eef0cd",
+  "kind": "house",
+  "pos": [
+   -2.629,
+   0.261,
+   -0.664
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "sign Pop's Peppermint Barrel"
+ },
+ {
+  "name": "Spin Art Master",
+  "id": "69b411fb-9c93-4c9a-a2a7-27b961883183",
+  "kind": "accessory",
+  "pos": [
+   -2.59,
+   0.232,
+   -0.638
+  ],
+  "confidence": "sure",
+  "photo": 14,
+  "note": "matches picture: elf, striped drum, tray of mints"
+ },
+ {
+  "name": "Elf at Play-Doh molding stand",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -2.592,
+   -0.042,
+   0.064
+  ],
+  "confidence": "unsure",
+  "photo": 15,
+  "note": "elf on stool at a molding stand; likely a Play-Doh accessory, not in catalog"
+ },
+ {
+  "name": "Play-Doh Sculpting Studio",
+  "id": "0fdd9373-3bdf-4bb9-873b-4fa8e7fbc309",
+  "kind": "house",
+  "pos": [
+   -2.623,
+   -0.011,
+   -0.003
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "sign Play-Doh Sculpting Studio; snowman beside it is part of the set"
+ },
+ {
+  "name": "Elf at workbench with lamp (Art Alley)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -2.61,
+   -0.044,
+   -0.078
+  ],
+  "confidence": "unsure",
+  "photo": 15,
+  "note": "elf at workbench with red lamp; not in catalog"
+ },
+ {
+  "name": "Crayola Art School (crayon box with mice)",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   -2.666,
+   -0.024,
+   -0.155
+  ],
+  "confidence": "likely",
+  "photo": 15,
+  "note": "hanging sign 'Crayola Art School', crayon-box building with mice; not in catalog"
+ },
+ {
+  "name": "Leonardo & Vincent",
+  "id": "d3a19a65-36da-46ec-b034-436cd73a5358",
+  "kind": "accessory",
+  "pos": [
+   -2.607,
+   -0.047,
+   -0.206
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "two elves at easel"
+ },
+ {
+  "name": "Crayola\u00ae Polar Palette Art Center",
+  "id": "fc9daaf4-49c5-4462-87af-f0c6c70bcbce",
+  "kind": "house",
+  "pos": [
+   -2.655,
+   -0.014,
+   -0.299
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "sign Polar Palette Art Center"
+ },
+ {
+  "name": "That's A Wrap",
+  "id": "424356d7-a674-433a-8a64-c3c1738be131",
+  "kind": "accessory",
+  "pos": [
+   -2.581,
+   -0.042,
+   -0.39
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "Label-O-Matic with elf"
+ },
+ {
+  "name": "Crayola Art Center",
+  "id": "56a74603-a611-4e70-8bda-b4921e29a0ce",
+  "kind": "house",
+  "pos": [
+   -2.63,
+   -0.013,
+   -0.452
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "Crayola Art Center crayon tower with Art sign"
+ },
+ {
+  "name": "Crayola Super Sharpener & Crayola Delivery Service",
+  "id": "1b11a6b5-6727-4ff0-8294-b5e2f5d6d13f",
+  "kind": "accessory",
+  "pos": [
+   -2.598,
+   -0.051,
+   -0.507
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "elf at Crayola Super Sharpener (piece 1 of the set)"
+ },
+ {
+  "name": "Crayola Crayon Factory",
+  "id": "823f109f-775f-4f57-a3b4-5d05f338fdf1",
+  "kind": "house",
+  "pos": [
+   -2.587,
+   -0.015,
+   -0.583
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "sign Crayola Crayon Factory"
+ },
+ {
+  "name": "Crayola Super Sharpener & Crayola Delivery Service",
+  "id": "1b11a6b5-6727-4ff0-8294-b5e2f5d6d13f",
+  "kind": "accessory",
+  "pos": [
+   -2.533,
+   -0.05,
+   -0.635
+  ],
+  "confidence": "sure",
+  "photo": 15,
+  "note": "Crayola delivery truck (piece 2 of the set)"
+ },
+ {
+  "name": "Relaxing after Christmas",
+  "id": "c410d332-67cc-486f-9647-9b6cb7b41438",
+  "kind": "accessory",
+  "pos": [
+   -1.617,
+   0.225,
+   -3.173
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Santa carving in green chair with dog"
+ },
+ {
+  "name": "Santa\u2019s Get-Away",
+  "id": "ec2946ca-0781-43df-bd2d-86b44a5211a6",
+  "kind": "house",
+  "pos": [
+   -1.491,
+   0.25,
+   -3.159
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Santa's Get-Away cabin with tree tower"
+ },
+ {
+  "name": "Santa\u2019s Get-Away Sign",
+  "id": "b5b5c646-b56e-480b-b291-321df3ca3515",
+  "kind": "accessory",
+  "pos": [
+   -1.383,
+   0.219,
+   -3.179
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Santa's Get-Away"
+ },
+ {
+  "name": "Home for the Holidays",
+  "id": "d3d4ba12-7c11-44d8-a635-1540639e5981",
+  "kind": "house",
+  "pos": [
+   -1.257,
+   0.26,
+   -3.251
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Claus Lane; matches picture"
+ },
+ {
+  "name": "Santa with Suit",
+  "id": "78354aa3-4ebe-4446-8772-4a248f8c8cd6",
+  "kind": "accessory",
+  "pos": [
+   -1.276,
+   0.228,
+   -3.196
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Santa holding red coat (also in the h65 picture)"
+ },
+ {
+  "name": "Mrs. Claus with Slippers and Robe",
+  "id": "b9b2c92d-b2f9-447f-bcfb-2b19e4eda7a1",
+  "kind": "accessory",
+  "pos": [
+   -1.218,
+   0.228,
+   -3.188
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Mrs. Claus with slippers and robe (also in the h65 picture)"
+ },
+ {
+  "name": "Mrs. Claus's She Shed",
+  "id": "da61e996-8994-4033-a2fd-3f6d8fbeff92",
+  "kind": "house",
+  "pos": [
+   -1.102,
+   0.254,
+   -3.283
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Mrs. Claus's She Shed"
+ },
+ {
+  "name": "Mrs. Claus at table (part of h92 set)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -1.079,
+   0.224,
+   -3.207
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Mrs. Claus at yellow table; part of the She Shed set"
+ },
+ {
+  "name": "Santa's suits clothesline",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.977,
+   0.231,
+   -3.199
+  ],
+  "confidence": "likely",
+  "photo": 16,
+  "note": "line of Santa suits with boot; no catalog entry"
+ },
+ {
+  "name": "Northern Lights Express Engine",
+  "id": "2e2186c2-7f1d-4eb4-aa1d-a44e10e4182c",
+  "kind": "accessory",
+  "pos": [
+   -0.807,
+   0.237,
+   -3.188
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "engine and tender"
+ },
+ {
+  "name": "Northern Lights Ornament Car",
+  "id": "557f50e5-e6db-42c2-b746-da51d4dec5cb",
+  "kind": "accessory",
+  "pos": [
+   -0.584,
+   0.24,
+   -3.16
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "ornament car"
+ },
+ {
+  "name": "Northern Lights Caboose",
+  "id": "35cc8b69-99ce-4b44-ab11-b686e6b7f9ae",
+  "kind": "accessory",
+  "pos": [
+   -0.428,
+   0.243,
+   -3.151
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "TREE car; catalog picture and description of 'Caboose' show this car, not the caboose"
+ },
+ {
+  "name": "Northern Lights train caboose (green, with cupola)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.274,
+   0.23,
+   -3.178
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "the real green caboose with cupola; no catalog entry shows it"
+ },
+ {
+  "name": "Northern Lights Power",
+  "id": "9e5a726a-08af-485e-80f2-f2536142f1e1",
+  "kind": "house",
+  "pos": [
+   -0.624,
+   0.328,
+   -3.29
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Northern Lights Power"
+ },
+ {
+  "name": "Static Electricity Expert",
+  "id": "b86de8da-2ddb-4b67-ae73-b6bf9652834c",
+  "kind": "accessory",
+  "pos": [
+   -0.6,
+   0.3,
+   -3.265
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "scientist elf with meter"
+ },
+ {
+  "name": "Snowman Water Tower",
+  "id": "df433479-8540-475a-8da9-10778e99240a",
+  "kind": "house",
+  "pos": [
+   -0.353,
+   0.355,
+   -3.316
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Snowman Festival water tower"
+ },
+ {
+  "name": "Pine Cone B & B",
+  "id": "ce9fd0c2-b766-4d1c-b3f1-61a93d82e238",
+  "kind": "house",
+  "pos": [
+   -0.007,
+   0.267,
+   -3.213
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Pine Cone Bed & Breakfast"
+ },
+ {
+  "name": "A Weekend Getaway",
+  "id": "e8fe0828-164a-49cc-b7d8-c6377d7d3843",
+  "kind": "accessory",
+  "pos": [
+   -0.042,
+   0.227,
+   -3.158
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "elf carrying trunk, wife"
+ },
+ {
+  "name": "Elf hauling a cut tree",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.086,
+   0.222,
+   -3.136
+  ],
+  "confidence": "unsure",
+  "photo": 16,
+  "note": "elf hauling a cut tree with a bird on it; no catalog match"
+ },
+ {
+  "name": "Up, Up & Away",
+  "id": "ec6e7421-b07a-4058-8578-b3c02bd87e5e",
+  "kind": "house",
+  "pos": [
+   0.121,
+   0.445,
+   -3.308
+  ],
+  "confidence": "unsure",
+  "photo": 16,
+  "note": "flying sleigh with tree and reindeer on a mountain; no hill base as in the picture, could be another sleigh piece"
+ },
+ {
+  "name": "Santa's Woodworks",
+  "id": "a82e8c67-5b16-4f41-af39-b9f9b28e2645",
+  "kind": "house",
+  "pos": [
+   0.36,
+   0.358,
+   -3.24
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "sign Santa's Woodworks"
+ },
+ {
+  "name": "Woodsmen Elves",
+  "id": "ed57d55b-7b3a-4d49-ad47-aa9b65df4ff9",
+  "kind": "accessory",
+  "pos": [
+   0.294,
+   0.318,
+   -3.226
+  ],
+  "confidence": "likely",
+  "photo": 16,
+  "note": "Woodsmen Elves: elf carrying logs"
+ },
+ {
+  "name": "Woodsmen Elves",
+  "id": "ed57d55b-7b3a-4d49-ad47-aa9b65df4ff9",
+  "kind": "accessory",
+  "pos": [
+   0.35,
+   0.226,
+   -3.127
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Woodsmen Elves: two elves sawing"
+ },
+ {
+  "name": "Woodsmen Elves",
+  "id": "ed57d55b-7b3a-4d49-ad47-aa9b65df4ff9",
+  "kind": "accessory",
+  "pos": [
+   0.5,
+   0.23,
+   -3.153
+  ],
+  "confidence": "sure",
+  "photo": 16,
+  "note": "Woodsmen Elves: elf chopping small tree"
+ },
+ {
+  "name": "Naughty Stocking Stuffers",
+  "id": "bcfcfde8-f4f5-4b58-8204-3f97ffc19c8b",
+  "kind": "accessory",
+  "pos": [
+   -1.619,
+   -0.179,
+   -2.934
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "barrels marked bad/badder/baddest"
+ },
+ {
+  "name": "Better Watch Out Coal Mine",
+  "id": "29b10374-4889-4b6a-a0c4-79f0150256b7",
+  "kind": "house",
+  "pos": [
+   -1.498,
+   -0.126,
+   -2.959
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Better Watch Out, Coal Mine No. 56"
+ },
+ {
+  "name": "Needle's Tree Farm",
+  "id": "ae593fd7-7836-435b-8089-e2840439b0cd",
+  "kind": "house",
+  "pos": [
+   -1.257,
+   -0.134,
+   -2.975
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Needle's Tree Farm"
+ },
+ {
+  "name": "Bob\u2019s Sled Thrill Ride",
+  "id": "e50825eb-9a06-4a41-a831-575b28f34d5b",
+  "kind": "house",
+  "pos": [
+   -1.105,
+   -0.098,
+   -3.212
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Bob's Sled Thrill Ride"
+ },
+ {
+  "name": "Face Plant",
+  "id": "edf87f34-e504-4237-9a1a-a760bbf64acb",
+  "kind": "accessory",
+  "pos": [
+   -1.096,
+   -0.138,
+   -3.145
+  ],
+  "confidence": "likely",
+  "photo": 17,
+  "note": "Bob's Sled riders in front of the ride"
+ },
+ {
+  "name": "Nollie & Ollie's Custom Snowboards",
+  "id": "34f24f6d-dd2c-47d0-9907-4dd81de74e57",
+  "kind": "house",
+  "pos": [
+   -0.884,
+   -0.094,
+   -3.165
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Nollie & Ollie's"
+ },
+ {
+  "name": "North Pole stone archway",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.972,
+   -0.186,
+   -2.942
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "white stone arch lettered North Pole; catalog North Pole Gate is a different (iron) gate"
+ },
+ {
+  "name": "Holiday Skating Party",
+  "id": "2c5c8c80-c5c6-4ced-9c9e-0240a3a0cc7e",
+  "kind": "house",
+  "pos": [
+   -0.704,
+   -0.148,
+   -2.957
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Elfin Warming House"
+ },
+ {
+  "name": "I.C. Dreams Igloo Construction Co.",
+  "id": "9bc9dfde-8e40-487f-b361-494c8ccb0080",
+  "kind": "house",
+  "pos": [
+   -0.601,
+   -0.091,
+   -3.163
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign I.C. Dreams Igloo Construction Co."
+ },
+ {
+  "name": "An Igloo for Snowball",
+  "id": "189bb44e-0396-4217-8ac5-2b8de7960223",
+  "kind": "accessory",
+  "pos": [
+   -0.495,
+   -0.134,
+   -3.159
+  ],
+  "confidence": "likely",
+  "photo": 17,
+  "note": "small igloo with elf and dog"
+ },
+ {
+  "name": "Ice-fishing pond",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.505,
+   -0.18,
+   -2.965
+  ],
+  "confidence": "likely",
+  "photo": 17,
+  "note": "irregular ice pond with two ice-fishing elves; no catalog match"
+ },
+ {
+  "name": "Frosty Pines Outfitters",
+  "id": "93adf7fd-626e-41b7-95ab-dbb1494e46d4",
+  "kind": "house",
+  "pos": [
+   -0.369,
+   -0.154,
+   -3.226
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "Frosty Pines / Frostline Outfitters lodge with stone chimney, matches picture"
+ },
+ {
+  "name": "Ready for Adventure",
+  "id": "7c6885e0-e4b8-48a6-be51-39c8ef6ce5f8",
+  "kind": "accessory",
+  "pos": [
+   -0.392,
+   -0.173,
+   -3.144
+  ],
+  "confidence": "likely",
+  "photo": 17,
+  "note": "explorers reading a map"
+ },
+ {
+  "name": "Zenbolt's Handyman Shop",
+  "id": "87d008d3-adb9-45dc-9ebd-1c38bbba1441",
+  "kind": "house",
+  "pos": [
+   -0.197,
+   -0.152,
+   -3.139
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Handyman Nutz Zenbolt"
+ },
+ {
+  "name": "Fixing Frozen Pipes",
+  "id": "d10f41c8-0a2e-459e-85a6-74493378d010",
+  "kind": "accessory",
+  "pos": [
+   -0.256,
+   -0.167,
+   -3.11
+  ],
+  "confidence": "likely",
+  "photo": 17,
+  "note": "elf with wrench and red toolbox"
+ },
+ {
+  "name": "Dec 26 skating rink with Santa and Mrs. Claus",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.129,
+   -0.153,
+   -2.918
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "blue rink, Santa and Mrs. Claus dancing, 'DEC 26' sign; no catalog match"
+ },
+ {
+  "name": "North Pole Skaters",
+  "id": "7bf76173-474b-4600-8d24-ec93406d82a2",
+  "kind": "accessory",
+  "pos": [
+   -0.136,
+   -0.141,
+   -2.96
+  ],
+  "confidence": "unsure",
+  "photo": 17,
+  "note": "the two skaters on the Dec 26 rink match the pair in this picture (also the Holiday Skating Party picture, h64)"
+ },
+ {
+  "name": "Sugar Mountain Lodge",
+  "id": "db835885-8099-482b-ba34-c3077f8e5736",
+  "kind": "house",
+  "pos": [
+   0.049,
+   -0.061,
+   -3.154
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "sign Sugar Mountain Lodge"
+ },
+ {
+  "name": "The Fir Farm",
+  "id": "6623a97e-d203-4782-8ea2-142fa986b130",
+  "kind": "house",
+  "pos": [
+   0.135,
+   -0.106,
+   -2.991
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "The Fir Farm, matches picture"
+ },
+ {
+  "name": "Elf trimming tree (part of h215 set)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.056,
+   -0.186,
+   -2.918
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "elf decorating tree; part of the Fir Farm set"
+ },
+ {
+  "name": "North Pole Maintenance",
+  "id": "b957b8ed-525c-4c16-89cf-6ff48b9b81f9",
+  "kind": "house",
+  "pos": [
+   0.544,
+   -0.128,
+   -2.931
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "North Pole Maintenance garage"
+ },
+ {
+  "name": "Elf on ice resurfacer (part of h119 set)",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.37,
+   -0.156,
+   -2.967
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "orange ice machine; part of the Maintenance set"
+ },
+ {
+  "name": "Department 56 snowflake sign",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.452,
+   -0.04,
+   -3.074
+  ],
+  "confidence": "sure",
+  "photo": 17,
+  "note": "mirrored snowflake reading Department 56 (dealer sign)"
+ },
+ {
+  "name": "Santa's Toy Company Early Release",
+  "id": "0d2bdece-abab-4fb2-b49e-ab91fd27d1e8",
+  "kind": "house",
+  "pos": [
+   -1.002,
+   -0.321,
+   -2.665
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "sign Santa's Toy Company, weathervane S"
+ },
+ {
+  "name": "Art's Hobbies & Crafts",
+  "id": "d1cde20f-2c7b-4d0b-ae3b-b309b994875f",
+  "kind": "house",
+  "pos": [
+   -0.807,
+   -0.35,
+   -2.649
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "signs Art's / Hobbies & Crafts"
+ },
+ {
+  "name": "Nettie's Mistletoe Manor",
+  "id": "71f83c7b-ce56-41f8-97cb-5a8e07359c67",
+  "kind": "house",
+  "pos": [
+   -0.574,
+   -0.349,
+   -2.649
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "sign Nettie's Mistletoe Manor"
+ },
+ {
+  "name": "Tinker's Caboose Caf\u00e9",
+  "id": "8f8a2944-2ad5-4688-bc5a-24204b8b7ae2",
+  "kind": "house",
+  "pos": [
+   -0.32,
+   -0.348,
+   -2.65
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "sign Tinker's Caboose Cafe"
+ },
+ {
+  "name": "Alfie's Toy School For Elves Early Release",
+  "id": "3077ff6e-778e-414d-9401-d1c14e103ec0",
+  "kind": "house",
+  "pos": [
+   -0.119,
+   -0.288,
+   -2.649
+  ],
+  "confidence": "sure",
+  "photo": 2,
+  "note": "sign Alfie's Toy School"
+ },
+ {
+  "name": "Everybody\u2019s Been Good This Year!",
+  "id": "318d2a8f-d6fb-4df7-9103-e23fc91e68c2",
+  "kind": "accessory",
+  "pos": [
+   -0.928,
+   -0.383,
+   -2.572
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "Santa with long list, elf on ladder"
+ },
+ {
+  "name": "Elves building a model house",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.75,
+   -0.417,
+   -2.579
+  ],
+  "confidence": "unsure",
+  "photo": 18,
+  "note": "elves building a small yellow house with weathervane; no catalog match"
+ },
+ {
+  "name": "Elves with parcels at Nettie's",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.635,
+   -0.402,
+   -2.606
+  ],
+  "confidence": "unsure",
+  "photo": 18,
+  "note": "elf couple with parcels beside Nettie's; not matched"
+ },
+ {
+  "name": "One Choo Choo Burger Coming Up",
+  "id": "87f31d1e-ff62-4949-8109-2a47a9c7da87",
+  "kind": "accessory",
+  "pos": [
+   -0.388,
+   -0.408,
+   -2.614
+  ],
+  "confidence": "sure",
+  "photo": 18,
+  "note": "elf in striped hat with burger tray"
+ },
+ {
+  "name": "Elves at bench by Alfie's",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.06,
+   -0.399,
+   -2.593
+  ],
+  "confidence": "unsure",
+  "photo": 18,
+  "note": "two elves at a bench beside Alfie's; not matched"
+ },
+ {
+  "name": "Candy Cane Corner",
+  "id": "6a170f33-ee32-4eec-91b0-de3f45ff3035",
+  "kind": "house",
+  "pos": [
+   -0.983,
+   -0.416,
+   -2.361
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "sign Candy Cane Corner"
+ },
+ {
+  "name": "Light the Way-Santa\u2019s Beacon",
+  "id": "5fec37b2-cebd-4c3c-b829-e19bce741164",
+  "kind": "house",
+  "pos": [
+   -0.718,
+   -0.382,
+   -2.37
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "sign Light the Way Santa's Beacon"
+ },
+ {
+  "name": "Music shop with A weathervane",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   -0.521,
+   -0.389,
+   -2.367
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "music-note house with treble-clef chimney, bell and weathervane 'A' (second A of SANTA CLAUS); no readable sign, no catalog picture matches"
+ },
+ {
+  "name": "Ulysses The Christmas Bell Maker",
+  "id": "3edc3d60-362e-469b-865e-72c357693c99",
+  "kind": "house",
+  "pos": [
+   -0.312,
+   -0.377,
+   -2.339
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "sign Ulysses the Christmas Bell Maker"
+ },
+ {
+  "name": "Santa's Paper Snowflake Studio",
+  "id": "a0aa91b2-eb45-4dbe-8980-45ed61bbbe6a",
+  "kind": "house",
+  "pos": [
+   -0.103,
+   -0.394,
+   -2.375
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "sign Santa's Paper Snowflake Studio"
+ },
+ {
+  "name": "Earning Their Stripes",
+  "id": "437f5af6-eedb-4d62-8668-5d60f9af5d04",
+  "kind": "accessory",
+  "pos": [
+   -0.885,
+   -0.463,
+   -2.311
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "cane lathe, two elves"
+ },
+ {
+  "name": "Hope this is the Correct Replacement Bulb",
+  "id": "d05185e0-552f-4d1c-82f1-972c339bea8a",
+  "kind": "accessory",
+  "pos": [
+   -0.756,
+   -0.456,
+   -2.297
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "box Light the Way Beacon Bulb"
+ },
+ {
+  "name": "Christmas Carol Rehearsal",
+  "id": "197b8683-9018-40db-a570-7e5de276c10b",
+  "kind": "accessory",
+  "pos": [
+   -0.535,
+   -0.461,
+   -2.29
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "four elves singing"
+ },
+ {
+  "name": "Christmas Bell Choir",
+  "id": "4a35fd7e-dab0-46c1-929a-0a2fd91607ce",
+  "kind": "accessory",
+  "pos": [
+   -0.326,
+   -0.457,
+   -2.315
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "three elves at bell table"
+ },
+ {
+  "name": "No Two Alike",
+  "id": "a4a3d5a7-c8bf-4e51-af46-10613ad2570f",
+  "kind": "accessory",
+  "pos": [
+   -0.114,
+   -0.449,
+   -2.33
+  ],
+  "confidence": "sure",
+  "photo": 19,
+  "note": "elves with paper snowflakes"
+ }
+]

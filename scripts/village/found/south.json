@@ -1,0 +1,1081 @@
+[
+ {
+  "name": "Kringle\u2019s Christmas Tree Gallery",
+  "id": "a64fe47f-1e5b-468a-b7f5-84c9bdc97c80",
+  "kind": "house",
+  "pos": [
+   1.39,
+   0.044,
+   2.065
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "picture match behind Decoration Destination candy-cane sign; partly hidden by sign"
+ },
+ {
+  "name": "Brite Lites Bulb Factory",
+  "id": "22162466-90d3-4d02-a00f-0afba5cc5567",
+  "kind": "house",
+  "pos": [
+   1.367,
+   0.001,
+   1.897
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Brite Lites Bulb Factory"
+ },
+ {
+  "name": "North Pole Nutcracker Factory",
+  "id": "7a5d5c81-a5b3-4e18-a29d-f085ddab7761",
+  "kind": "house",
+  "pos": [
+   1.37,
+   0.006,
+   1.665
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign North Pole Nutcracker Factory"
+ },
+ {
+  "name": "Jack B. Nimble Candle Shop",
+  "id": "996a430d-7e04-4fd9-a395-96447b9e158a",
+  "kind": "house",
+  "pos": [
+   1.392,
+   -0.004,
+   1.504
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Candle Shop / Jack B. Nimble"
+ },
+ {
+  "name": "North Pole Porcelain Building Works",
+  "id": "08583c98-59ce-44df-9e89-0d56a882f693",
+  "kind": "house",
+  "pos": [
+   1.314,
+   0.014,
+   1.317
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign North Pole Porcelain Building Works"
+ },
+ {
+  "name": "Twinkle Brite Tree Factory",
+  "id": "a112f2af-8c87-4c8b-9459-5b07a1961ee4",
+  "kind": "house",
+  "pos": [
+   1.343,
+   -0.005,
+   1.134
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Twinkle Brite Tree Factory"
+ },
+ {
+  "name": "Star Brite Glass Ornament Shop",
+  "id": "a6faeff6-4a22-47a8-a5b9-b92b64ffde4b",
+  "kind": "house",
+  "pos": [
+   1.4,
+   0.006,
+   0.948
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Star Brite Ornaments"
+ },
+ {
+  "name": "Luna's Luminaries",
+  "id": "21cddb3d-5eaf-4cb2-b9bf-d8f5d62cab1f",
+  "kind": "house",
+  "pos": [
+   1.362,
+   -0.01,
+   0.775
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Luna's Luminaries"
+ },
+ {
+  "name": "Christmasland Tree Toppers",
+  "id": "288bff49-624c-44c4-acee-cbb2a83d2f3e",
+  "kind": "house",
+  "pos": [
+   1.351,
+   -0.005,
+   0.592
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "sign Christmasland Tree Toppers"
+ },
+ {
+  "name": "Santa's Light Shop",
+  "id": "0ba74b85-6c1c-40af-aecb-64d85dab4797",
+  "kind": "house",
+  "pos": [
+   1.141,
+   0.039,
+   2.02
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Santa's Light Shop"
+ },
+ {
+  "name": "Untangle the Christmas Lights",
+  "id": "65407e69-bc40-4ccd-850a-658e40566b1d",
+  "kind": "accessory",
+  "pos": [
+   1.129,
+   0.033,
+   1.821
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "chest of tangled lights, matches picture"
+ },
+ {
+  "name": "Flurry's Snowglobe Maker",
+  "id": "b11372ae-3617-4074-9ced-da28fa251217",
+  "kind": "house",
+  "pos": [
+   1.123,
+   0.084,
+   1.671
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "sign Flurry's Snow Globe Factory"
+ },
+ {
+  "name": "Twinkle Brite Glitter Factory",
+  "id": "cdad245c-0e52-4207-bd59-0530d0c80593",
+  "kind": "house",
+  "pos": [
+   1.14,
+   0.053,
+   1.467
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "sign Twinkle-Brite Glitter Factory"
+ },
+ {
+  "name": "North Pole Sisal Tree Factory",
+  "id": "c68734ed-e044-4c5d-96e4-8ee33a598f52",
+  "kind": "house",
+  "pos": [
+   1.157,
+   0.055,
+   1.21
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "sign Merry Christmas / Tree Factory (sisal)"
+ },
+ {
+  "name": "Poinsettia flowerpot house",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   1.135,
+   0.046,
+   1.015
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "orange flowerpot heaped with poinsettias, with a door; not in catalog; small door sign unread"
+ },
+ {
+  "name": "Millie's Mistletoe",
+  "id": "3887121f-350b-4dd6-bece-7d6b55394ad7",
+  "kind": "house",
+  "pos": [
+   1.148,
+   0.038,
+   0.81
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Millie's Mistletoe"
+ },
+ {
+  "name": "Jingle and Jangle's Bells",
+  "id": "2b644d7e-4337-4cd7-b092-37ebc3dda225",
+  "kind": "house",
+  "pos": [
+   1.172,
+   0.063,
+   0.632
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Jingle & Jangle's Bell Shop"
+ },
+ {
+  "name": "Rudolph's Silver & Gold Tree Toppers",
+  "id": "5c41df03-08cc-415a-a605-b752fbe2d032",
+  "kind": "house",
+  "pos": [
+   1.079,
+   0.162,
+   2.285
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Cornelius and Bumble Tree Topper Factory, matches picture"
+ },
+ {
+  "name": "Glass Ornament Works",
+  "id": "3af697f9-c461-48ac-9dde-ade2a22b5134",
+  "kind": "house",
+  "pos": [
+   0.907,
+   0.136,
+   2.13
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "ornament racks, matches picture"
+ },
+ {
+  "name": "Popcorn & Cranberry House",
+  "id": "cf8c0b87-bfac-43a5-9563-09c5acdbad80",
+  "kind": "house",
+  "pos": [
+   0.902,
+   0.102,
+   1.88
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Popcorn & Cranberry House"
+ },
+ {
+  "name": "Baskets & Bows",
+  "id": "c609c338-3fa9-4aea-8797-9118cf667384",
+  "kind": "house",
+  "pos": [
+   0.881,
+   0.099,
+   1.6
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "picture match, sign partly read"
+ },
+ {
+  "name": "Northern Lights Tinsel Mill",
+  "id": "1f1dd8d2-9329-4b94-91c6-9ac7a953122d",
+  "kind": "house",
+  "pos": [
+   0.862,
+   0.121,
+   1.405
+  ],
+  "confidence": "sure",
+  "photo": 44,
+  "note": "sign Tinsel Mill, red sails"
+ },
+ {
+  "name": "Real Artificial Tree Factory",
+  "id": "dce7aa23-3e21-4c48-8ee6-14e4942b918c",
+  "kind": "house",
+  "pos": [
+   0.856,
+   0.091,
+   1.156
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Real Artificial Tree Factory"
+ },
+ {
+  "name": "Pip & Pop\u2019s Bubble Works",
+  "id": "d1c8dbf7-7985-4517-a90b-de0b990f9812",
+  "kind": "house",
+  "pos": [
+   0.882,
+   0.096,
+   0.977
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Pip & Pop's Bubble Works; bubble light testing tower on same base"
+ },
+ {
+  "name": "Hand Carved Nutcracker Factory",
+  "id": "5ee1ba28-38da-4f32-b0e3-799e9a895014",
+  "kind": "house",
+  "pos": [
+   0.852,
+   0.086,
+   0.762
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign North Woods Hand Carved Nutcrackers"
+ },
+ {
+  "name": "Gift Wrap & Ribbons",
+  "id": "88045a86-3372-4b0e-8879-886a294922d6",
+  "kind": "house",
+  "pos": [
+   0.885,
+   0.106,
+   0.564
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign Gift Wrap & Ribbons"
+ },
+ {
+  "name": "Just In Time For Christmas",
+  "id": "6d369046-3b8b-4f9e-9e6d-7ce5c109ef9b",
+  "kind": "accessory",
+  "pos": [
+   1.419,
+   -0.038,
+   2.031
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "elf and girl pulling tree on sled"
+ },
+ {
+  "name": "A Cracking Good Test Result",
+  "id": "faf0136c-8f6a-487b-9ce2-5d9003e696ab",
+  "kind": "accessory",
+  "pos": [
+   1.421,
+   -0.058,
+   1.73
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "nutcracker test bench beside the factory"
+ },
+ {
+  "name": "Jack Be Quick",
+  "id": "3615bccd-6ed7-445e-91dc-5c1043da2326",
+  "kind": "accessory",
+  "pos": [
+   1.434,
+   -0.063,
+   1.449
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "elf with candle"
+ },
+ {
+  "name": "Nice Save",
+  "id": "b2cbc84d-e207-49a0-9211-28a661656c1f",
+  "kind": "accessory",
+  "pos": [
+   1.429,
+   -0.072,
+   1.006
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "elf with Blown Glass Ornaments crate"
+ },
+ {
+  "name": "For A Luminus Christmas",
+  "id": "e1ca6bfd-a107-444e-ac4f-4036fa596082",
+  "kind": "accessory",
+  "pos": [
+   1.446,
+   -0.067,
+   0.785
+  ],
+  "confidence": "sure",
+  "photo": 45,
+  "note": "two elves with luminaria bags"
+ },
+ {
+  "name": "Glitter Detail set of 2",
+  "id": "32ddbf37-ddcb-4df4-8479-d7cd4598983f",
+  "kind": "accessory",
+  "pos": [
+   1.175,
+   0.002,
+   1.521
+  ],
+  "confidence": "likely",
+  "photo": 44,
+  "note": "elf with striped tops in front of glitter factory"
+ },
+ {
+  "name": "Ring-A-Ling Bling",
+  "id": "df58b3f6-8c59-410c-9bfa-33016afa1aaa",
+  "kind": "accessory",
+  "pos": [
+   1.198,
+   0.028,
+   0.607
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "elf with bell rack"
+ },
+ {
+  "name": "Nutcracker Delivery Set of 2",
+  "id": "27b31d87-e063-4623-ac71-3dc2cb1919af",
+  "kind": "accessory",
+  "pos": [
+   0.95,
+   0.06,
+   0.86
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "elf pulling sled of nutcrackers (piece 1 of the set)"
+ },
+ {
+  "name": "Nutcracker Delivery Set of 2",
+  "id": "27b31d87-e063-4623-ac71-3dc2cb1919af",
+  "kind": "accessory",
+  "pos": [
+   0.9,
+   0.045,
+   0.73
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "seated elf with nutcrackers at the shop door (piece 2)"
+ },
+ {
+  "name": "Don\u2019t Break the Ornaments",
+  "id": "c8e9ec5d-19b0-4b53-abd7-88565759acd0",
+  "kind": "accessory",
+  "pos": [
+   0.95,
+   0.07,
+   2.03
+  ],
+  "confidence": "likely",
+  "photo": 43,
+  "note": "elf with ornament trees beside Glass Ornament Works"
+ },
+ {
+  "name": "Coca-Cola Bubbler",
+  "id": "e5fda45b-159f-4e60-b5d2-9acf56da2f56",
+  "kind": "house",
+  "pos": [
+   1.459,
+   0.18,
+   0.153
+  ],
+  "confidence": "sure",
+  "photo": 46,
+  "note": "sign Coca-Cola Bubbler / Bottling Company"
+ },
+ {
+  "name": "Coca-Cola Soda Fountain",
+  "id": "0e1745ad-f0b0-4f2a-ba1a-f9e2f75d9724",
+  "kind": "house",
+  "pos": [
+   1.466,
+   0.14,
+   0.018
+  ],
+  "confidence": "sure",
+  "photo": 46,
+  "note": "sign Soda Fountain"
+ },
+ {
+  "name": "Coca-Cola Fizz Factory",
+  "id": "614bd82d-03ca-4785-b80f-890a257be1c7",
+  "kind": "house",
+  "pos": [
+   1.37,
+   0.171,
+   -0.105
+  ],
+  "confidence": "sure",
+  "photo": 11,
+  "note": "bottle, Coke roundel and striped awning match picture"
+ },
+ {
+  "name": "Coca Cola Bottle Caps",
+  "id": "71410c2c-1282-4343-b0d9-aab30733fc04",
+  "kind": "house",
+  "pos": [
+   1.1,
+   0.17,
+   -0.06
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sign Coca-Cola Bottle Cap Signs; stair side of pedestal"
+ },
+ {
+  "name": "Coca-Cola Special Delivery",
+  "id": "b9ccdce8-5cb9-4cc7-a948-122c6030df55",
+  "kind": "accessory",
+  "pos": [
+   1.527,
+   0.111,
+   0.18
+  ],
+  "confidence": "sure",
+  "photo": 46,
+  "note": "elf pulling Coke crate with polar cub"
+ },
+ {
+  "name": "Have A Coke And A Smile",
+  "id": "5da2b8ab-aa60-45b6-ba6f-76bbabebcaff",
+  "kind": "accessory",
+  "pos": [
+   1.508,
+   0.108,
+   0.123
+  ],
+  "confidence": "sure",
+  "photo": 46,
+  "note": "elf and girl with Coke"
+ },
+ {
+  "name": "The Pause That Refreshes",
+  "id": "82da516c-624f-46f6-a8f3-b0ec67b671d1",
+  "kind": "accessory",
+  "pos": [
+   1.511,
+   0.093,
+   -0.019
+  ],
+  "confidence": "sure",
+  "photo": 46,
+  "note": "elves resting with crates and bottles"
+ },
+ {
+  "name": "Coca-Cola Taste Test",
+  "id": "2deef5f9-f2b2-4c92-b960-7c8bf0b9228c",
+  "kind": "accessory",
+  "pos": [
+   1.437,
+   0.094,
+   -0.12
+  ],
+  "confidence": "sure",
+  "photo": 5,
+  "note": "elf with polar bears"
+ },
+ {
+  "name": "Coca Cola Bottle Cap Ride & Coca Cola Bottle Cap Tester",
+  "id": "41b8192a-7fda-4fcb-8fb6-ff4678f1a551",
+  "kind": "accessory",
+  "pos": [
+   1.09,
+   0.11,
+   -0.14
+  ],
+  "confidence": "likely",
+  "photo": 11,
+  "note": "elf riding a bottle cap beside Bottle Caps building"
+ },
+ {
+  "name": "Poinsettia Palace",
+  "id": "59cb13aa-b603-496d-8245-52490c4f7b35",
+  "kind": "house",
+  "pos": [
+   0.759,
+   0.084,
+   0.252
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "sign Poinsettia Palace"
+ },
+ {
+  "name": "Mrs. Claus\u2019 Cookie Supplies",
+  "id": "90a09480-c219-49af-a390-6a56d9d4010d",
+  "kind": "house",
+  "pos": [
+   0.508,
+   0.04,
+   0.282
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "sign Mrs. Claus Cookie Supplies"
+ },
+ {
+  "name": "Mrs. Claus' Handmade Christmas Stockings",
+  "id": "4c60bb4a-5bfc-4482-aa5a-c91088f5747b",
+  "kind": "house",
+  "pos": [
+   0.292,
+   0.095,
+   0.293
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "stocking flags, matches picture"
+ },
+ {
+  "name": "Mrs. Claus' Greenhouse",
+  "id": "ccdc7f43-4ab4-4b43-8194-603fbe15b811",
+  "kind": "house",
+  "pos": [
+   0.009,
+   0.087,
+   0.262
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "greenhouse, sign North Pole; matches Mrs. Claus' Greenhouse"
+ },
+ {
+  "name": "Santa's Helpers Training Academy",
+  "id": "758b00ef-857c-4e26-9a3b-0c2b8e388b94",
+  "kind": "house",
+  "pos": [
+   0.603,
+   0.009,
+   0.079
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "sign Santa's Helpers Training Academy"
+ },
+ {
+  "name": "Countdown to Christmas Headquarters",
+  "id": "4a9835cb-04c0-4a24-b5ef-66b9718d5cf1",
+  "kind": "house",
+  "pos": [
+   0.305,
+   0.019,
+   0.027
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "sign Countdown to Christmas"
+ },
+ {
+  "name": "North Pole Beard Trimmers",
+  "id": "672fcd39-b417-4a6a-a9c3-c7a52c9ee0c6",
+  "kind": "house",
+  "pos": [
+   0.012,
+   0.049,
+   0.024
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "sign North Pole Beard Trimmers"
+ },
+ {
+  "name": "Elfin Forge & Assembly Shop",
+  "id": "00f5ddb8-4150-442c-95c6-05faf4048441",
+  "kind": "house",
+  "pos": [
+   0.716,
+   -0.049,
+   -0.11
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sign North Pole Forge and Assembly Shop"
+ },
+ {
+  "name": "Santa's Chair Works",
+  "id": "797cc046-88a6-4645-a1aa-ce7eb363269f",
+  "kind": "house",
+  "pos": [
+   0.466,
+   -0.028,
+   -0.145
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sign Santa's Chair Works"
+ },
+ {
+  "name": "Santa\u2019s North Pole Office",
+  "id": "ab1072be-9323-4300-9216-c25cfea22709",
+  "kind": "house",
+  "pos": [
+   0.171,
+   -0.018,
+   -0.208
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sign Santa's North Pole Office"
+ },
+ {
+  "name": "Letters To Santa Sorting Station",
+  "id": "0e0a16bc-b26c-44b5-97a2-8b8bfeca3412",
+  "kind": "house",
+  "pos": [
+   -0.103,
+   -0.037,
+   -0.213
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sign Letters To Santa Sorting Station"
+ },
+ {
+  "name": "Mrs. Claus\u2019 Perfect Poinsettia",
+  "id": "6c296b62-4844-4764-929e-7ff02db2908c",
+  "kind": "accessory",
+  "pos": [
+   0.627,
+   0.069,
+   0.106
+  ],
+  "confidence": "likely",
+  "photo": 47,
+  "note": "Mrs. Claus bending, in red, near Poinsettia Palace; partly hidden"
+ },
+ {
+  "name": "Mrs. Claus with Slippers and Robe",
+  "id": "b9b2c92d-b2f9-447f-bcfb-2b19e4eda7a1",
+  "kind": "accessory",
+  "pos": [
+   0.374,
+   0.062,
+   0.107
+  ],
+  "confidence": "unsure",
+  "photo": 47,
+  "note": "Mrs. Claus holding a green stocking; may belong to the stocking shop set; west district also reports this item"
+ },
+ {
+  "name": "Mrs. Claus' Cookies & Milk",
+  "id": "efeae548-7fa8-4b88-b0ce-00e714bca2f1",
+  "kind": "accessory",
+  "pos": [
+   -0.21,
+   0.04,
+   0.263
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "Mrs. Claus at striped umbrella cookie stand"
+ },
+ {
+  "name": "Countdown to Christmas Mission Control",
+  "id": "01b724cc-3418-4b72-a926-1a1b72c58c7d",
+  "kind": "accessory",
+  "pos": [
+   0.175,
+   -0.015,
+   0.04
+  ],
+  "confidence": "likely",
+  "photo": 47,
+  "note": "countdown list board with elf, beside Countdown HQ"
+ },
+ {
+  "name": "Santas in Training",
+  "id": "5c383457-18ab-41d4-8867-3bfb3ac02e92",
+  "kind": "accessory",
+  "pos": [
+   0.73,
+   -0.011,
+   0.053
+  ],
+  "confidence": "sure",
+  "photo": 47,
+  "note": "three Santas and an elf"
+ },
+ {
+  "name": "A Personal Touch",
+  "id": "252c131b-078e-4978-9a03-4ac3b3c0837a",
+  "kind": "accessory",
+  "pos": [
+   0.533,
+   -0.066,
+   -0.182
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "elf on Santa throne"
+ },
+ {
+  "name": "Check and Double Check",
+  "id": "b4940f91-3a7c-4a53-8977-923363650cdf",
+  "kind": "accessory",
+  "pos": [
+   0.11,
+   -0.072,
+   -0.234
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "Santa and elf checking list"
+ },
+ {
+  "name": "Sorting Santa's Letters",
+  "id": "c32741a0-481e-40dc-9b10-aed7f3ea060f",
+  "kind": "accessory",
+  "pos": [
+   0.007,
+   -0.083,
+   -0.238
+  ],
+  "confidence": "likely",
+  "photo": 48,
+  "note": "yellow-hat elf with reindeer mail carrier"
+ },
+ {
+  "name": "Sleigh and eight tiny reindeer",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.705,
+   -0.096,
+   -0.246
+  ],
+  "confidence": "sure",
+  "photo": 48,
+  "note": "sleigh full of toys with eight reindeer; not in catalog"
+ },
+ {
+  "name": "Animated flying sleigh on wire",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.326,
+   -0.076,
+   -0.271
+  ],
+  "confidence": "unsure",
+  "photo": 48,
+  "note": "snow mound with wire carrying a flying reindeer team; catalog match not found"
+ },
+ {
+  "name": "Santa's Workshop",
+  "id": "b6907aef-d325-4519-9fb7-ecb6594d053c",
+  "kind": "house",
+  "pos": [
+   0.354,
+   -0.113,
+   -0.472
+  ],
+  "confidence": "sure",
+  "photo": 49,
+  "note": "CLAUS sign and mailbox, matches picture"
+ },
+ {
+  "name": "Santa's Sleigh Maker",
+  "id": "b47af77a-8b77-4f83-bc65-1edb30bd487d",
+  "kind": "house",
+  "pos": [
+   0.04,
+   -0.19,
+   -0.46
+  ],
+  "confidence": "sure",
+  "photo": 6,
+  "note": "Santa's Sleigh Maker sign and observatory roof (model close-up); hidden behind the big tree"
+ },
+ {
+  "name": "Santa Water Tower",
+  "id": "4084e0ee-e5fc-4204-990d-52ed324e4d0f",
+  "kind": "house",
+  "pos": [
+   0.571,
+   -0.14,
+   -0.591
+  ],
+  "confidence": "sure",
+  "photo": 49,
+  "note": "Santa head water tower"
+ },
+ {
+  "name": "Santa's Tailor Shop",
+  "id": "ff50d9e4-8219-46d5-8912-7490269b125c",
+  "kind": "house",
+  "pos": [
+   -0.147,
+   -0.17,
+   -0.735
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "red shop, custom fit elf suits sign, matches picture"
+ },
+ {
+  "name": "Santa's Bell Repair",
+  "id": "1c38bfdb-bc9f-462b-b845-942ea38458bd",
+  "kind": "house",
+  "pos": [
+   0.73,
+   -0.2,
+   -0.56
+  ],
+  "confidence": "sure",
+  "photo": 49,
+  "note": "bell cupola and dormer match Santa's Bell Repair picture"
+ },
+ {
+  "name": "Gift box wrapping workshop",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   0.727,
+   -0.216,
+   -0.72
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "two gift-box buildings with paper-roll chimneys, \"Paper Cutter\" label, tag To Santa; not in catalog"
+ },
+ {
+  "name": "Naughty Or Nice Detective Agency",
+  "id": "f5be485b-cda9-4ed9-bf49-f8fdd30d5e1b",
+  "kind": "house",
+  "pos": [
+   0.576,
+   -0.168,
+   -0.804
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "sign Naughty or Nice Detective Agency"
+ },
+ {
+  "name": "North Pole Bling Jewels",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   0.526,
+   -0.202,
+   -0.997
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "sign North Pole Bling Jewels; boot-footed jewelry shop; not in catalog"
+ },
+ {
+  "name": "Saint Nick's Gift Sorting Center",
+  "id": "5648349b-d91c-434d-9302-5b9ffc8ed21d",
+  "kind": "house",
+  "pos": [
+   0.338,
+   -0.207,
+   -0.948
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "sign Saint Nick's Gift Sorting Center"
+ },
+ {
+  "name": "Peppermint candy-cane gazebo",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.141,
+   -0.228,
+   -1.053
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "green/white roofed candy-cane gazebo with peppermint disc; NOT the catalog Anniversary Gazebo (compared pictures)"
+ },
+ {
+  "name": "Northern Lights Depot",
+  "id": "fe16e3b4-5ee7-4bb2-a33b-463c7cbb715b",
+  "kind": "house",
+  "pos": [
+   0.036,
+   -0.204,
+   -0.887
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "sign Northern Lights Depot"
+ },
+ {
+  "name": "Welcome to the North Pole arch",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.124,
+   -0.27,
+   -0.886
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "red arch, Welcome to the North Pole; not in catalog"
+ },
+ {
+  "name": "North Pole guard booth with barrier",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   -0.2,
+   -0.231,
+   -0.873
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "small gate booth with striped barrier arm; not in catalog"
+ },
+ {
+  "name": "North Pole direction signpost",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.428,
+   -0.171,
+   -0.804
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "North Pole direction signpost; not in catalog"
+ },
+ {
+  "name": "Santa\u2019s Newest Sleigh Design #56",
+  "id": "be131c4c-79ab-4c96-a45d-97754542eea3",
+  "kind": "accessory",
+  "pos": [
+   0.09,
+   -0.19,
+   -0.57
+  ],
+  "confidence": "likely",
+  "photo": 6,
+  "note": "elf at drafting table beside Sleigh Maker"
+ },
+ {
+  "name": "Christmas Toys on Schedule",
+  "id": "345a2448-55f4-4833-8718-f3d34e7cad8c",
+  "kind": "accessory",
+  "pos": [
+   0.013,
+   -0.27,
+   -0.961
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "porter with toy wagon"
+ },
+ {
+  "name": "Gift wrapping machine hut",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   0.236,
+   -0.28,
+   -1.0
+  ],
+  "confidence": "sure",
+  "photo": 50,
+  "note": "elf wrapping machine with weathervane hut; not in catalog"
+ }
+]

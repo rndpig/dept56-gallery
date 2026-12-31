@@ -1,0 +1,249 @@
+{
+ "north: Castle with red banners (name unknown)": {
+  "id": "72ee6871-3017-4e78-a585-f41185766073",
+  "kind": "house"
+ },
+ "north: N.P. heart-shaped skating rink": {
+  "id": "c4b1fb24-aea5-45ea-9af3-d69cd46310af",
+  "kind": "accessory"
+ },
+ "north: Yellow school sleigh with elf children": {
+  "id": "193a48ec-7534-4a92-9063-3245b290ed31",
+  "kind": "accessory"
+ },
+ "east: Reindeer Stables, Comet & Cupid": {
+  "id": "d11456e5-0b1a-472c-9b38-6f5099c517cd",
+  "kind": "house"
+ },
+ "east: Reindeer Stables (A-frame with open stalls)": {
+  "id": "dd3bf1e0-5b9b-4750-a00b-c634f99ab7c9",
+  "kind": "house"
+ },
+ "east: Santa's Boot Shop": {
+  "id": "05dd079e-9db9-403e-8f5c-3e510f5ea752",
+  "kind": "house"
+ },
+ "nw: Bauble's Ornament House": {
+  "id": "3fab3024-3a08-4a51-8734-4e73c16396ce",
+  "kind": "house"
+ },
+ "nw: DQ Blizzard Treat building": {
+  "id": "c09b8cc7-f43c-487f-b688-38975565bd23",
+  "kind": "house"
+ },
+ "nw: PEZ Candy & Dispenser Factory": {
+  "id": "63186264-8ad0-4602-ae93-37e25ffe90d7",
+  "kind": "house"
+ },
+ "north: The Bean Depot": {
+  "id": "9bbd9d41-c311-4a30-b134-fbb44383e7ef",
+  "kind": "house"
+ },
+ "north: Dum-Dums Flavor Makers": {
+  "id": "b3a58d52-a3cd-4d89-b6b0-f46be9755ffe",
+  "kind": "house"
+ },
+ "north: Sweet Street Chocolates": {
+  "id": "90f898ef-998f-4e37-bcf6-1923c8bdf7df",
+  "kind": "house"
+ },
+ "south: North Pole Bling Jewels": {
+  "id": "7d0745db-778b-40ca-8cb7-5049a76a2577",
+  "kind": "house"
+ },
+ "south: Gift box wrapping workshop": {
+  "id": "e6c8e0a6-a606-49e6-93a9-4087f1721649",
+  "kind": "house"
+ },
+ "south: Poinsettia flowerpot house": {
+  "id": "a011a243-1cf7-4852-bffa-e8d5fdd604af",
+  "kind": "house"
+ },
+ "west: Music shop with A weathervane": {
+  "id": "d91face0-091f-4504-8a31-0fb5dd73fa83",
+  "kind": "house"
+ },
+ "nw: PEZ reindeer dispenser elves": {
+  "id": "705f9c1a-0bd4-45b9-8963-adb7836e3abc",
+  "kind": "accessory",
+  "pos": [
+   1.866,
+   -0.24,
+   -1.92
+  ]
+ },
+ "south: Sleigh and eight tiny reindeer": {
+  "id": "5017a32d-1cfc-42e7-badf-cf8a2161fae2",
+  "kind": "accessory"
+ },
+ "nw: Chimney Sweep for Hire elf": {
+  "id": "c8fb182d-440b-4d47-bab1-03386824615e",
+  "kind": "accessory"
+ },
+ "nw: Produce stand elves (Winter Squash, Snow Peas)": {
+  "id": "8e44ceb9-5f20-4454-b00a-d4c1a70fc37f",
+  "kind": "accessory"
+ },
+ "nw: Santa and Mrs. outhouses": {
+  "id": "c21c1372-02b0-4e83-a7c3-e919add9e23d",
+  "kind": "accessory"
+ },
+ "west: North Pole signpost with elf": {
+  "id": "e6b05488-4ff3-4480-8d4b-7d98be617ee4",
+  "kind": "accessory"
+ },
+ "west: North Pole stone archway": {
+  "id": "2ca1d483-4efa-4e86-8e8b-d17c0e443681",
+  "kind": "accessory"
+ },
+ "east: Welcome to the North Pole arch": {
+  "id": "633bb349-236a-4130-9a01-dc6aa8ffea94",
+  "kind": "accessory"
+ },
+ "south: Welcome to the North Pole arch": {
+  "id": "70b76003-0810-4607-8abe-f30f0337ca7d",
+  "kind": "accessory"
+ },
+ "south: North Pole direction signpost": {
+  "id": "d37cad51-2a21-46dc-b409-e8b0ae97ee2d",
+  "kind": "accessory"
+ },
+ "east: Florida or Bust snowman": {
+  "id": "98ac05a9-cceb-4395-8e0a-02431785a329",
+  "kind": "accessory"
+ },
+ "north: N.P. Express train": {
+  "id": "9ea550ee-450c-4cd2-9c08-5fe58f9ebbaa",
+  "kind": "accessory"
+ },
+ "east: Camera-shaped photo booth": {
+  "id": "6c0bf33a-5cd1-4c06-bbf6-9688ebd50af1",
+  "kind": "accessory"
+ },
+ "west: Dec 26 skating rink with Santa and Mrs. Claus": {
+  "id": "0a2738c6-055c-4877-9458-a10071561fed",
+  "kind": "accessory"
+ },
+ "west: Elves on candy-cane bench": {
+  "id": "5e874553-06c3-483a-b70a-2f7bfc1c4a8c",
+  "kind": "accessory"
+ },
+ "west: Elf at Play-Doh molding stand": {
+  "id": "15da0b4b-fef4-4332-a656-50194f7489cd",
+  "kind": "accessory"
+ },
+ "west: Elf at workbench with lamp (Art Alley)": {
+  "id": "a2e53baf-7dc4-488a-9666-58ccaac0de56",
+  "kind": "accessory"
+ },
+ "west: Santa's suits clothesline": {
+  "id": "7dc88714-319a-4247-860e-8977892a5464",
+  "kind": "accessory"
+ },
+ "west: Northern Lights train caboose (green, with cupola)": {
+  "id": "48d89219-df70-4056-a11b-1f3c9a367624",
+  "kind": "accessory"
+ },
+ "west: Elf hauling a cut tree": {
+  "id": "18877de5-9100-4ba7-88ce-86625e4bb8e7",
+  "kind": "accessory"
+ },
+ "nw: Ice fishing elves": {
+  "id": "4100f904-3e2c-4815-bcfc-9b4ee78aef52",
+  "kind": "accessory"
+ },
+ "nw: Ice reindeer sculpture with carving elf": {
+  "id": "bb405e3d-af89-4706-a379-dc704cba29d9",
+  "kind": "accessory"
+ },
+ "nw: Elves trimming tree with lift": {
+  "id": "7de58d6c-0aa5-4fb5-ae60-e80d1383ee42",
+  "kind": "accessory"
+ },
+ "nw: Elf checking light bulbs at table": {
+  "id": "43662daa-feca-4cc7-96e0-051fdf7f2c9f",
+  "kind": "accessory"
+ },
+ "east: Peppermint hot-air balloon": {
+  "id": "af0d8084-8696-474a-9f89-da3a6c40e978",
+  "kind": "accessory"
+ },
+ "east: Red sleigh with presents": {
+  "id": "b7f49580-54de-4ed4-8c93-4ff2f2a19be8",
+  "kind": "accessory"
+ },
+ "east: Elves curling scene": {
+  "id": "d5b33ab0-9a20-464f-a4d2-a26b97fb4ae5",
+  "kind": "accessory"
+ },
+ "east: Elf dog-sled team": {
+  "id": "16a7deb8-4bb5-4a36-b822-6277c30b751a",
+  "kind": "accessory"
+ },
+ "south: Peppermint candy-cane gazebo": {
+  "id": "833fa1cc-c78d-4b63-b040-64d2371c2a75",
+  "kind": "accessory"
+ },
+ "south: North Pole guard booth with barrier": {
+  "id": "d51e956e-0231-4de7-bd5d-34394492cd06",
+  "kind": "accessory"
+ },
+ "south: Gift wrapping machine hut": {
+  "id": "b4d000ed-ee27-454d-a3d2-1dd49e63434f",
+  "kind": "accessory"
+ },
+ "nw: Glacier Park palace": {
+  "drop": 1
+ },
+ "nw: N.P. skating rink (Glacier Park)": {
+  "drop": 1
+ },
+ "nw: Bear-drawn yellow sled with children": {
+  "drop": 1
+ },
+ "east: Route 1, North Pole, Home of Mr. & Mrs. Claus": {
+  "pos": [
+   3.49,
+   0.15,
+   2.52
+  ]
+ },
+ "nw: Teddy Bear Training Center": {
+  "pos": [
+   3.325,
+   0.14,
+   -2.685
+  ]
+ },
+ "nw: North Pole Petting Zoo": {
+  "pos": [
+   1.565,
+   -0.23,
+   -1.9
+  ]
+ },
+ "nw: Santa's DQ Cone House": {
+  "pos": [
+   2.15,
+   -0.21,
+   -1.96
+  ]
+ },
+ "nw: Dairy Queen Delivers": {
+  "pos": [
+   2.05,
+   -0.28,
+   -1.94
+  ]
+ },
+ "nw: DQ Yummy Treats to Eat": {
+  "pos": [
+   1.69,
+   -0.285,
+   -1.92
+  ]
+ },
+ "west: Department 56 snowflake sign": {
+  "drop": 1
+ }
+}

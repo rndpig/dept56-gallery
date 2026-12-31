@@ -1,0 +1,990 @@
+[
+ {
+  "name": "Beard Bros. Sleigh Wash",
+  "id": "dde0c277-1278-44c5-89b1-6a512dbfe5fa",
+  "kind": "house",
+  "pos": [
+   3.251,
+   -0.074,
+   -1.376
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign BEARD BROS ELF-SERVICE SLEIGH WASH"
+ },
+ {
+  "name": "Hall Of Records",
+  "id": "d5a6b882-46d2-4deb-ad97-6765c45be9a5",
+  "kind": "house",
+  "pos": [
+   3.147,
+   -0.054,
+   -1.101
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign HALL OF RECORDS"
+ },
+ {
+  "name": "North Pole Clock Tower",
+  "id": "4706c2b2-017e-491c-966d-eaf0dc7b52cf",
+  "kind": "house",
+  "pos": [
+   3.131,
+   -0.044,
+   -0.934
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "small clock tower; matches picture"
+ },
+ {
+  "name": "Santa's Visiting Center",
+  "id": "04d822e0-6b9e-49fa-a545-13625eb0d621",
+  "kind": "house",
+  "pos": [
+   3.156,
+   -0.044,
+   -0.776
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "world flags, Santa's Visiting Center sign"
+ },
+ {
+  "name": "North Pole Express Depot",
+  "id": "f73ad21e-9346-43f4-a406-22dcaf927915",
+  "kind": "house",
+  "pos": [
+   3.16,
+   -0.038,
+   -0.209
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign NORTH POLE EXPRESS DEPOT"
+ },
+ {
+  "name": "Nina\u2019s Knit Mittens",
+  "id": "cef223b2-163a-47ca-825e-5aa57a03fb04",
+  "kind": "house",
+  "pos": [
+   3.172,
+   -0.03,
+   -0.013
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Nina's Knit Mittens"
+ },
+ {
+  "name": "Christmas Quilts",
+  "id": "6fd2c21b-0878-4b04-a58e-9d6ef323df00",
+  "kind": "house",
+  "pos": [
+   3.179,
+   -0.045,
+   0.183
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign North Pole Christmas Quilts"
+ },
+ {
+  "name": "Northwind Knitters",
+  "id": "67759e94-86b1-45bd-ae27-3c85f0a774b7",
+  "kind": "house",
+  "pos": [
+   3.176,
+   -0.04,
+   0.418
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Northwind Knitters"
+ },
+ {
+  "name": "Snowy's Diner with sign",
+  "id": "45ffe68f-8f4a-4867-a872-e9c2976b307b",
+  "kind": "house",
+  "pos": [
+   3.179,
+   -0.006,
+   0.656
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "SNOWY'S DINER, includes its post sign"
+ },
+ {
+  "name": "North Pole Polar Pizza",
+  "id": "edb1f4d6-840d-4aa5-a3af-b01be5c4a2b5",
+  "kind": "house",
+  "pos": [
+   3.196,
+   -0.014,
+   0.97
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign POLAR PIZZA"
+ },
+ {
+  "name": "Northern Lights Fire Station",
+  "id": "ef1f853e-0f13-456b-9a8d-791a46e5e8c1",
+  "kind": "house",
+  "pos": [
+   3.433,
+   -0.006,
+   -1.35
+  ],
+  "confidence": "likely",
+  "photo": 29,
+  "note": "red-roofed tower house behind Sleigh Wash, seen side-on: STAND CLEAR sign, gold horns on top; fire station shape"
+ },
+ {
+  "name": "North Pole Chapel",
+  "id": "45edbf9a-1893-443d-8fb8-bcce6a6d2173",
+  "kind": "house",
+  "pos": [
+   3.518,
+   0.054,
+   -1.674
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign North Pole Chapel"
+ },
+ {
+  "name": "Mitten Manor",
+  "id": "a36d48b1-e915-4510-a8d7-bd72fc604900",
+  "kind": "house",
+  "pos": [
+   3.333,
+   0.024,
+   -1.674
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "blue/white mitten-shaped house; matches picture"
+ },
+ {
+  "name": "Merry Lane Cottages #7 & 8 - #8 Starz (gold brim)",
+  "id": "deca1294-825b-486c-82b6-a32f523064ab",
+  "kind": "house",
+  "pos": [
+   3.117,
+   -0.05,
+   -1.798
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "Merry Lane: blue/white hat, gold brim (#8 Starz); on district boundary z=-1.80"
+ },
+ {
+  "name": "Merry Lane Cottages Box Set - #5 Minty",
+  "id": "6a43b39f-826d-43d7-b71e-5a8387bd08b8",
+  "kind": "house",
+  "pos": [
+   3.078,
+   -0.055,
+   -1.704
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "Merry Lane: sign '5 Minty', red hat"
+ },
+ {
+  "name": "Merry Lane Cottages Box Set - Glitzy",
+  "id": "6a43b39f-826d-43d7-b71e-5a8387bd08b8",
+  "kind": "house",
+  "pos": [
+   3.168,
+   -0.044,
+   -1.636
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "Merry Lane: sign 'Glitzy', green hat"
+ },
+ {
+  "name": "Merry Lane Cottages #7 & 8 - #7 Flakey",
+  "id": "deca1294-825b-486c-82b6-a32f523064ab",
+  "kind": "house",
+  "pos": [
+   3.084,
+   -0.05,
+   -1.549
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "Merry Lane: sign '7 Flakey', blue hat"
+ },
+ {
+  "name": "The Glacier Gazette",
+  "id": "88a0fbf9-4445-47c3-b6fe-e2846b13a575",
+  "kind": "house",
+  "pos": [
+   3.413,
+   0.018,
+   -1.101
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign The Glacier Gazette"
+ },
+ {
+  "name": "Twinkle Toes Ballet Academy",
+  "id": "fd4286d2-be90-4b20-af9a-bb855f9c2e40",
+  "kind": "house",
+  "pos": [
+   3.42,
+   0.078,
+   -0.905
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign Twinkle Toes Ballet Academy"
+ },
+ {
+  "name": "Snow Bank",
+  "id": "b5ca82a6-cbf8-4fe6-89da-61c319635787",
+  "kind": "house",
+  "pos": [
+   3.411,
+   0.026,
+   -0.692
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign North Pole Snow Bank"
+ },
+ {
+  "name": "Candle-light Inn",
+  "id": "51c59192-4bbd-4709-9cfd-1590c5a7c52d",
+  "kind": "house",
+  "pos": [
+   3.438,
+   0.059,
+   -0.344
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "sign Candle-light Inn"
+ },
+ {
+  "name": "Custom Stitchers",
+  "id": "e95cca91-b75d-42fa-9f70-764a8b0cd1e6",
+  "kind": "house",
+  "pos": [
+   3.402,
+   0.074,
+   0.068
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Custom Stitchers"
+ },
+ {
+  "name": "The Original Ugly Sweater Co.",
+  "id": "8f3fdb77-833c-43f4-bad1-20864f3564fc",
+  "kind": "house",
+  "pos": [
+   3.482,
+   0.057,
+   0.212
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Ugly Sweater; matches picture"
+ },
+ {
+  "name": "Christmas Bread Bakers",
+  "id": "d6b1a94c-de15-41af-8ffe-b5c3abbd4245",
+  "kind": "house",
+  "pos": [
+   3.425,
+   0.049,
+   0.481
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Christmas Bread Bakers"
+ },
+ {
+  "name": "Caribou Coffee Shop",
+  "id": "bd4ff177-2eed-4033-9bab-463abddaceb5",
+  "kind": "house",
+  "pos": [
+   3.446,
+   0.05,
+   0.73
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign Caribou Coffee"
+ },
+ {
+  "name": "The Lunch Box Caf\u00e9",
+  "id": "f4189530-881c-4249-8ed9-5d93dc600272",
+  "kind": "house",
+  "pos": [
+   3.482,
+   0.04,
+   0.976
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "lunch box building with thermos; matches picture"
+ },
+ {
+  "name": "North Pole Sizzlin' Griddle",
+  "id": "b93e9ec9-adca-4d9a-86f1-62636fedd1f0",
+  "kind": "house",
+  "pos": [
+   3.38,
+   -0.012,
+   1.212
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "sign The Sizzlin' Griddle"
+ },
+ {
+  "name": "Elfin Snow Cone Works",
+  "id": "6902937b-09f7-48fd-a310-7fbaffaef797",
+  "kind": "house",
+  "pos": [
+   2.815,
+   -0.222,
+   -1.535
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "orange house with green turret; matches picture"
+ },
+ {
+  "name": "Ginny's Cookie Treats Set",
+  "id": "cc5e5e4c-5d97-4052-a0f3-7f8f56b1d3b8",
+  "kind": "house",
+  "pos": [
+   2.766,
+   -0.244,
+   -1.358
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "sign Ginny's Cookie Treats"
+ },
+ {
+  "name": "Sounds of Christmas",
+  "id": "9a2786ae-97d1-4011-a913-e8a21b986fcf",
+  "kind": "house",
+  "pos": [
+   2.874,
+   -0.208,
+   -1.228
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "red house, Christmas tree front, gold star; matches picture"
+ },
+ {
+  "name": "Nana Split\u2019s Ice Cream Parlor",
+  "id": "fad51577-bc56-4f56-8a29-6b5d6a72803b",
+  "kind": "house",
+  "pos": [
+   2.762,
+   -0.186,
+   -1.107
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "sign NANA SPLIT'S"
+ },
+ {
+  "name": "Elfin Toy Museum",
+  "id": "875733e3-8b83-414c-8582-3ddd3cb0d751",
+  "kind": "house",
+  "pos": [
+   2.898,
+   -0.195,
+   -0.941
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "round balcony, spinning top; matches picture"
+ },
+ {
+  "name": "The Bean Depot",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.753,
+   -0.276,
+   -1.218
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "sign THE BEAN DEPOT (coffee cup building); no catalog entry"
+ },
+ {
+  "name": "Dum-Dums Flavor Makers",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.727,
+   -0.196,
+   -0.862
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "sign DUM-DUMS Flavor Makers; no catalog entry (lollipop gates and elves go with it)"
+ },
+ {
+  "name": "Castle with red banners (name unknown)",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.779,
+   -0.18,
+   -1.762
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "cream castle, 3 blue-gray mansard towers, elf on center gable, red banners (unreadable); not found in catalog pictures. On boundary z=-1.76"
+ },
+ {
+  "name": "N.P. heart-shaped skating rink",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.615,
+   -0.237,
+   -1.72
+  ],
+  "confidence": "likely",
+  "photo": 28,
+  "note": "heart-shaped skating rink with N.P. arch, gold fence; goes with the castle; not catalog North Pole Skaters (that is a flat white pond)"
+ },
+ {
+  "name": "Gumdrop Shop",
+  "id": "dab6dffc-ce62-4a4d-bddb-0699e6914fd6",
+  "kind": "house",
+  "pos": [
+   2.917,
+   -0.38,
+   -0.575
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "green gumdrop house; matches picture"
+ },
+ {
+  "name": "Snowflake\u2019s Snow Cone Shop",
+  "id": "39014da1-cfc7-48c8-9cdb-7eda99dc7e23",
+  "kind": "house",
+  "pos": [
+   2.786,
+   -0.356,
+   -0.417
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "sign Snowflake's Snow Cone Shop"
+ },
+ {
+  "name": "Sweet Street Chocolates",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   3.071,
+   -0.301,
+   -0.52
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign Sweet Street CHOCOLATES; no catalog entry"
+ },
+ {
+  "name": "Yummy Gummy Gumdrop Factory",
+  "id": "11192e4e-f87b-47d0-b80f-4b704d5e54a9",
+  "kind": "house",
+  "pos": [
+   2.922,
+   -0.325,
+   -0.334
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign Yummy Gummy Gumdrop Factory"
+ },
+ {
+  "name": "Sweet Rock Candy Co.",
+  "id": "3d426dae-07a5-4832-8831-609e7af47836",
+  "kind": "house",
+  "pos": [
+   3.127,
+   -0.239,
+   -0.337
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign Sweet Rock Candy (behind gumdrop factory)"
+ },
+ {
+  "name": "North Pole Cookie Exchange",
+  "id": "efb59a90-e495-4d7b-a330-7c9784fb605f",
+  "kind": "house",
+  "pos": [
+   2.709,
+   -0.368,
+   -0.273
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "red-lidded cookie jar house; matches picture"
+ },
+ {
+  "name": "The Peanut Brittle Factory",
+  "id": "1e23d552-20cd-41d1-9eee-26647c3b595e",
+  "kind": "house",
+  "pos": [
+   3.114,
+   -0.271,
+   -0.139
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "Peanut Hopper + Peanut Brittle Factory tower"
+ },
+ {
+  "name": "Nutmeg Nook",
+  "id": "cafd1e24-7eea-4e9b-b143-55911b18c3ad",
+  "kind": "house",
+  "pos": [
+   2.878,
+   -0.296,
+   -0.115
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "yellow tower, blue dome, egg nog figures; matches picture"
+ },
+ {
+  "name": "Yum Yum Cupcakes",
+  "id": "725f089d-0597-4d87-86a7-740f677f6f9c",
+  "kind": "house",
+  "pos": [
+   2.698,
+   -0.358,
+   -0.088
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "sign YUM YUM cup cakes"
+ },
+ {
+  "name": "North Pole Licorice Works",
+  "id": "f7353046-0115-4b41-8ddd-56f6eff2e14a",
+  "kind": "house",
+  "pos": [
+   2.875,
+   -0.289,
+   0.004
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign Licorice Works, BLACK/RED silos"
+ },
+ {
+  "name": "Elsie's Gingerbread",
+  "id": "81a229e0-9a21-47b1-98c4-b31993eb7d50",
+  "kind": "house",
+  "pos": [
+   3.097,
+   -0.237,
+   0.103
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "green pointed roofs, 'crullers cookies cakes' signs; matches picture"
+ },
+ {
+  "name": "Santa's Little Cakes",
+  "id": "fed150be-8539-4dba-9c13-5f99b041dbd1",
+  "kind": "house",
+  "pos": [
+   2.707,
+   -0.387,
+   0.094
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "white pudding-dome with holly; matches Santa's Little Cakes"
+ },
+ {
+  "name": "The Christmas Candy Mill",
+  "id": "d4a1e12a-84e8-4bc9-9572-7088f45526cf",
+  "kind": "house",
+  "pos": [
+   2.943,
+   -0.316,
+   0.189
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign The Candy Mill, pinwheel windmill"
+ },
+ {
+  "name": "Katie\u2019s Candied Apples",
+  "id": "d8980ccc-95f9-421d-ac8d-75a33ec3acb6",
+  "kind": "house",
+  "pos": [
+   2.819,
+   -0.363,
+   0.265
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "red apple with green bow, stick reads Santa's Sweet Shop"
+ },
+ {
+  "name": "North Pole M&M's \u00ae Candy Factory",
+  "id": "a62b84b8-dec8-4eb1-8c00-6303c6c3bff9",
+  "kind": "house",
+  "pos": [
+   3.057,
+   -0.315,
+   0.319
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign North Pole M&M's Candy Factory"
+ },
+ {
+  "name": "Fretta's Fruit Cake Company",
+  "id": "40076ca6-a443-4483-924c-91a640ce9530",
+  "kind": "house",
+  "pos": [
+   2.932,
+   -0.353,
+   0.406
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "sign Fretta's fruit cake"
+ },
+ {
+  "name": "Rescue Ready",
+  "id": "26edf06b-c38d-4603-af1b-40a5bf620de0",
+  "kind": "accessory",
+  "pos": [
+   3.448,
+   -0.084,
+   -1.437
+  ],
+  "confidence": "likely",
+  "photo": 29,
+  "note": "elf firefighter with hose and red/white target behind the Sleigh Wash"
+ },
+ {
+  "name": "Car Wash Cadets",
+  "id": "f5a07d4f-58a9-4bb1-a51f-a4ee0724022c",
+  "kind": "accessory",
+  "pos": [
+   3.147,
+   -0.097,
+   -1.325
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "blue umbrella elves in front of Sleigh Wash"
+ },
+ {
+  "name": "The Little Ballerina",
+  "id": "099896d4-4538-4033-9945-c7ca153b8ebc",
+  "kind": "accessory",
+  "pos": [
+   3.354,
+   -0.02,
+   -0.971
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "green ballerina poster/mirror piece in front of ballet academy"
+ },
+ {
+  "name": "Breaking the Bank",
+  "id": "d4831139-bb65-4daf-8ee6-e7254a3acee4",
+  "kind": "accessory",
+  "pos": [
+   3.404,
+   -0.05,
+   -0.7
+  ],
+  "confidence": "likely",
+  "photo": 29,
+  "note": "elves with pink piggy bank by the Snow Bank"
+ },
+ {
+  "name": "North Pole Gate",
+  "id": "fa1db4f3-4a1b-4086-a4a9-fa51cd64e3a3",
+  "kind": "accessory",
+  "pos": [
+   3.23,
+   -0.082,
+   -0.536
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "black gate with NP walls"
+ },
+ {
+  "name": "Christmas Welcome",
+  "id": "277978bd-eea0-4114-9816-c8d5aa542663",
+  "kind": "accessory",
+  "pos": [
+   3.16,
+   -0.09,
+   -0.56
+  ],
+  "confidence": "sure",
+  "photo": 29,
+  "note": "red 'Merry' and 'Christmas' ornaments"
+ },
+ {
+  "name": "Kitten Tested for Best Mittens",
+  "id": "c185cf3b-ea03-4596-b006-904bdd1b6879",
+  "kind": "accessory",
+  "pos": [
+   3.137,
+   -0.075,
+   0.077
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "elf with red yarn and gray kitten"
+ },
+ {
+  "name": "Every Quilt Kid Tested",
+  "id": "728345cb-9304-436d-b63a-c6cc6157b548",
+  "kind": "accessory",
+  "pos": [
+   3.131,
+   -0.078,
+   0.242
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "elves stretching a quilt"
+ },
+ {
+  "name": "Shoveling Buddies for Hire",
+  "id": "cace3c51-1dbd-43b9-b1bb-1f9450500372",
+  "kind": "accessory",
+  "pos": [
+   3.126,
+   -0.076,
+   0.782
+  ],
+  "confidence": "likely",
+  "photo": 33,
+  "note": "elf with shovel cart and black dog ('& friends' sign)"
+ },
+ {
+  "name": "One Santa Special Coming Up (set of 2)",
+  "id": "bc75213b-b4c5-44ad-9d63-ce6ebbdc4fb5",
+  "kind": "accessory",
+  "pos": [
+   3.147,
+   -0.059,
+   0.963
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "two pizza chefs"
+ },
+ {
+  "name": "The Perfect Party Sweater",
+  "id": "c0256941-044e-49da-ab99-b3831cd618b9",
+  "kind": "accessory",
+  "pos": [
+   3.42,
+   0.01,
+   0.23
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "two elves in party sweaters"
+ },
+ {
+  "name": "Just a Cup of Joe",
+  "id": "f42191c6-c017-466e-8c4e-503cf171145f",
+  "kind": "accessory",
+  "pos": [
+   3.42,
+   0.02,
+   0.66
+  ],
+  "confidence": "unsure",
+  "photo": 33,
+  "note": "elf on red stool with coffee near Caribou; could be part of a set"
+ },
+ {
+  "name": "You Want Fries with That",
+  "id": "06886a8d-c7cd-402a-aab7-b6263f8c7f32",
+  "kind": "accessory",
+  "pos": [
+   3.418,
+   0.025,
+   0.86
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "waitress and boy at red table by lunch box cafe"
+ },
+ {
+  "name": "N.P. Express train",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.173,
+   -0.063,
+   1.149
+  ],
+  "confidence": "sure",
+  "photo": 33,
+  "note": "small train: engine, 'N.P. Express' gift car, caboose; not in catalog"
+ },
+ {
+  "name": "Yellow school sleigh with elf children",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.01,
+   -0.088,
+   -1.596
+  ],
+  "confidence": "sure",
+  "photo": 27,
+  "note": "yellow school sled with elf children and bear/dog puller; not matched in catalog"
+ },
+ {
+  "name": "North Pole String Trio",
+  "id": "49f63c16-c858-4c61-9577-c5e7895c55da",
+  "kind": "accessory",
+  "pos": [
+   2.622,
+   -0.275,
+   -1.355
+  ],
+  "confidence": "sure",
+  "photo": 28,
+  "note": "three string players"
+ },
+ {
+  "name": "The Santa Palooza Masterpiece",
+  "id": "495ea5ca-206d-4d28-a037-25c7a87a8b17",
+  "kind": "accessory",
+  "pos": [
+   2.7,
+   -0.27,
+   -1.09
+  ],
+  "confidence": "likely",
+  "photo": 28,
+  "note": "elf with blue-white hat painting/icing a bowl before Nana Splits"
+ },
+ {
+  "name": "Gumdrop Taste Test",
+  "id": "5876241c-98ef-4c27-bbea-92c7641a2619",
+  "kind": "accessory",
+  "pos": [
+   2.846,
+   -0.362,
+   -0.302
+  ],
+  "confidence": "likely",
+  "photo": 31,
+  "note": "two elves with tall hats tasting gumdrops"
+ },
+ {
+  "name": "Skip With a Twist",
+  "id": "82e9162d-f750-4390-ae07-68c6ab6d9639",
+  "kind": "accessory",
+  "pos": [
+   2.834,
+   -0.378,
+   -0.021
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "three elves jumping rope"
+ },
+ {
+  "name": "M&M's\u00ae Stamp of Approval",
+  "id": "3da5fbbb-06fa-460b-8420-3e1aae1c6e5a",
+  "kind": "accessory",
+  "pos": [
+   3.0,
+   -0.33,
+   0.36
+  ],
+  "confidence": "sure",
+  "photo": 31,
+  "note": "M&M's characters and stamp"
+ },
+ {
+  "name": "Another Perfect Snow Cone",
+  "id": "87b061d1-24b7-40f1-bfa8-6d4b3f67fc09",
+  "kind": "accessory",
+  "pos": [
+   2.771,
+   -0.428,
+   -0.491
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "elves with snowman snow-cone machine"
+ },
+ {
+  "name": "We Like \u2018em All",
+  "id": "804c05b5-6bb2-4f1f-94ff-5902a62e7efc",
+  "kind": "accessory",
+  "pos": [
+   2.71,
+   -0.438,
+   -0.374
+  ],
+  "confidence": "sure",
+  "photo": 32,
+  "note": "three kids with cookies (We Like 'em All)"
+ },
+ {
+  "name": "Gumdrop Treetop",
+  "id": "85d3fbe8-74ce-41f9-9b38-0d5f8686cd8a",
+  "kind": "accessory",
+  "pos": [
+   2.861,
+   -0.424,
+   -0.561
+  ],
+  "confidence": "unsure",
+  "photo": 32,
+  "note": "elves stacking big gumdrops beside Gumdrop Shop"
+ },
+ {
+  "name": "Santa\u2019s Little Baker",
+  "id": "b125890a-7524-410b-86e8-cd7f390834ff",
+  "kind": "accessory",
+  "pos": [
+   2.705,
+   -0.433,
+   0.16
+  ],
+  "confidence": "likely",
+  "photo": 31,
+  "note": "chef pushing cake on yellow sled"
+ }
+]

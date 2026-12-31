@@ -1,0 +1,155 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Spinner } from '../Button'
+import data from './village.json'
+import { focusRing, primary } from './styles'
+import type { Scene, View } from './villageScene'
+
+export type VillagePiece = (typeof data.pieces)[number]
+
+// A house from a link such as /village?piece=<catalog id>
+const linked = () => data.pieces.find((p) => p.id && p.id === new URLSearchParams(window.location.search).get('piece')) ?? null
+const plain = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, '')
+const bar = `min-h-11 rounded-xl border border-emerald-600 bg-emerald-950/90 px-4 text-emerald-50 hover:bg-emerald-900 active:bg-emerald-800 ${focusRing}`
+
+export default function Village() {
+  const canvas = useRef<HTMLCanvasElement>(null)
+  const pin = useRef<HTMLDivElement>(null)
+  const scene = useRef<Scene | null>(null)
+  const [loaded, setLoaded] = useState(0)
+  const [error, setError] = useState('')
+  const [attempt, setAttempt] = useState(0)
+  const [piece, setPiece] = useState<VillagePiece | null>(linked)
+  const [searching, setSearching] = useState(false)
+  const [query, setQuery] = useState('')
+
+  useEffect(() => {
+    document.title = 'The Village in 3D'
+  }, [])
+
+  useEffect(() => {
+    let live = true
+    setError('')
+    setLoaded(0)
+    import('./villageScene')
+      .then(({ openScene }) => openScene(canvas.current!, pin.current!, data.pieces, linked() ?? data.areas[0], { progress: (f) => live && setLoaded(f), pick: setPiece }))
+      .then((s) => {
+        if (!live) return s.close()
+        scene.current = s
+        setLoaded(1)
+      })
+      .catch((e) => {
+        console.error(e)
+        if (live) setError('The 3D village did not load. Check your connection and try again.')
+      })
+    return () => {
+      live = false
+      scene.current?.close()
+      scene.current = null
+    }
+  }, [attempt])
+
+  useEffect(() => scene.current?.mark(piece), [piece, loaded])
+
+  const go = (v: View) => scene.current?.fly(v)
+  const matches = useMemo(() => {
+    const words = plain(query).split(' ').filter(Boolean)
+    return data.pieces.filter((p) => words.every((w) => plain(p.name).includes(w)))
+  }, [query])
+
+  return (
+    <main className="own-states fixed inset-0 overflow-hidden bg-[#0b1430] text-emerald-50">
+      <h1 className="sr-only">The village in 3D</h1>
+      <canvas ref={canvas} aria-label="3D model of the village. Drag to turn, pinch or scroll to move closer, tap a house to see its name." className="h-full w-full touch-none" />
+      <div ref={pin} aria-hidden="true" className="pointer-events-none absolute left-0 top-0 h-14 w-14 rounded-full border-4 border-amber-300 shadow-[0_0_0_2px_rgb(0_0_0/0.5)]" style={{ display: 'none' }} />
+
+      {loaded < 1 && (
+        <div role="status" className="absolute inset-0 flex flex-col items-center justify-center gap-4 px-8 text-center">
+          {error ? (
+            <>
+              <p className="text-lg">{error}</p>
+              <button type="button" className={`${primary} max-w-xs`} onClick={() => setAttempt(attempt + 1)}>
+                Try again
+              </button>
+            </>
+          ) : (
+            <>
+              <Spinner className="text-amber-200" />
+              <p className="text-lg">Opening the village… {Math.round(loaded * 100)}%</p>
+            </>
+          )}
+        </div>
+      )}
+
+      <div className="absolute inset-x-0 top-0 flex gap-2 p-3">
+        <a href="/tour" className={`${bar} flex items-center`}>
+          Back
+        </a>
+        <button type="button" className={`${bar} flex-1 text-left sm:max-w-sm`} aria-expanded={searching} onClick={() => setSearching(!searching)}>
+          Find a house…
+        </button>
+      </div>
+
+      {searching && (
+        <div className="absolute inset-x-3 top-[4.25rem] flex max-h-[65%] flex-col rounded-2xl border border-emerald-600 bg-emerald-950/95 p-3 sm:max-w-md">
+          <label className="block">
+            <span className="mb-1 block text-amber-200">Name of the house or piece</span>
+            <input
+              autoFocus
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              className={`min-h-11 w-full rounded-lg border border-emerald-600 bg-emerald-900 px-3 text-base ${focusRing}`}
+            />
+          </label>
+          <ul className="mt-2 overflow-y-auto">
+            {matches.map((p, i) => (
+              <li key={i}>
+                <button
+                  type="button"
+                  className="min-h-11 w-full rounded-lg px-3 py-2 text-left hover:bg-emerald-900 active:bg-emerald-800 focus-visible:outline focus-visible:outline-4 focus-visible:-outline-offset-4 focus-visible:outline-amber-300"
+                  onClick={() => {
+                    setSearching(false)
+                    setPiece(p)
+                    go(p)
+                  }}
+                >
+                  {p.name}
+                  <span className="block text-sm text-emerald-200">{p.area}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {!matches.length && <p className="px-3 py-2">No piece in the village has that name.</p>}
+        </div>
+      )}
+
+      <div className="absolute inset-x-0 bottom-0 space-y-3 p-3">
+        {piece && !searching && (
+          <section aria-live="polite" className="flex gap-3 rounded-2xl border border-emerald-600 bg-emerald-950/95 p-3 sm:max-w-md">
+            {piece.photo && <img src={piece.photo} alt="" className="h-24 w-24 shrink-0 rounded-lg bg-white object-contain" />}
+            <div className="min-w-0 flex-1">
+              <h2 className="font-serif text-xl leading-tight">{piece.name}</h2>
+              <p className="text-sm text-emerald-200">{piece.area}</p>
+              {piece.confidence !== 'sure' && <p className="text-sm text-amber-200">We think this is the one, but we're not certain.</p>}
+              <div className="mt-2 flex gap-2">
+                <button type="button" className={bar} onClick={() => go(piece)}>
+                  Fly closer
+                </button>
+                <button type="button" className={bar} onClick={() => setPiece(null)}>
+                  Close
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+        <nav aria-label="Parts of the village" className="flex gap-2 overflow-x-auto p-1">
+          {data.areas.map((a) => (
+            <button key={a.name} type="button" className={`${bar} shrink-0`} disabled={loaded < 1} onClick={() => go(a)}>
+              {a.name}
+            </button>
+          ))}
+        </nav>
+      </div>
+    </main>
+  )
+}

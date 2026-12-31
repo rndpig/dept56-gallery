@@ -1,0 +1,2 @@
+import {open} from './render2.mjs';const [,,file,out,wh,...cams]=process.argv;const[w,h]=wh.split('x').map(Number);const v=await open(w,h);console.log(await v.p.evaluate(u=>load(u),'/'+file));let i=0;
+for(const c of cams){const [p,r]=c.split('>');const [t,fov]=r.split('@');await v.p.evaluate(([p,t,f])=>shot(p,t,f),[p.split(',').map(Number),t.split(',').map(Number),+fov||60]);await v.p.screenshot({path:`out/view/${out}_${i++}.jpg`,type:'jpeg',quality:90})}await v.close()

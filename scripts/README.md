@@ -37,7 +37,7 @@ $env:SUPABASE_SERVICE_ROLE_KEY = "your-service-role-key"
 python ingest_docx.py path/to/your/document.docx
 ```
 
-**See also:** [INGESTION_GUIDE.md](../../INGESTION_GUIDE.md) for detailed instructions.
+**See also:** [docs/adding-pieces.md](../docs/adding-pieces.md) for adding pieces today; the Word document import is no longer used.
 
 ---
 
@@ -218,6 +218,6 @@ These scripts require the **service role key** with elevated permissions, not th
 
 ## 📚 Additional Documentation
 
-- [INGESTION_GUIDE.md](../../INGESTION_GUIDE.md) - Detailed data import instructions
+- [docs/adding-pieces.md](../docs/adding-pieces.md) - Adding new houses and accessories from photos
 - [SCRAPING_PLAN.md](../../SCRAPING_PLAN.md) - Web scraping methodology
 - [README.md](../../README.md) - Main project documentation

@@ -1,0 +1,1055 @@
+[
+ {
+  "name": "Santa's Sleigh Launch",
+  "id": "cc244ed8-3209-4c8c-a982-06b3e22be293",
+  "kind": "house",
+  "pos": [
+   3.66,
+   1.27,
+   2.68
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "top tier; sign \"Santa's Sleigh Launch\""
+ },
+ {
+  "name": "Around the World in 24 Hours Flight Center",
+  "id": "e193d71f-f947-408d-b78e-27b58bfa4ee9",
+  "kind": "house",
+  "pos": [
+   3.69,
+   0.84,
+   2.41
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "upper tier; signs \"Flight Center\" / \"Operations\", globe on roof"
+ },
+ {
+  "name": "Weather & Time Observatory",
+  "id": "81007d84-3aee-429d-ab08-1f0600c6a22a",
+  "kind": "house",
+  "pos": [
+   3.63,
+   0.89,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "upper tier back; sign \"North Pole Weather & Time Observatory\""
+ },
+ {
+  "name": "North Pole Weather Station",
+  "id": "91fbb683-b48b-4c4d-a6cd-9500273ce522",
+  "kind": "house",
+  "pos": [
+   3.39,
+   0.855,
+   2.68
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "upper tier; sign \"Weather Station\""
+ },
+ {
+  "name": "Santa\u2019s Flight Planning Team",
+  "id": "57b84ec5-3bc9-4fc6-a642-7a3345f46e69",
+  "kind": "accessory",
+  "pos": [
+   3.6,
+   0.81,
+   2.47
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "elf with map and blue snowflake sign"
+ },
+ {
+  "name": "Last Test Before Take Off",
+  "id": "75a19f4e-1a07-450b-94e6-404687c87bbf",
+  "kind": "accessory",
+  "pos": [
+   3.51,
+   0.81,
+   2.6
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "two fur-hood elves with silver balloon"
+ },
+ {
+  "name": "Santa's Lookout Tower",
+  "id": "d7ef0268-d1d5-4980-838c-ceb0ce1b8dfe",
+  "kind": "house",
+  "pos": [
+   3.65,
+   0.48,
+   2.27
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "middle tier; sign \"Santa's Lookout Tower\""
+ },
+ {
+  "name": "North Pole Snow Inspector Station",
+  "id": "e1612121-eb23-45af-8019-313a6d15e0a9",
+  "kind": "house",
+  "pos": [
+   3.54,
+   0.43,
+   2.43
+  ],
+  "confidence": "sure",
+  "photo": 38,
+  "note": "red truck; sign \"Snow Inspector\", \"Scout\" doghouse"
+ },
+ {
+  "name": "KOLD Radio",
+  "id": "1f1b9625-82a4-4877-b8eb-8bdb18d678fd",
+  "kind": "house",
+  "pos": [
+   3.25,
+   0.47,
+   2.67
+  ],
+  "confidence": "sure",
+  "photo": 35,
+  "note": "KOLD letters on radio mast"
+ },
+ {
+  "name": "Polar Power Company",
+  "id": "3a920cf8-9a7a-4ec2-938f-fee0dc3c6104",
+  "kind": "house",
+  "pos": [
+   3.62,
+   0.51,
+   2.6
+  ],
+  "confidence": "sure",
+  "photo": 38,
+  "note": "back of middle tier; signs \"Polar Power Company\" and \"Spark Tower\""
+ },
+ {
+  "name": "Sparky the Plant Manager",
+  "id": "03dc4860-f03d-4894-859c-a149843532f9",
+  "kind": "accessory",
+  "pos": [
+   3.6,
+   0.47,
+   2.74
+  ],
+  "confidence": "likely",
+  "photo": 38,
+  "note": "elf with sparking apparatus beside Spark Tower; position approximate"
+ },
+ {
+  "name": "Perfect Snow for Christmas Eve",
+  "id": "41695eed-cc62-4777-af41-9386ca03ff2f",
+  "kind": "accessory",
+  "pos": [
+   3.59,
+   0.42,
+   2.33
+  ],
+  "confidence": "sure",
+  "photo": 38,
+  "note": "two elves with green snow jar"
+ },
+ {
+  "name": "Perfect Conditions for Take Off Set of 2",
+  "id": "a0112bca-acca-4e4e-b1c2-fe06665f9644",
+  "kind": "accessory",
+  "pos": [
+   3.49,
+   0.43,
+   2.38
+  ],
+  "confidence": "sure",
+  "photo": 38,
+  "note": "two-piece set: elf with yellow yardstick (here) and elf with anemometer (about 3.43,0.43,2.47)"
+ },
+ {
+  "name": "Peppermint hot-air balloon",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.36,
+   0.45,
+   2.57
+  ],
+  "confidence": "sure",
+  "photo": 38,
+  "note": "red/white swirl hot-air balloon with elves and elf pulling rope; no catalog match"
+ },
+ {
+  "name": "The Antler Inn",
+  "id": "71807764-588a-4798-80a9-e2ab15b0a7c3",
+  "kind": "house",
+  "pos": [
+   3.57,
+   0.05,
+   1.42
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"The Antler Inn\""
+ },
+ {
+  "name": "Happy Gnome Pub",
+  "id": "065509fb-9284-4dd3-b40a-9ceeffc94412",
+  "kind": "house",
+  "pos": [
+   3.45,
+   0.04,
+   1.62
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"Happy Gnome Pub\""
+ },
+ {
+  "name": "Selfie #Happy Gnome",
+  "id": "b5c6f554-a7f4-49f5-9240-dbac282b788e",
+  "kind": "accessory",
+  "pos": [
+   3.41,
+   -0.02,
+   1.59
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "two gnomes taking a phone photo"
+ },
+ {
+  "name": "Camera-shaped photo booth",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   3.35,
+   0.02,
+   1.67
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "red camera-shaped booth, \"Photos Fast\" sign; not in catalog"
+ },
+ {
+  "name": "Beard Barber Shop",
+  "id": "35fb0d93-b17a-48a8-8d8a-f10852ade060",
+  "kind": "house",
+  "pos": [
+   3.39,
+   0.04,
+   1.79
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"Beard Barber\""
+ },
+ {
+  "name": "Santa's Boot Shop",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   3.25,
+   0.04,
+   1.89
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "black boot with \"Santa\" cuff, sign \"Santa's Boot Shop\"; not in catalog"
+ },
+ {
+  "name": "North Pole Palace",
+  "id": "81b8fc3f-c2e3-4d17-a1c3-8d0e189396fa",
+  "kind": "house",
+  "pos": [
+   3.57,
+   0.13,
+   1.99
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "red/white striped-spire castle, \"Welcome to the North Pole\" sign; matches picture"
+ },
+ {
+  "name": "Gifts from Santa & Mrs. Claus",
+  "id": "9db32ce0-d4f5-49cb-96d0-90364ec4b3f7",
+  "kind": "accessory",
+  "pos": [
+   3.5,
+   0.08,
+   1.95
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "Santa, Mrs. Claus and elves in front of the palace"
+ },
+ {
+  "name": "Elves' Trade School",
+  "id": "bf42519c-1fc9-476a-b733-32cffd1df228",
+  "kind": "house",
+  "pos": [
+   3.43,
+   0.02,
+   2.17
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"Elves' Trade School\""
+ },
+ {
+  "name": "Elf Bunkhouse",
+  "id": "c40f4092-2b0c-47a3-8b59-f0d36dcbcb56",
+  "kind": "house",
+  "pos": [
+   3.55,
+   0.08,
+   2.37
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "cream cottage, two bay windows, stone chimney; matches Elf Bunkhouse (1990) picture"
+ },
+ {
+  "name": "Route 1, North Pole, Home of Mr. & Mrs. Claus",
+  "id": "7d1c0acd-8518-400a-b844-d2290ff01699",
+  "kind": "house",
+  "pos": [
+   3.68,
+   0.1,
+   2.52
+  ],
+  "confidence": "likely",
+  "photo": 39,
+  "note": "castle on raised step behind, sign \"Route 1\"; matches picture. NOT reconstructed in the 3D model, position estimated between h35 and Elf Bunk House"
+ },
+ {
+  "name": "Elf Bunkhouse/Magic of Christmas",
+  "id": "533dc8e3-2d51-4f26-b95e-bfd3df289d7e",
+  "kind": "house",
+  "pos": [
+   3.35,
+   0.1,
+   2.63
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"Elf Bunk House\", orange with red roof"
+ },
+ {
+  "name": "North Pole General Store",
+  "id": "43a604e4-fa6a-4a49-a6db-905d2f8d1ee1",
+  "kind": "house",
+  "pos": [
+   3.22,
+   0.0,
+   2.11
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"North Pole General Store\""
+ },
+ {
+  "name": "Wee Deliver Groceries",
+  "id": "1bc21ab4-e55d-4b1d-bb5d-ac5736a8b4ce",
+  "kind": "accessory",
+  "pos": [
+   3.14,
+   -0.02,
+   2.08
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "Mrs. Claus in green with elf and sled of goods in front of General Store"
+ },
+ {
+  "name": "Hatly Hall",
+  "id": "a8dee856-eab8-434f-a4e4-1f750c0c17c8",
+  "kind": "house",
+  "pos": [
+   3.3,
+   0.01,
+   2.37
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "sign \"Hatly Hall Dormitory for Elves\""
+ },
+ {
+  "name": "Santa's Hat Inn",
+  "id": "997a0561-5bc9-4e6c-935a-6bef94787c15",
+  "kind": "house",
+  "pos": [
+   3.04,
+   0.03,
+   2.28
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "sign \"Santa's Hat Inn\""
+ },
+ {
+  "name": "Road Trip",
+  "id": "69cb60e7-ecc7-4d2c-85fc-4acbb57cd51e",
+  "kind": "accessory",
+  "pos": [
+   3.06,
+   -0.045,
+   2.22
+  ],
+  "confidence": "sure",
+  "photo": 39,
+  "note": "elves in green vintage car beside Hat Inn"
+ },
+ {
+  "name": "Santa's Rooming House",
+  "id": "b370c14b-280d-4d00-b1cb-7599fdeac0ea",
+  "kind": "house",
+  "pos": [
+   3.06,
+   0.06,
+   2.5
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "red house, green roof, outside stairs; matches Santa's Rooming House picture"
+ },
+ {
+  "name": "Dasher's Kick Start Espresso Bar",
+  "id": "83ffcfc2-352b-4583-aa10-6a6644f7d869",
+  "kind": "house",
+  "pos": [
+   3.23,
+   0.01,
+   1.42
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"Dasher's Espresso Bar\"; z=1.42 near district edge"
+ },
+ {
+  "name": "Java Brew for Two",
+  "id": "c0dbea3f-bfa9-419a-b41d-1e51ead45bea",
+  "kind": "accessory",
+  "pos": [
+   3.21,
+   -0.05,
+   1.5
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "elf and woman with cups on green bench"
+ },
+ {
+  "name": "The Egg Nog Pub",
+  "id": "dc33cb78-1cae-4f1c-aaa0-6b90577b8dbf",
+  "kind": "house",
+  "pos": [
+   3.18,
+   0.01,
+   1.65
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"The Egg Nog Pub\""
+ },
+ {
+  "name": "North Pole Beauty Shoppe",
+  "id": "9e8fe34a-59c1-4d8c-b72d-d33059374ef7",
+  "kind": "house",
+  "pos": [
+   3.11,
+   0.01,
+   1.72
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"North Pole Beauty Shoppe\""
+ },
+ {
+  "name": "Pointy Toed Shoemaker",
+  "id": "165ba61a-6d78-4ec8-a427-f4c58ac1b731",
+  "kind": "house",
+  "pos": [
+   3.12,
+   -0.02,
+   1.84
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"Pointy Toed Shoemaker\""
+ },
+ {
+  "name": "A Perfect Fit",
+  "id": "890c2477-579c-4ec3-821f-8e6900a153d6",
+  "kind": "accessory",
+  "pos": [
+   3.08,
+   -0.04,
+   1.77
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "elves trying shoes on a bench"
+ },
+ {
+  "name": "Red's Elf Land Diner",
+  "id": "b9ee8ce5-9af2-403d-bc47-ff5ea5d9b861",
+  "kind": "house",
+  "pos": [
+   2.97,
+   0.02,
+   1.88
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"Red's Elf Land Diner\""
+ },
+ {
+  "name": "Christmas Critters Pet Store",
+  "id": "447b2407-14ce-4d66-bb14-eb4714ff562b",
+  "kind": "house",
+  "pos": [
+   3.03,
+   0.01,
+   2.05
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"Christmas Critters Pet Store\""
+ },
+ {
+  "name": "Can I Keep Them?",
+  "id": "914e5d5f-23c8-4788-b6c6-14a3ea87433a",
+  "kind": "accessory",
+  "pos": [
+   2.97,
+   -0.05,
+   2.01
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "Mrs. Claus, child and white animals, \"Baby Penguins Today\" sign"
+ },
+ {
+  "name": "The Polar Plunge Warming House",
+  "id": "f55f5dfd-5013-4683-8263-40ea9e272c2e",
+  "kind": "house",
+  "pos": [
+   2.89,
+   0.03,
+   2.21
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "sign \"Warming House\""
+ },
+ {
+  "name": "Santa\u2019s Polar Plunge",
+  "id": "63fb651a-b962-4eb3-91f9-d46ec934a16f",
+  "kind": "accessory",
+  "pos": [
+   2.92,
+   -0.05,
+   2.1
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "Santa in swim trunks, \"Polar Plunge\" box"
+ },
+ {
+  "name": "Instant Snowman Kit Factory",
+  "id": "9f5b2e5f-e336-4061-9bc5-adbcf0b21da7",
+  "kind": "house",
+  "pos": [
+   2.72,
+   0.035,
+   2.11
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "black top-hat house, \"Snowman Supply Center\" sign, snowman"
+ },
+ {
+  "name": "Best Dressed Snowman",
+  "id": "5aec78f7-af8a-483b-9125-19efbd998ef7",
+  "kind": "accessory",
+  "pos": [
+   2.75,
+   -0.035,
+   1.95
+  ],
+  "confidence": "sure",
+  "photo": 40,
+  "note": "elf dressing a snowman, hat and sticks on ground"
+ },
+ {
+  "name": "Florida or Bust snowman",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.52,
+   -0.04,
+   2.1
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "snowman with \"Florida or Bust\" sign and 2019 suitcase; not in catalog"
+ },
+ {
+  "name": "Loading The Sleigh",
+  "id": "880826f0-4565-4c40-ae99-93f6ac922a62",
+  "kind": "house",
+  "pos": [
+   2.83,
+   0.09,
+   2.5
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "toy warehouse \"Loading Dock\" with track and handcar running to about (2.35,0.03,2.26)"
+ },
+ {
+  "name": "Santa's sleigh with reindeer team",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.82,
+   0.04,
+   2.35
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "Santa's sleigh with white reindeer team beside the loading track; not in catalog"
+ },
+ {
+  "name": "Reindeer Stables, Dasher & Dancer",
+  "id": "dd45476f-c754-42ee-9583-a0b87eb1c4ce",
+  "kind": "house",
+  "pos": [
+   2.64,
+   0.46,
+   2.65
+  ],
+  "confidence": "likely",
+  "photo": 38,
+  "note": "twin green-striped spires, stable doors; matches Dasher & Dancer picture"
+ },
+ {
+  "name": "Dasher and Dancer",
+  "id": "d2de5b69-8fa2-4370-bf59-f47d90003b7b",
+  "kind": "accessory",
+  "pos": [
+   2.66,
+   0.44,
+   2.55
+  ],
+  "confidence": "unsure",
+  "photo": 38,
+  "note": "elf with reindeer in front of Dasher & Dancer stable; pose does not clearly match the catalog picture, may be part of the stable set"
+ },
+ {
+  "name": "Reindeer Stables, Comet & Cupid",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.46,
+   0.46,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "red cone-roof stable with \"Comet\"/\"Cupid\" signs; no such house in catalog (only the accessory Comet & Cupid)"
+ },
+ {
+  "name": "Comet & Cupid",
+  "id": "26404210-fe14-4c5f-858a-3080b15c1fd5",
+  "kind": "accessory",
+  "pos": [
+   2.48,
+   0.44,
+   2.56
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "reindeer in COMET blanket with elf"
+ },
+ {
+  "name": "Reindeer Stable, Rudolph",
+  "id": "6b60373c-6456-4e9b-b1f0-56b21d3a2cca",
+  "kind": "house",
+  "pos": [
+   2.21,
+   0.53,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "sign \"Rudolph\", R on cupola; middle upper cubby"
+ },
+ {
+  "name": "I Think You\u2019re Cute",
+  "id": "c1c69d3f-d885-4e98-9cb7-333a960c13ae",
+  "kind": "accessory",
+  "pos": [
+   2.11,
+   0.47,
+   2.6
+  ],
+  "confidence": "likely",
+  "photo": 36,
+  "note": "Rudolph figure with two raccoons"
+ },
+ {
+  "name": "Reindeer Barn",
+  "id": "8402b963-1ad0-484f-ae49-1af80e11eeb1",
+  "kind": "house",
+  "pos": [
+   2.0,
+   0.52,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "stall names Prancer Vixen Comet Cupid, green roof; matches Reindeer Barn"
+ },
+ {
+  "name": "Reindeer Flying Feed Store",
+  "id": "57872056-390d-464a-bbb6-41ea384e5757",
+  "kind": "house",
+  "pos": [
+   1.8,
+   0.47,
+   2.69
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "red roof with flags, \"Flying Feed\" sign"
+ },
+ {
+  "name": "Making Magic Reindeer Food",
+  "id": "80044170-b174-45f8-9126-9eec09a25998",
+  "kind": "accessory",
+  "pos": [
+   1.68,
+   0.45,
+   2.62
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "chef elf mixing feed beside reindeer, \"Bran\" sack"
+ },
+ {
+  "name": "Santa's Hitching Station",
+  "id": "cb58229f-e810-4cc7-a216-903f98db6509",
+  "kind": "house",
+  "pos": [
+   1.63,
+   0.47,
+   2.7
+  ],
+  "confidence": "sure",
+  "photo": 36,
+  "note": "sign \"Santa's Hitching Station\""
+ },
+ {
+  "name": "Reindeer Stables, Donder & Blitzen",
+  "id": "8fe7cf9f-2e7f-47d6-a8a2-272fea0cf832",
+  "kind": "house",
+  "pos": [
+   2.55,
+   0.14,
+   2.64
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "signs \"Blitzen\" and \"Donder\""
+ },
+ {
+  "name": "Reindeer Stables, Prancer and Vixen",
+  "id": "9b37f51e-c254-4b53-bcd5-ddea5a975997",
+  "kind": "house",
+  "pos": [
+   2.34,
+   0.15,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "signs \"Prancer\" and \"Vixen\""
+ },
+ {
+  "name": "Reindeer Spa",
+  "id": "6251f18b-e280-4be0-80e6-fd536f10376c",
+  "kind": "house",
+  "pos": [
+   2.13,
+   0.13,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "sign \"Reindeer Spa\""
+ },
+ {
+  "name": "A Well Deserved Reindeer Massage",
+  "id": "c04de679-50be-4de6-b7b5-08ab3f67ca09",
+  "kind": "accessory",
+  "pos": [
+   2.12,
+   0.09,
+   2.53
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "reindeer on massage table in front of spa"
+ },
+ {
+  "name": "North Pole Penguin Visitors Center",
+  "id": "d4c5f661-8642-4812-8562-13b2fa0ca0eb",
+  "kind": "house",
+  "pos": [
+   1.89,
+   0.16,
+   2.66
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "sign \"Penguin Visitors Center\""
+ },
+ {
+  "name": "Reindeer Games",
+  "id": "6941fb87-c5d5-4579-8af8-5c2b24b34269",
+  "kind": "house",
+  "pos": [
+   1.7,
+   0.16,
+   2.68
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "reindeer, trees and flying reindeer on wire; matches Reindeer Games"
+ },
+ {
+  "name": "Welcome to the North Pole arch",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   1.82,
+   0.11,
+   2.52
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "candy-cane arch \"Welcome to the North Pole\"; not in catalog"
+ },
+ {
+  "name": "Reindeer Stables (A-frame with open stalls)",
+  "id": null,
+  "kind": "house",
+  "pos": [
+   2.38,
+   0.07,
+   2.38
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "sign \"Reindeer Stables\", tall A-frame with open hay stalls; no matching catalog item"
+ },
+ {
+  "name": "Reindeer Flight School",
+  "id": "f7593993-dbfe-4997-b783-66718bef376d",
+  "kind": "house",
+  "pos": [
+   1.91,
+   0.06,
+   2.27
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "signs \"Reindeer Flight School\" / \"Flight Tower\""
+ },
+ {
+  "name": "Reindeer Training Camp Set of 2",
+  "id": "8dca54c8-9dfa-4fc1-a3f3-0241add19561",
+  "kind": "accessory",
+  "pos": [
+   2.2,
+   0.01,
+   2.27
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "brown reindeer pair with elf; second piece of the set at about (2.00,0.01,2.21)"
+ },
+ {
+  "name": "Santa\u2019s Reindeer Petting Stable",
+  "id": "422cee75-4669-4977-8c18-47814bc28790",
+  "kind": "house",
+  "pos": [
+   1.7,
+   0.01,
+   2.09
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "sign \"Santa's Reindeer Petting Stable\""
+ },
+ {
+  "name": "Petting the Reindeer",
+  "id": "21a5c240-d9d1-45f1-8a88-784d62cbd2dd",
+  "kind": "accessory",
+  "pos": [
+   1.8,
+   -0.03,
+   2.08
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "elf and child petting figure"
+ },
+ {
+  "name": "Red sleigh with presents",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.36,
+   -0.045,
+   2.08
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "red sleigh full of presents on base; no confident catalog match"
+ },
+ {
+  "name": "Elves curling scene",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.19,
+   -0.05,
+   2.08
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "elves curling with reindeer and bunnies; no catalog match"
+ },
+ {
+  "name": "Elf dog-sled team",
+  "id": null,
+  "kind": "accessory",
+  "pos": [
+   2.0,
+   -0.045,
+   2.05
+  ],
+  "confidence": "sure",
+  "photo": 42,
+  "note": "elves on white sled pulled by dog teams (several bases); no catalog match"
+ },
+ {
+  "name": "Flight Training",
+  "id": "0b807f91-a830-4409-98fb-69d43bc84550",
+  "kind": "house",
+  "pos": [
+   2.15,
+   0.02,
+   2.37
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "white mound with trees, carrots and bucket, flying reindeer on wire arm; matches Flight Training picture"
+ },
+ {
+  "name": "Coca-Cola Sliding Hill",
+  "id": "e3b0fc05-ff79-4544-a7fe-ae0bf6521af4",
+  "kind": "house",
+  "pos": [
+   1.45,
+   0.09,
+   2.35
+  ],
+  "confidence": "sure",
+  "photo": 41,
+  "note": "flag \"Sliding Hill\", Coca-Cola polar bears"
+ },
+ {
+  "name": "Polar Bear Palace",
+  "id": "ae010ea3-ee19-4cfa-9555-e29cc2722d83",
+  "kind": "house",
+  "pos": [
+   1.2,
+   0.13,
+   2.45
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign \"Polar Bear Palace\""
+ },
+ {
+  "name": "Polar Carving",
+  "id": "8972b4c3-ebb7-46d1-bb08-c05abea5e06f",
+  "kind": "accessory",
+  "pos": [
+   1.24,
+   0.05,
+   2.37
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "polar bear and ice-carved bear with elf in front of palace"
+ },
+ {
+  "name": "Rudolph's Silver & Gold Tree Toppers",
+  "id": "5c41df03-08cc-415a-a605-b752fbe2d032",
+  "kind": "house",
+  "pos": [
+   1.07,
+   0.13,
+   2.25
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign \"Cornelius and Bumble Tree Topper Factory\""
+ },
+ {
+  "name": "Glass Ornament Works",
+  "id": "3af697f9-c461-48ac-9dde-ade2a22b5134",
+  "kind": "house",
+  "pos": [
+   0.91,
+   0.14,
+   2.13
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "red/green tower house with ornament racks; matches Glass Ornament Works picture"
+ },
+ {
+  "name": "Don\u2019t Break the Ornaments",
+  "id": "c8e9ec5d-19b0-4b53-abd7-88565759acd0",
+  "kind": "accessory",
+  "pos": [
+   0.95,
+   0.05,
+   2.19
+  ],
+  "confidence": "likely",
+  "photo": 43,
+  "note": "elf beside ornament display rack; Santa piece to the right"
+ },
+ {
+  "name": "Santa's Light Shop",
+  "id": "0ba74b85-6c1c-40af-aecb-64d85dab4797",
+  "kind": "house",
+  "pos": [
+   1.12,
+   0.11,
+   1.98
+  ],
+  "confidence": "sure",
+  "photo": 43,
+  "note": "sign \"Santa's Light Shop\"; z=1.98 is just over the district edge"
+ }
+]
