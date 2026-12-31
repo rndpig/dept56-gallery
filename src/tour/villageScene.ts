@@ -31,7 +31,7 @@ export async function openScene(
   pin: HTMLElement,
   pieces: VillagePiece[],
   start: View,
-  on: { progress: (f: number) => void; pick: (p: VillagePiece | null) => void },
+  on: { progress: (f: number) => void; pick: (p: VillagePiece | null) => void; closeUp: () => void },
 ): Promise<Scene> {
   // Everyone starts with the light model. Computers then swap in the full one, which is too much for a phone.
   const phone = window.matchMedia('(pointer: coarse)').matches
@@ -98,13 +98,38 @@ export async function openScene(
     if (at) pin.style.transform = `translate(${at.x}px, ${at.y}px) translate(-50%, -50%)`
   })
 
-  // A tap picks the closest piece under the finger. A drag does not.
+  // Zooming in on the marked piece asks for its details, once per piece. It waits until the fingers lift or the
+  // wheel rests, because a popup in the middle of a pinch would leave the controls holding a lost finger.
+  const reach = () => (marked ? camera.position.distanceTo(marked) : Infinity)
+  let zoomFrom: number | null = null
+  let shown = false
+  let rest = 0
+  const zoomEnds = () => {
+    const began = zoomFrom
+    zoomFrom = null
+    if (began === null || shown || reach() > 0.45 || reach() > began - 0.02) return
+    shown = true
+    on.closeUp()
+  }
+
+  // A tap picks the closest piece under the finger. A drag or a pinch does not.
   let down = { x: 0, y: 0 }
+  const fingers = new Set<number>()
+  let pinched = false
   const onDown = (e: PointerEvent) => {
+    if (!fingers.size) pinched = false
+    fingers.add(e.pointerId)
+    if (fingers.size > 1) {
+      pinched = true
+      zoomFrom ??= reach()
+    }
     down = { x: e.clientX, y: e.clientY }
     flight = null
   }
   const onUp = (e: PointerEvent) => {
+    fingers.delete(e.pointerId)
+    if (!fingers.size && zoomFrom !== null) window.setTimeout(zoomEnds, 100)
+    if (pinched || e.type === 'pointercancel') return
     if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) return
     const box = canvas.getBoundingClientRect()
     const near = pieces
@@ -119,9 +144,15 @@ export async function openScene(
       .sort((a, b) => a.off + a.distance - (b.off + b.distance))
     on.pick(near[0]?.p ?? null)
   }
-  const onWheel = () => (flight = null)
+  const onWheel = () => {
+    flight = null
+    zoomFrom ??= reach()
+    window.clearTimeout(rest)
+    rest = window.setTimeout(zoomEnds, 300)
+  }
   canvas.addEventListener('pointerdown', onDown)
   canvas.addEventListener('pointerup', onUp)
+  canvas.addEventListener('pointercancel', onUp)
   canvas.addEventListener('wheel', onWheel, { passive: true })
 
   let closed = false
@@ -148,6 +179,7 @@ export async function openScene(
     },
     mark(p) {
       marked = p && vec(p.pos)
+      shown = !p?.description
     },
     close() {
       closed = true
@@ -156,6 +188,8 @@ export async function openScene(
       controls.dispose()
       canvas.removeEventListener('pointerdown', onDown)
       canvas.removeEventListener('pointerup', onUp)
+      canvas.removeEventListener('pointercancel', onUp)
+      window.clearTimeout(rest)
       canvas.removeEventListener('wheel', onWheel)
       splats.dispose()
       renderer.dispose()

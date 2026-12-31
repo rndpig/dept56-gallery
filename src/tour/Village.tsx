@@ -11,6 +11,39 @@ const linked = () => data.pieces.find((p) => p.id && p.id === new URLSearchParam
 const plain = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, '')
 const bar = `min-h-11 rounded-xl border border-emerald-600 bg-emerald-950/90 px-4 text-emerald-50 hover:bg-emerald-900 active:bg-emerald-800 ${focusRing}`
 
+function Details({ piece, onClose }: { piece: VillagePiece; onClose: () => void }) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  const heading = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    dialog.current?.showModal()
+    heading.current?.focus({ preventScroll: true })
+    // Browsers focus the button at the bottom first, which scrolls a long description past its photo.
+    dialog.current?.scrollTo(0, 0)
+  }, [])
+  return (
+    <dialog
+      ref={dialog}
+      aria-labelledby="piece-name"
+      onClose={onClose}
+      onClick={(e) => e.target === dialog.current && dialog.current.close()}
+      className="own-states m-auto max-h-[90dvh] w-[calc(100%-1.5rem)] max-w-md overflow-y-auto rounded-2xl border border-emerald-600 bg-emerald-950 p-0 text-emerald-50 backdrop:bg-black/60"
+    >
+      <div className="space-y-3 p-4">
+        {piece.photo && <img src={piece.photo} alt={piece.name} className="mx-auto max-h-[40dvh] w-full rounded-xl bg-white object-contain" />}
+        <h2 id="piece-name" ref={heading} tabIndex={-1} className="font-serif text-2xl leading-tight outline-none">
+          {piece.name}
+        </h2>
+        <p className="text-emerald-200">{[piece.area, piece.year && `Introduced in ${piece.year}`].filter(Boolean).join(' · ')}</p>
+        <p className="text-lg">{piece.description}</p>
+        {piece.confidence !== 'sure' && <p className="text-amber-200">We think this is the one, but we're not certain.</p>}
+        <button type="button" className={primary} onClick={() => dialog.current?.close()}>
+          Back to the village
+        </button>
+      </div>
+    </dialog>
+  )
+}
+
 export default function Village() {
   const canvas = useRef<HTMLCanvasElement>(null)
   const pin = useRef<HTMLDivElement>(null)
@@ -19,6 +52,7 @@ export default function Village() {
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
   const [piece, setPiece] = useState<VillagePiece | null>(linked)
+  const [details, setDetails] = useState(false)
   const [searching, setSearching] = useState(false)
   const [query, setQuery] = useState('')
 
@@ -31,7 +65,7 @@ export default function Village() {
     setError('')
     setLoaded(0)
     import('./villageScene')
-      .then(({ openScene }) => openScene(canvas.current!, pin.current!, data.pieces, linked() ?? data.areas[0], { progress: (f) => live && setLoaded(f), pick: setPiece }))
+      .then(({ openScene }) => openScene(canvas.current!, pin.current!, data.pieces, linked() ?? data.areas[0], { progress: (f) => live && setLoaded(f), pick: (p) => picked.current(p), closeUp: () => setDetails(true) }))
       .then((s) => {
         if (!live) return s.close()
         scene.current = s
@@ -49,6 +83,10 @@ export default function Village() {
   }, [attempt])
 
   useEffect(() => scene.current?.mark(piece), [piece, loaded])
+
+  // Tapping the marked piece again opens its details.
+  const picked = useRef<(p: VillagePiece | null) => void>(() => {})
+  picked.current = (p) => (p && p === piece && p.description ? setDetails(true) : setPiece(p))
 
   const go = (v: View) => scene.current?.fly(v)
   const matches = useMemo(() => {
@@ -134,20 +172,27 @@ export default function Village() {
 
       <div className="absolute inset-x-0 bottom-0 space-y-3 p-3">
         {piece && !searching && (
-          <section aria-live="polite" className="flex gap-3 rounded-2xl border border-emerald-600 bg-emerald-950/95 p-3 sm:max-w-md">
-            {piece.photo && <img src={piece.photo} alt="" className="h-24 w-24 shrink-0 rounded-lg bg-white object-contain" />}
-            <div className="min-w-0 flex-1">
-              <h2 className="font-serif text-xl leading-tight">{piece.name}</h2>
-              <p className="text-sm text-emerald-200">{piece.area}</p>
-              {piece.confidence !== 'sure' && <p className="text-sm text-amber-200">We think this is the one, but we're not certain.</p>}
-              <div className="mt-2 flex gap-2">
-                <button type="button" className={bar} onClick={() => go(piece)}>
-                  Fly closer
-                </button>
-                <button type="button" className={bar} onClick={() => setPiece(null)}>
-                  Close
-                </button>
+          <section aria-live="polite" className="space-y-3 rounded-2xl border border-emerald-600 bg-emerald-950/95 p-3 sm:max-w-md">
+            <div className="flex gap-3">
+              {piece.photo && <img src={piece.photo} alt="" className="h-20 w-20 shrink-0 rounded-lg bg-white object-contain" />}
+              <div className="min-w-0 flex-1">
+                <h2 className="font-serif text-xl leading-tight">{piece.name}</h2>
+                <p className="text-sm text-emerald-200">{piece.area}</p>
+                {piece.confidence !== 'sure' && <p className="text-sm text-amber-200">We think this is the one, but we're not certain.</p>}
               </div>
+            </div>
+            <div className="flex gap-2">
+              {piece.description && (
+                <button type="button" className={bar} onClick={() => setDetails(true)}>
+                  Details
+                </button>
+              )}
+              <button type="button" className={bar} onClick={() => go(piece)}>
+                Fly closer
+              </button>
+              <button type="button" className={bar} onClick={() => setPiece(null)}>
+                Close
+              </button>
             </div>
           </section>
         )}
@@ -159,6 +204,7 @@ export default function Village() {
           ))}
         </nav>
       </div>
+      {details && piece && <Details piece={piece} onClose={() => setDetails(false)} />}
     </main>
   )
 }

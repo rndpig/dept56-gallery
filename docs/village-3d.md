@@ -25,6 +25,8 @@ The scripts expect a working folder with `raw/` (the scans), `photos.json` and `
 
 `pick.py` turns a pixel in a rendered view into a 3D position, and draws located pieces back onto a view as a check. `found/BRIEF.md` is the instruction sheet for identifying pieces.
 
+Names, photos, years and descriptions are copies from the catalog. After editing pieces in Manage, run `npm run refresh:village`, then build and deploy.
+
 ## Known limits
 
 - Rebuilt from photos: Petting Zoo, DQ Cone House, Dairy Queen Delivers, DQ Yummy Treats, A Perfect Spezimen, Route 1, Teddy Bear Training Center and its bear. They look right from the front, not from the side.
