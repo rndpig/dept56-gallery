@@ -2639,6 +2639,10 @@ export default function App() {
       <main className="mx-auto max-w-6xl px-4 py-4 space-y-6">
         {tab === "browse" ? (
           <>
+            <nav aria-label="For guests" className="grid grid-cols-2 gap-3">
+              <a href="/village" className="btn btn-secondary !whitespace-normal text-center">See the village in 3D</a>
+              <a href="/tour" className="btn btn-secondary !whitespace-normal text-center">Take the guest tour</a>
+            </nav>
             <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
               <button

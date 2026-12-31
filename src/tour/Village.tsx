@@ -81,7 +81,16 @@ export default function Village() {
       )}
 
       <div className="absolute inset-x-0 top-0 flex gap-2 p-3">
-        <a href="/tour" className={`${bar} flex items-center`}>
+        <a
+          href="/tour"
+          className={`${bar} flex items-center`}
+          onClick={(e) => {
+            // Return to the page that opened this one, which may be the gallery or a tour stop.
+            if (!document.referrer.startsWith(window.location.origin)) return
+            e.preventDefault()
+            window.history.back()
+          }}
+        >
           Back
         </a>
         <button type="button" className={`${bar} flex-1 text-left sm:max-w-sm`} aria-expanded={searching} onClick={() => setSearching(!searching)}>

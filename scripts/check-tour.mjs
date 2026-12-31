@@ -7,7 +7,10 @@ import { tally } from '../src/tour/tally.ts'
 const pieces = JSON.parse(readFileSync(new URL('../src/tour/pieces.json', import.meta.url), 'utf8'))
 
 assert.equal(new Set(pieces.map((p) => p.id)).size, pieces.length, 'duplicate piece')
+const village = JSON.parse(readFileSync(new URL('../src/tour/village.json', import.meta.url), 'utf8')).pieces
 for (const p of pieces) {
+  assert.ok(village.some((v) => v.id === p.id), `${p.name}: not on display`)
+  assert.ok(p.where, `${p.name}: no location hint`)
   assert.ok(p.story && p.riddle && p.question, `${p.name}: missing text`)
   assert.ok(p.options.length === 3 && p.options.includes(p.answer), `${p.name}: answer not in options`)
 }
@@ -39,4 +42,4 @@ for (const p of pieces) {
   assert.equal(doc.fields?.photoUrl?.stringValue, p.photo, `${p.name}: photo differs from the catalog`)
   assert.ok((await fetch(p.photo, { method: 'HEAD' })).ok, `${p.name}: photo does not load`)
 }
-console.log(`Tour OK: ${pieces.length} pieces, ${stops} tour stops, ${pieces.filter((p) => !p.where).length} without a location`)
+console.log(`Tour OK: ${pieces.length} pieces, ${stops} tour stops, all on display with a location hint`)
