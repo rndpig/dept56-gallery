@@ -53,8 +53,10 @@ for (const d of ready) {
   const path = `images/${table}/${id}-${d.slug}.jpg`
   const photo = await fetch(`https://storage.googleapis.com/upload/storage/v1/b/${BUCKET}/o?uploadType=media&name=${encodeURIComponent(path)}`, { method: 'POST', headers: { ...auth, 'Content-Type': 'image/jpeg' }, body: readFileSync(join(folder, `${d.slug}.jpg`)) })
   if (!photo.ok) throw new Error(`${d.name}: photo upload failed, ${photo.status}. Nothing after this piece was added; run again to continue.`)
+  const photoUrl = `https://firebasestorage.googleapis.com/v0/b/${BUCKET}/o/${encodeURIComponent(path)}?alt=media`
+  if (!(await fetch(photoUrl)).ok) throw new Error(`${d.name}: the photo uploaded but visitors cannot see it. Nothing after this piece was added.`)
   const now = { timestampValue: new Date().toISOString() }
-  const fields = { name: text(d.name), description: text(d.description), sku: text(d.sku), year: year(d.year), retiredYear: year(d.retiredYear), notes: text(d.catalogNote), photoUrl: text(`https://storage.googleapis.com/${BUCKET}/${path}`), purchasedYear: text(), collection: text(), series: text(), createdAt: now, updatedAt: now }
+  const fields = { name: text(d.name), description: text(d.description), sku: text(d.sku), year: year(d.year), retiredYear: year(d.retiredYear), notes: text(d.catalogNote), photoUrl: text(photoUrl), purchasedYear: text(), collection: text(), series: text(), createdAt: now, updatedAt: now }
   const doc = await fetch(`${DOCS}/${table}?documentId=${id}`, { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ fields }) })
   if (!doc.ok) throw new Error(`${d.name}: not saved, ${doc.status} ${(await doc.text()).slice(0, 200)}. Run again to continue.`)
   d.id = id
