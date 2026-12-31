@@ -53,6 +53,7 @@ export default function Village() {
   const [attempt, setAttempt] = useState(0)
   const [piece, setPiece] = useState<VillagePiece | null>(linked)
   const [details, setDetails] = useState(false)
+  const [touring, setTouring] = useState(false)
   const [searching, setSearching] = useState(false)
   const [query, setQuery] = useState('')
 
@@ -88,6 +89,13 @@ export default function Village() {
   const picked = useRef<(p: VillagePiece | null) => void>(() => {})
   picked.current = (p) => (p && p === piece && p.description ? setDetails(true) : setPiece(p))
 
+  const tour = () => {
+    setPiece(null)
+    setSearching(false)
+    setTouring(true)
+    scene.current?.tour(() => setTouring(false))
+  }
+
   const go = (v: View) => scene.current?.fly(v)
   const matches = useMemo(() => {
     const words = plain(query).split(' ').filter(Boolean)
@@ -118,7 +126,15 @@ export default function Village() {
         </div>
       )}
 
-      <div className="absolute inset-x-0 top-0 flex gap-2 p-3">
+      {/* Black at first, so the flight seems to come out of the tunnel. */}
+      {touring && <div aria-hidden="true" className="tunnel pointer-events-none absolute inset-0 bg-black" />}
+      {touring && (
+        <button type="button" autoFocus className={`${bar} absolute bottom-4 left-1/2 -translate-x-1/2`} onClick={() => scene.current?.stop()}>
+          Stop the flight
+        </button>
+      )}
+
+      <div className={`absolute inset-x-0 top-0 flex gap-2 p-3 ${touring ? 'hidden' : ''}`}>
         <a
           href="/tour"
           className={`${bar} flex items-center`}
@@ -170,7 +186,7 @@ export default function Village() {
         </div>
       )}
 
-      <div className="absolute inset-x-0 bottom-0 space-y-3 p-3">
+      <div className={`absolute inset-x-0 bottom-0 space-y-3 p-3 ${touring ? 'hidden' : ''}`}>
         {piece && !searching && (
           <section aria-live="polite" className="space-y-3 rounded-2xl border border-emerald-600 bg-emerald-950/95 p-3 sm:max-w-md">
             <div className="flex gap-3">
@@ -197,6 +213,9 @@ export default function Village() {
           </section>
         )}
         <nav aria-label="Parts of the village" className="flex gap-2 overflow-x-auto p-1">
+          <button type="button" className={`${bar} shrink-0 !border-amber-300 text-amber-200`} disabled={loaded < 1} onClick={tour}>
+            Fly through
+          </button>
           {data.areas.map((a) => (
             <button key={a.name} type="button" className={`${bar} shrink-0`} disabled={loaded < 1} onClick={() => go(a)}>
               {a.name}

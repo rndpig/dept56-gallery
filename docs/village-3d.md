@@ -34,4 +34,4 @@ Names, photos, years and descriptions are copies from the catalog. After editing
 
 ## Fly-through
 
-`fly()` in `src/tour/villageScene.ts` moves the camera along a curve between two views. A drone tour is a longer list of the same kind of views (`pos` = look at, `from` = stand at).
+**Fly through** on `/village` plays `src/tour/flight.json`: a list of places to stand (`from`) and look at (`pos`), joined into one smooth curve, about 2 seconds apart. To change the route, edit `scripts/village/mkflight.py`, then in the working folder run `flightcheck.py flight.json` (keeps at least 10 cm from everything) and `flight.mjs` with `flysheet.py` for preview frames. Copy the result to `src/tour/flight.json`.

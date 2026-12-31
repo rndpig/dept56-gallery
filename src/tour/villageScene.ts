@@ -1,12 +1,13 @@
 import { SparkRenderer, SplatFileType, SplatMesh } from '@sparkjsdev/spark'
-import { CatmullRomCurve3, Color, PerspectiveCamera, Scene as World, Vector3, WebGLRenderer } from 'three'
+import { CatmullRomCurve3, Color, type Curve, LineCurve3, PerspectiveCamera, Scene as World, Vector3, WebGLRenderer } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import stops from './flight.json'
 import data from './village.json'
 import type { VillagePiece } from './Village'
 
 /** Where to look and where to stand, in metres. +x is north (the window wall), +y is up, +z is east. */
 export type View = { pos: number[]; from: number[]; wide?: boolean; tall?: number[] }
-export type Scene = { fly: (v: View) => void; mark: (p: VillagePiece | null) => void; close: () => void }
+export type Scene = { fly: (v: View) => void; tour: (done: () => void) => void; stop: () => void; mark: (p: VillagePiece | null) => void; close: () => void }
 
 const vec = (a: number[]) => new Vector3(a[0], a[1], a[2])
 const [low, high] = data.bounds.map(vec)
@@ -51,7 +52,13 @@ export async function openScene(
   const controls = new OrbitControls(camera, canvas)
   Object.assign(controls, { enableDamping: true, minDistance: 0.25, maxDistance: 9, minPolarAngle: 0.15, maxPolarAngle: 1.62, zoomToCursor: true })
 
-  let flight: { path: CatmullRomCurve3; look: [Vector3, Vector3]; began: number; ms: number } | null = null
+  type Flight = { path: Curve<Vector3>; look: Curve<Vector3>; pace: (t: number) => number; began: number; ms: number; done?: () => void }
+  let flight: Flight | null = null
+  const land = () => {
+    const done = flight?.done
+    flight = null
+    done?.()
+  }
   let marked: Vector3 | null = null
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const seen = new Vector3()
@@ -85,10 +92,10 @@ export async function openScene(
   renderer.setAnimationLoop((now) => {
     if (flight) {
       const t = Math.min(1, (now - flight.began) / flight.ms)
-      const ease = t * t * (3 - 2 * t)
-      camera.position.copy(flight.path.getPoint(ease))
-      controls.target.lerpVectors(...flight.look, ease)
-      if (t === 1) flight = null
+      const along = flight.pace(t)
+      flight.path.getPoint(along, camera.position)
+      flight.look.getPoint(along, controls.target)
+      if (t === 1) land()
     }
     controls.target.clamp(low, high)
     controls.update()
@@ -116,6 +123,7 @@ export async function openScene(
   let down = { x: 0, y: 0 }
   const fingers = new Set<number>()
   let pinched = false
+  let flying = false
   const onDown = (e: PointerEvent) => {
     if (!fingers.size) pinched = false
     fingers.add(e.pointerId)
@@ -124,12 +132,13 @@ export async function openScene(
       zoomFrom ??= reach()
     }
     down = { x: e.clientX, y: e.clientY }
-    flight = null
+    flying = !!flight?.done
+    land()
   }
   const onUp = (e: PointerEvent) => {
     fingers.delete(e.pointerId)
     if (!fingers.size && zoomFrom !== null) window.setTimeout(zoomEnds, 100)
-    if (pinched || e.type === 'pointercancel') return
+    if (flying || pinched || e.type === 'pointercancel') return
     if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) return
     const box = canvas.getBoundingClientRect()
     const near = pieces
@@ -145,7 +154,7 @@ export async function openScene(
     on.pick(near[0]?.p ?? null)
   }
   const onWheel = () => {
-    flight = null
+    land()
     zoomFrom ??= reach()
     window.clearTimeout(rest)
     rest = window.setTimeout(zoomEnds, 300)
@@ -170,13 +179,32 @@ export async function openScene(
 
   return {
     fly(v) {
+      land()
       const a = camera.position.clone()
       const b = standing(v)
       const far = a.distanceTo(b)
       // Rise over the rooftops on the way, so the camera never flies through a house.
       const middle = a.clone().lerp(b, 0.5).setY(Math.max(a.y, b.y) + far * 0.18)
-      flight = { path: new CatmullRomCurve3([a, middle, b]), look: [controls.target.clone(), vec(v.pos)], began: performance.now(), ms: still ? 1 : 900 + far * 450 }
+      flight = { path: new CatmullRomCurve3([a, middle, b]), look: new LineCurve3(controls.target.clone(), vec(v.pos)), pace: (t) => t * t * (3 - 2 * t), began: performance.now(), ms: still ? 1 : 900 + far * 450 }
     },
+    tour(done) {
+      land()
+      let route: { from: Vector3; pos: Vector3 }[] = stops.map((s) => ({ from: vec(s.from), pos: vec(s.pos) }))
+      if (camera.aspect < 1) {
+        // Held upright, the last climb ends where the whole village fits the screen.
+        const end = { from: standing(data.areas[0]), pos: vec(data.areas[0].pos) }
+        route = route.slice(0, -2)
+        const { from, pos } = route[route.length - 1]
+        route.push({ from: from.clone().lerp(end.from, 0.45), pos: pos.clone().lerp(end.pos, 0.6) }, end)
+      }
+      // Even pace, slowing down over the last eighth.
+      const cruise = 0.875
+      const speed = 2 / (1 + cruise)
+      const pace = (t: number) => (t < cruise ? speed * t : 1 - (speed * (1 - t) ** 2) / (2 * (1 - cruise)))
+      const curve = (key: 'from' | 'pos') => new CatmullRomCurve3(route.map((r) => r[key]), false, 'catmullrom')
+      flight = { path: curve('from'), look: curve('pos'), pace, began: performance.now(), ms: (route.length - 1) * 2200, done }
+    },
+    stop: land,
     mark(p) {
       marked = p && vec(p.pos)
       shown = !p?.description

@@ -62,6 +62,10 @@ body {
 }
 
 @layer components {
+  /* The drone flight in /village fades in from the dark of the tunnel. */
+  .tunnel { animation: tunnel 2.5s ease-out forwards; }
+  @keyframes tunnel { from { opacity: 1; } 25% { opacity: 1; } to { opacity: 0; } }
+
   .btn {
     @apply relative inline-flex select-none items-center justify-center whitespace-nowrap rounded-2xl border px-3 py-2 text-sm font-medium shadow-sm transition-colors;
     min-height: 2.25rem;
