@@ -19,7 +19,7 @@ The scripts expect a working folder with `raw/` (the scans), `photos.json` and `
 | 1 | `coarse.py`, `icp.py` | Fit each close-up scan onto scan 1, which covers the main display. Most fit within about 10 mm. |
 | 2 | `sep.py`, `level.py` | Place the cabinet and the Santa Claus display, which stand apart. Their distance from the main display is less exact, a few centimeters. |
 | 3 | `xform.py`, `own.py` | Move everything into one space and let the sharpest scan win each spot. |
-| 4 | `build.py` | Crop to the display and fade the edges. Uses `slab.py` (plain snow the scanner could not see) and `standin.py` (eight pieces rebuilt from photos). |
+| 4 | `build.py` | Crop to the display and fade the edges. Uses `slab.py` (plain snow the scanner could not see) and `standin.py` (eight pieces rebuilt from photos). `clean.py` removes leftovers of the room and soft blobs at the outer edges; `edgeviews.sh` shows twelve looks at the edges, and `pieces_safe.py` checks that no located piece was harmed. |
 | 5 | `pack.sh`, `publish.sh` | Make the two files and copy them to `public/village`. |
 | 6 | `make_village.py` | Turn `found/*.json` (who stands where) and `fixes.json` into `village.json`. |
 

@@ -48,7 +48,7 @@ for k,a,i,sc,best in D:
         I=Image.new('L',(W,H));ImageDraw.Draw(I).polygon([((u_+3.6)/G,(v_+4.4)/G) for u_,v_ in P],fill=1);dd=edt(~(np.array(I)>0))*G;soft|=(dd[i[:,0],i[:,1]]<.12)&(y<y0+.035)&(c.min(1)>.45)&(np.ptp(c,1)<.22)&((sc>.007)|(best<9))
     fade[soft]=0
     f=ss((d+.05)/.06)*ss((y-(bb-.16))/.10)*ss((cc+.12-y)/.10)*fade;op=1/(1+np.exp(-a[:,ix('opacity')]))*f;g=op>.02;a=a[g];o=np.clip(op[g],1e-4,.9999);a[:,ix('opacity')]=np.log(o/(1-o));out.append(a);print(k,len(a),end='  ')
-import slab,standin;extra,clear=standin.make(p);out=[o[~np.any([(np.hypot(o[:,0]-b[0],o[:,2]-b[2])<r)&(o[:,1]<b[1]+.26) for _,b,r in clear if r],axis=0)] for o in out];out+=[slab.make(p,None)];small=standin.make(p,.0022)[0];a=np.concatenate(out);print('\ntotal',len(a),'base range',np.nanpercentile(base[foot],[1,25,50,75,99]).round(2))
+import slab,standin;extra,clear=standin.make(p);out=[o[~np.any([(np.hypot(o[:,0]-b[0],o[:,2]-b[2])<r)&(o[:,1]<b[1]+.26) for _,b,r in clear if r],axis=0)] for o in out];import clean;scan=np.concatenate(out);ok,bad,soft=clean.keep(scan,p);print('\ncleaned: named',bad.sum(),'soft',soft.sum());out=[scan[ok],slab.make(p,None)];small=standin.make(p,.0022)[0];a=np.concatenate(out);print('\ntotal',len(a),'base range',np.nanpercentile(base[foot],[1,25,50,75,99]).round(2))
 hdr=b'\n'.join(b'element vertex %d'%len(a) if l.startswith(b'element vertex') else l for l in hdr.split(b'\n'))
 open('out/twin4.ply','wb').write(hdr+a.astype('<f4').tobytes())
 
