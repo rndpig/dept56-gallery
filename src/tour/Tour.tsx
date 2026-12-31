@@ -73,6 +73,11 @@ function Step({ progress, onChange }: { progress: Progress; onChange: (p: Progre
         <p className="rounded-xl bg-emerald-900 px-4 py-3">
           <span className="font-semibold text-amber-200">Where to look: </span>
           {piece.where}
+          {mode === 'tour' && (
+            <a href={`/village?piece=${piece.id}`} className={`-mx-2 mt-1 flex min-h-11 items-center rounded-lg px-2 text-amber-200 underline hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>
+              Show me in 3D
+            </a>
+          )}
         </p>
       )}
 
@@ -193,6 +198,9 @@ export default function Tour() {
             <a href="/tour/vote" className={`block rounded-2xl bg-emerald-900 p-5 hover:bg-emerald-800 active:bg-emerald-700 ${focusRing}`}>
               <span className="block text-xl font-semibold text-amber-200">Vote for your favorite</span>
               <span className="mt-1 block">Pick the house you love most. One vote per phone.</span>
+            </a>
+            <a href="/" className={`${secondary} block text-center`}>
+              See the whole collection
             </a>
           </div>
         ) : finished(progress) ? (
