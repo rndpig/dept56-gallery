@@ -40,6 +40,7 @@ for k,a,i,sc,best in D:
     blue=(c[:,2]>c[:,0]*1.6)&(c[:,2]>c[:,1]*1.25);glare=((c.min(1)>.72)&(x>3.66)&(y>.34))|((c.min(1)>.86)&(x>3.64)&(y>.2)&(zz<1.9)&(zz>-2));wood=(c[:,0]>c[:,2]*1.35)&(((x>3.62)&(y>.26)&(zz>-2.2)&(zz<2))|((x>1.2)&(x<1.52)&(zz<-3.0)&(y>.25)))
     pole=(np.hypot(x-1.12,zz-.08)<.28)&(y>.5)
     fade=np.ones(len(a),'f4');fade[blue]=np.clip((base[i[:,0],i[:,1]][blue]+1.0-y[blue])/.6,0,1);fade[(x<-2.2)&(zz<-.805)&(zz>-1.6)]=0  # the standing Santa and gifts beside the cabinet
+    fade[(x<-2.2)&(zz>-1.6)&((y>.825)|(y<-.205)|((y>.785)&(c.min(1)<.5)))]=0  # gift wrap on top of the cabinet, ragged drawers below its ledge
     fade[glare|wood]=0;fade[pole]=np.clip((.75-y[pole])/.25,0,1);post=(x>1.2)&(x<1.5)&(zz<-3.0)&(y>.95);fade[post]=0
     d=dist[i[:,0],i[:,1]];bb=base[i[:,0],i[:,1]];cc=ceil[i[:,0],i[:,1]]
     soft=np.zeros(len(a),bool)
