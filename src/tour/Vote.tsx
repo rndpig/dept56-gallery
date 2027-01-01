@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Spinner } from '../Button'
 import { focusRing, secondary } from './styles'
-import { castVote, loadHouses, loadMyVote, type VoteHouse } from './votes'
+import { castVote, loadHouses, loadMyVote, notOnDisplay, type VoteHouse } from './votes'
 
 export default function Vote() {
   const [houses, setHouses] = useState<VoteHouse[] | null>(null)
@@ -14,7 +14,7 @@ export default function Vote() {
     document.title = 'Vote for Your Favorite'
     Promise.all([loadHouses(), loadMyVote()])
       .then(([h, v]) => {
-        setHouses(h)
+        setHouses(h.filter((x) => !notOnDisplay.has(x.id)))
         setVote(v)
       })
       .catch(() => setError("The houses didn't load. Check your connection and reload the page."))
