@@ -11,6 +11,7 @@ import { signInWithGoogle, signOut, onAuthStateChange, isAllowedUser } from "./l
 // import { DataReviewTab } from "./DataReviewTab"; // NOT ported — needs new Firestore collections + scraper migration
 import { EnhancedDataReview } from "./EnhancedDataReview";
 import { ThemeToggle } from "./ThemeToggle";
+import { GuestQr } from "./GuestQr";
 import { Button } from "./Button";
 import Fuse from 'fuse.js';
 
@@ -2641,9 +2642,10 @@ export default function App() {
       <main className="mx-auto max-w-6xl px-4 py-4 space-y-6">
         {tab === "browse" ? (
           <>
-            <nav aria-label="For guests" className="grid grid-cols-2 gap-3">
+            <nav aria-label="For guests" className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               <a href="/village" className="btn btn-secondary !whitespace-normal text-center">See the village in 3D</a>
               <a href="/tour" className="btn btn-secondary !whitespace-normal text-center">Take the guest tour</a>
+              <GuestQr />
             </nav>
             <Card className="sticky top-[73px] z-30 bg-surface shadow-md">
               {/* Collapse Toggle Bar */}
