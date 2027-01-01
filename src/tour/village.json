@@ -5904,26 +5904,6 @@
    "description": "A tall A-frame stable with a snowy roof, a green-trimmed gable and a sign reading Reindeer Stables. The front is open, showing stalls filled with hay."
   },
   {
-   "id": "d11456e5-0b1a-472c-9b38-6f5099c517cd",
-   "name": "Reindeer Stables, Comet & Cupid",
-   "kind": "house",
-   "area": "Reindeer Ridge",
-   "pos": [
-    2.46,
-    0.46,
-    2.66
-   ],
-   "from": [
-    2.46,
-    0.61,
-    2.16
-   ],
-   "confidence": "sure",
-   "photo": "https://firebasestorage.googleapis.com/v0/b/dept56-gallery.firebasestorage.app/o/images%2Fhouses%2Fd11456e5-0b1a-472c-9b38-6f5099c517cd-reindeer-stables-comet-cupid.jpg?alt=media",
-   "year": "2010",
-   "description": "A round stable with a tall, cone-shaped red roof and signs for Comet and Cupid. Reindeer stand by the door and a thatch of hay hangs over the entrance."
-  },
-  {
    "id": "dd45476f-c754-42ee-9583-a0b87eb1c4ce",
    "name": "Reindeer Stables, Dasher & Dancer",
    "kind": "house",
