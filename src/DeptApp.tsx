@@ -1861,7 +1861,9 @@ export default function App() {
           // 2. Scrolled past 120px from top (past header)
           // 3. Scrolled at least 30px in one movement (intentional but not too aggressive)
           // 4. Filters are currently expanded
-          if (scrollDelta > 30 && currentScrollY > 120 && !filtersCollapsed) {
+          // 5. Nobody is typing: a phone's keyboard scrolls the page as it opens, and folding would remove the field
+          const typing = document.activeElement instanceof HTMLInputElement;
+          if (scrollDelta > 30 && currentScrollY > 120 && !filtersCollapsed && !typing) {
             setFiltersCollapsed(true);
           }
           
@@ -2826,6 +2828,8 @@ export default function App() {
                       }
                     }}
                     placeholder="Search items..."
+                    enterKeyHint="search"
+                    onKeyDown={(e) => e.key === "Enter" && e.currentTarget.blur()}
                   />
                 </Field>
               </div>
@@ -3850,6 +3854,8 @@ Christmas at the Park`}
                             value={q}
                             onChange={(e) => setQ(e.target.value)}
                             placeholder="Search by name or description..."
+                            enterKeyHint="search"
+                            onKeyDown={(e) => e.key === "Enter" && e.currentTarget.blur()}
                           />
                         </Field>
                       </div>
