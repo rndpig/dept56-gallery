@@ -650,19 +650,6 @@
   "note": "elf with reindeer in front of Dasher & Dancer stable; pose does not clearly match the catalog picture, may be part of the stable set"
  },
  {
-  "name": "Reindeer Stables, Comet & Cupid",
-  "id": null,
-  "kind": "house",
-  "pos": [
-   2.46,
-   0.46,
-   2.66
-  ],
-  "confidence": "sure",
-  "photo": 36,
-  "note": "red cone-roof stable with \"Comet\"/\"Cupid\" signs; no such house in catalog (only the accessory Comet & Cupid)"
- },
- {
   "name": "Comet & Cupid",
   "id": "26404210-fe14-4c5f-858a-3080b15c1fd5",
   "kind": "accessory",
